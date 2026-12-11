@@ -1,0 +1,950 @@
+WEBVTT
+
+00:00:00.550 --> 00:00:03.552
+Suppose everything we know about Adam fits in two sentences.
+
+00:00:03.736 --> 00:00:06.141
+Adam is a dog. All dogs are animals.
+
+00:00:06.381 --> 00:00:11.546
+The second sentence applies to any dog, so it applies to this particular dog, Adam.
+
+00:00:11.786 --> 00:00:16.498
+Put the two sentences together and the conclusion follows. Adam is an animal.
+
+00:00:16.738 --> 00:00:20.428
+We can point to exactly what licenses that last step.
+
+00:00:20.668 --> 00:00:24.451
+That is symbolic reasoning. A name can stand for an individual.
+
+00:00:24.691 --> 00:00:27.173
+Other symbols can stand for properties,
+
+00:00:27.173 --> 00:00:30.609
+like being a dog, or for relationships between things.
+
+00:00:30.849 --> 00:00:33.916
+A program can store those symbols together with rules,
+
+00:00:33.916 --> 00:00:36.471
+and apply the rules to work out what follows.
+
+00:00:36.711 --> 00:00:39.257
+Nibli is the reasoner I built in Rust.
+
+00:00:39.497 --> 00:00:42.301
+We’ll follow this little inference all the way from
+
+00:00:42.301 --> 00:00:45.435
+ordinary English to a proof that the browser can display.
+
+00:00:46.085 --> 00:00:48.786
+The same rule can be written three ways.
+
+00:00:48.786 --> 00:00:52.095
+In ordinary English it says all dogs are animals.
+
+00:00:52.335 --> 00:00:55.779
+Formal logic gives that sentence a precise meaning.
+
+00:00:55.779 --> 00:00:58.210
+The upside-down A means “for every.”
+
+00:00:58.450 --> 00:01:04.478
+Pick any individual x. If dog holds for x, animal follows for that very same x.
+
+00:01:04.718 --> 00:01:06.746
+The arrow points in one direction.
+
+00:01:06.746 --> 00:01:10.624
+Knowing only that something is an animal leaves its species open.
+
+00:01:10.864 --> 00:01:16.614
+Dog is a predicate name. A predicate expresses a property or a relationship.
+
+00:01:16.854 --> 00:01:20.524
+Adam is an individual that can fill an argument place.
+
+00:01:20.764 --> 00:01:23.971
+The same name appearing on both sides of the rule tells
+
+00:01:23.971 --> 00:01:27.179
+us that we are still talking about the same individual.
+
+00:01:27.419 --> 00:01:30.597
+Logic programming makes the rule executable.
+
+00:01:30.597 --> 00:01:33.703
+Nibli’s spelling reads “animal, every dog.”
+
+00:01:33.943 --> 00:01:37.829
+If a program is asked to establish that Adam is an animal,
+
+00:01:37.829 --> 00:01:41.381
+it can look for a dog fact that makes the rule apply.
+
+00:01:41.621 --> 00:01:46.730
+Symbolic reasoning is the activity, formal logic tells us which inference is valid,
+
+00:01:46.730 --> 00:01:49.808
+and logic programming puts that inference to work.
+
+00:01:50.458 --> 00:01:53.887
+The full Nibli playground has a preset called Syllogism.
+
+00:01:53.887 --> 00:01:57.744
+The Transparency Triad shows its knowledge base in three views.
+
+00:01:57.984 --> 00:02:00.709
+The first view contains the English premises.
+
+00:02:00.709 --> 00:02:04.885
+This is the starting point for understanding what the example claims.
+
+00:02:05.125 --> 00:02:07.137
+There are two general rules.
+
+00:02:07.377 --> 00:02:10.485
+All dogs are animals. All animals eat.
+
+00:02:10.725 --> 00:02:14.923
+Then there is one fact about an individual. Adam is a dog.
+
+00:02:15.163 --> 00:02:19.335
+The second rule extends our original inference by one more step.
+
+00:02:19.575 --> 00:02:24.006
+We can go from dog to animal, and from animal to something that eats.
+
+00:02:24.246 --> 00:02:26.716
+The source never says what Adam eats.
+
+00:02:26.716 --> 00:02:30.789
+That detail remains open right down to the compiled question.
+
+00:02:31.439 --> 00:02:33.859
+The next tab contains Nibli KR.
+
+00:02:33.859 --> 00:02:37.530
+The letters stand for knowledge representation.
+
+00:02:37.770 --> 00:02:41.376
+The hash-prefixed English lines in the screenshot are comments.
+
+00:02:41.376 --> 00:02:45.326
+The three other lines are the statements the engine actually accepts.
+
+00:02:45.566 --> 00:02:48.219
+The first rule makes every dog an animal.
+
+00:02:48.219 --> 00:02:51.066
+The second rule says that every animal eats.
+
+00:02:51.306 --> 00:02:54.883
+The last line supplies Adam as a particular dog.
+
+00:02:54.883 --> 00:02:57.417
+Each statement ends with a period.
+
+00:02:57.657 --> 00:03:00.661
+Although they are written in the same notation,
+
+00:03:00.661 --> 00:03:04.815
+two are general rules and one is a fact about a named individual.
+
+00:03:05.055 --> 00:03:08.213
+Their order matters when we read the proof.
+
+00:03:08.213 --> 00:03:12.545
+Counting from zero, the animal rule has source number zero.
+
+00:03:12.785 --> 00:03:14.955
+The eating rule has number one.
+
+00:03:14.955 --> 00:03:18.665
+The dog fact comes last, so its source number is two.
+
+00:03:19.315 --> 00:03:21.565
+The third tab is the back translation.
+
+00:03:21.565 --> 00:03:24.348
+It turns the formal encoding back into English.
+
+00:03:24.588 --> 00:03:27.818
+The first row says that for every individual,
+
+00:03:27.818 --> 00:03:32.340
+if that individual is a dog, then that individual is an animal.
+
+00:03:32.580 --> 00:03:35.532
+It is another rendering of the rule that the engine parsed.
+
+00:03:35.762 --> 00:03:38.811
+This is where we can check the direction of the implication.
+
+00:03:39.051 --> 00:03:43.308
+The first test is being a dog. The consequence is being an animal.
+
+00:03:43.548 --> 00:03:46.811
+If we had accidentally written the rule backwards,
+
+00:03:46.811 --> 00:03:49.225
+both familiar words would still be on
+
+00:03:49.225 --> 00:03:52.357
+screen and this sentence would read differently.
+
+00:03:52.597 --> 00:03:54.613
+The last row is another check.
+
+00:03:54.613 --> 00:03:58.308
+Adam still appears as the named individual in the fact.
+
+00:03:58.958 --> 00:04:03.658
+The first preset query asks whether Adam eats. The playground returns true.
+
+00:04:03.898 --> 00:04:07.041
+At the top of the proof tree is the claim we asked about.
+
+00:04:07.281 --> 00:04:10.957
+At the bottom of the expanded chain is the statement marked “given.”
+
+00:04:11.197 --> 00:04:14.573
+Adam is a dog is the only fact the person supplied about Adam.
+
+00:04:14.813 --> 00:04:17.007
+Working upward from that leaf,
+
+00:04:17.007 --> 00:04:22.197
+source zero applies to this dog and establishes that Adam is an animal.
+
+00:04:22.437 --> 00:04:27.182
+Source one applies to this animal, which establishes that Adam eats.
+
+00:04:27.182 --> 00:04:30.182
+Both rules have their conditions satisfied.
+
+00:04:30.422 --> 00:04:32.844
+The tree contains a reason for each step,
+
+00:04:32.844 --> 00:04:37.097
+including the place where those reasons stop and a given premise begins.
+
+00:04:37.337 --> 00:04:40.534
+That is what the word proof means in this talk.
+
+00:04:40.534 --> 00:04:43.935
+It is a chain from the claim back to its premises.
+
+00:04:44.175 --> 00:04:48.155
+Reading it downward shows which pieces of evidence were needed.
+
+00:04:48.155 --> 00:04:51.881
+Reading it upward shows what those pieces justify together.
+
+00:04:52.531 --> 00:04:55.995
+The same playground also asks whether Adam is a bird.
+
+00:04:56.235 --> 00:05:00.322
+The three premises are identical. This time the result is false,
+
+00:05:00.322 --> 00:05:03.578
+and the detailed explanation says no witness found.
+
+00:05:03.818 --> 00:05:06.270
+To satisfy that query the reasoner would
+
+00:05:06.270 --> 00:05:09.029
+have to find or derive a bird event for Adam.
+
+00:05:09.269 --> 00:05:13.929
+The only given event describes a dog. Neither of the two rules produces a bird.
+
+00:05:14.169 --> 00:05:18.486
+The search can finish without finding an example that satisfies the question.
+
+00:05:18.726 --> 00:05:23.696
+That result belongs to this knowledge base. It is a closed-world answer.
+
+00:05:23.936 --> 00:05:27.737
+Nobody asserted an explicit negative fact about Adam.
+
+00:05:27.977 --> 00:05:31.028
+Adding a bird premise would give the program a different
+
+00:05:31.028 --> 00:05:33.862
+knowledge base and a different question to evaluate.
+
+00:05:34.102 --> 00:05:37.982
+Later we’ll see the exact failure record Rust creates for this run.
+
+00:05:38.632 --> 00:05:40.611
+The name Nibli comes from Lojban.
+
+00:05:40.611 --> 00:05:43.610
+The dictionary entry describes one claim following
+
+00:05:43.610 --> 00:05:46.249
+logically from another under a set of rules.
+
+00:05:46.489 --> 00:05:50.934
+The three English premises we just saw entail the conclusion that Adam eats.
+
+00:05:50.934 --> 00:05:53.917
+The rules appear in the meaning of the word itself.
+
+00:05:54.157 --> 00:05:59.001
+Lojban grew out of an earlier language project, James Cooke Brown’s Loglan.
+
+00:05:59.241 --> 00:06:02.083
+Its designers were interested in a human language
+
+00:06:02.083 --> 00:06:05.216
+with an explicit grammar and roots in predicate logic.
+
+00:06:05.456 --> 00:06:08.112
+Human language usually hides argument roles,
+
+00:06:08.112 --> 00:06:12.037
+but Lojban makes every argument position mathematically explicit,
+
+00:06:12.037 --> 00:06:15.478
+giving us the blueprint for our Rust data representation.
+
+00:06:15.718 --> 00:06:18.177
+A short example from Nibli’s original playground
+
+00:06:18.177 --> 00:06:20.278
+shows what the compiler could do with it.
+
+00:06:20.928 --> 00:06:24.554
+The sentence on screen is an example from the original playground.
+
+00:06:24.794 --> 00:06:28.537
+La .adam. cu gerku. It means “Adam is a dog.”
+
+00:06:28.777 --> 00:06:33.658
+La introduces a name. Cu marks the boundary before the predicate expression.
+
+00:06:33.898 --> 00:06:35.737
+Gerku is the predicate name.
+
+00:06:35.977 --> 00:06:39.496
+The Lojban dictionary assigns its arguments an order.
+
+00:06:39.736 --> 00:06:43.870
+Its first place identifies the dog. Adam fills that position.
+
+00:06:44.110 --> 00:06:49.175
+Its second place describes the breed. This sentence leaves that position open.
+
+00:06:49.415 --> 00:06:51.914
+There is no need to guess which breed Adam
+
+00:06:51.914 --> 00:06:54.531
+belongs to in order to understand the claim.
+
+00:06:54.771 --> 00:06:57.901
+The grammar let the early frontend locate the predicate,
+
+00:06:57.901 --> 00:07:00.919
+and the dictionary supplied the role of each argument.
+
+00:07:01.159 --> 00:07:06.863
+Today the same claim has a shorter spelling in Nibli KR, dog(Adam).
+
+00:07:07.103 --> 00:07:10.353
+Those ordered roles survive the change in syntax
+
+00:07:10.353 --> 00:07:13.467
+and map directly to how Rust stores each fact.
+
+00:07:14.117 --> 00:07:16.914
+After the three statements enter the session,
+
+00:07:16.914 --> 00:07:20.271
+source number two is the assertion that Adam is a dog.
+
+00:07:20.511 --> 00:07:23.700
+One line of KR produces three stored facts.
+
+00:07:23.700 --> 00:07:27.037
+The first identifies an event of being a dog.
+
+00:07:27.277 --> 00:07:31.833
+Its generated identifier is sk_4 in this run.
+
+00:07:32.073 --> 00:07:36.599
+That identifier belongs to the event. Adam is the individual in it.
+
+00:07:36.839 --> 00:07:41.600
+The second fact links that event to Adam through the dog predicate’s
+
+00:07:41.600 --> 00:07:46.010
+first argument place. The normalized name appears in lowercase.
+
+00:07:46.250 --> 00:07:49.083
+The third fact records the second place.
+
+00:07:49.083 --> 00:07:53.758
+The breed is unspecified, just as it was in the original sentence.
+
+00:07:53.998 --> 00:07:56.998
+All three entries share the same event identifier.
+
+00:07:56.998 --> 00:07:59.998
+That is how the engine keeps these roles together.
+
+00:08:00.238 --> 00:08:02.635
+Each entry can also cite source two,
+
+00:08:02.635 --> 00:08:07.896
+so later the reader can trace all three stored facts back to a single sentence.
+
+00:08:08.546 --> 00:08:10.994
+A rule has a different representation.
+
+00:08:10.994 --> 00:08:14.859
+Consider the rule that every animal eats, source number one.
+
+00:08:15.099 --> 00:08:18.611
+Rust keeps a record called UniversalRuleRecord.
+
+00:08:18.851 --> 00:08:23.563
+Its conditions are templates for an animal event and its argument places.
+
+00:08:23.563 --> 00:08:27.759
+Its conclusions are templates for an eating event and its places.
+
+00:08:27.999 --> 00:08:30.172
+Variables link the individual in the
+
+00:08:30.172 --> 00:08:33.069
+conditions to the individual in the conclusions.
+
+00:08:33.309 --> 00:08:37.870
+At registration time Rust indexes the rule by the predicates it can produce.
+
+00:08:38.110 --> 00:08:43.179
+When the goal is an eating event, the lookup can start with exactly that bucket.
+
+00:08:43.419 --> 00:08:46.873
+The engine also keeps source information for the rule.
+
+00:08:46.873 --> 00:08:48.728
+In the playground’s citation,
+
+00:08:48.728 --> 00:08:53.078
+one slash zero means assertion one, rule zero within that assertion.
+
+00:08:53.318 --> 00:08:57.059
+The printed citation leads back to the KR that supplied the rule.
+
+00:08:57.709 --> 00:09:02.576
+When a preset query runs, the Dioxus interface gives the function two strings.
+
+00:09:02.576 --> 00:09:06.507
+One holds the entire knowledge base and one holds the question.
+
+00:09:06.747 --> 00:09:09.173
+The first call creates a fresh session.
+
+00:09:09.173 --> 00:09:13.094
+It skips blank lines and comments, then asserts each statement.
+
+00:09:13.334 --> 00:09:16.758
+Only a successful admission gives the query a session to use.
+
+00:09:16.998 --> 00:09:19.444
+A bad line therefore cannot leave the example
+
+00:09:19.444 --> 00:09:22.000
+running against a partly loaded knowledge base.
+
+00:09:22.240 --> 00:09:25.247
+Now the interface asks the session for a verdict
+
+00:09:25.247 --> 00:09:28.066
+and a proof for the question “does Adam eat.”
+
+00:09:28.306 --> 00:09:31.623
+In the Rust call, the query text is a separate argument.
+
+00:09:31.623 --> 00:09:33.696
+It goes through the query compiler.
+
+00:09:33.936 --> 00:09:36.710
+The three existing assertions remain the same.
+
+00:09:36.710 --> 00:09:41.053
+Counting them before and after the call gives the same three source IDs.
+
+00:09:41.293 --> 00:09:43.759
+The question gets a data structure of its own.
+
+00:09:44.409 --> 00:09:48.104
+This is the actual in-memory graph for the eating question.
+
+00:09:48.104 --> 00:09:50.359
+Rust represents it as a LogicBuffer.
+
+00:09:50.599 --> 00:09:55.462
+One vector holds six logic nodes. A second vector holds the roots by index.
+
+00:09:55.702 --> 00:09:57.815
+The root points to node five.
+
+00:09:57.815 --> 00:10:02.551
+That node asks for an event that satisfies the body at node four.
+
+00:10:02.791 --> 00:10:08.717
+Node four joins two and three with “and.” Node two joins zero and one.
+
+00:10:08.957 --> 00:10:11.684
+At node zero we see the eating event.
+
+00:10:11.684 --> 00:10:16.550
+Node one records the name of the eater, Adam, for that same event.
+
+00:10:16.790 --> 00:10:19.313
+Node three leaves the food unspecified.
+
+00:10:19.553 --> 00:10:23.516
+Every occurrence of the event variable refers to one event,
+
+00:10:23.516 --> 00:10:26.001
+so the evaluator cannot take an eater
+
+00:10:26.001 --> 00:10:29.493
+from one event and a food from some unrelated event.
+
+00:10:29.733 --> 00:10:35.436
+Together those tests ask whether an eating event exists with Adam as the eater.
+
+00:10:35.676 --> 00:10:39.313
+The boxes and pointers we might draw on a whiteboard are
+
+00:10:39.313 --> 00:10:43.210
+represented here by a flat vector and small integer offsets.
+
+00:10:43.450 --> 00:10:45.687
+The original knowledge base stays available
+
+00:10:45.687 --> 00:10:48.079
+while the evaluator walks this separate graph.
+
+00:10:48.729 --> 00:10:52.874
+To prove the goal, Rust searches backward from what it needs.
+
+00:10:53.114 --> 00:10:58.658
+On the screen the direction is eats, then animal, then dog, always for Adam.
+
+00:10:58.898 --> 00:11:01.955
+The first Rust call looks up candidate rules
+
+00:11:01.955 --> 00:11:04.595
+under the goal’s conclusion predicate.
+
+00:11:04.595 --> 00:11:08.624
+The rule about every animal eating belongs in that bucket.
+
+00:11:08.864 --> 00:11:12.581
+Next the engine matches the rule conclusion against the goal.
+
+00:11:12.581 --> 00:11:15.201
+This operation is unification—bidirectional
+
+00:11:15.201 --> 00:11:18.674
+pattern matching that solves for variables on both sides.
+
+00:11:18.914 --> 00:11:23.065
+It produces bindings that make the corresponding arguments agree.
+
+00:11:23.065 --> 00:11:24.597
+In the readable version,
+
+00:11:24.597 --> 00:11:28.685
+the individual standing for any animal must now agree with Adam.
+
+00:11:28.925 --> 00:11:32.317
+Rust substitutes those bindings into the conditions.
+
+00:11:32.317 --> 00:11:37.798
+For each resulting condition it calls the predicate checker again at the next depth.
+
+00:11:38.038 --> 00:11:42.308
+Proving eats for Adam has become proving animal for Adam.
+
+00:11:42.308 --> 00:11:47.477
+The animal rule repeats the operation and asks whether Adam is a dog.
+
+00:11:47.717 --> 00:11:50.775
+The visited set goes along with the recursive call so
+
+00:11:50.775 --> 00:11:53.774
+the evaluator can detect a return to an active goal.
+
+00:11:54.014 --> 00:11:58.591
+Internally the same process also checks the event’s argument-place facts.
+
+00:11:59.241 --> 00:12:03.084
+At the dog goal, the fact store contains the matching fact.
+
+00:12:03.084 --> 00:12:05.493
+The direct membership check succeeds.
+
+00:12:05.733 --> 00:12:08.952
+Now the proof can be read forward from the given premise.
+
+00:12:09.192 --> 00:12:13.006
+Source two supplies the dog event and its role links.
+
+00:12:13.006 --> 00:12:17.611
+In this proof those three facts occupy steps zero, one, and two.
+
+00:12:17.851 --> 00:12:21.744
+Step three derives the animal event by applying rule zero.
+
+00:12:21.744 --> 00:12:24.630
+Its children are those three earlier steps.
+
+00:12:24.870 --> 00:12:28.655
+For the next application, step twelve takes the animal event
+
+00:12:28.655 --> 00:12:32.250
+and its two role links at steps three, seven, and eleven.
+
+00:12:32.490 --> 00:12:35.568
+It applies source one and produces the eating event.
+
+00:12:35.808 --> 00:12:41.207
+The last step records a witness for the entire existential question.
+
+00:12:41.207 --> 00:12:45.415
+In this run the generated eating event is sk_3(adam).
+
+00:12:45.655 --> 00:12:49.660
+The large labels on the slide are submitted assertion IDs.
+
+00:12:49.660 --> 00:12:53.942
+The child indices refer to steps inside this particular proof.
+
+00:12:54.182 --> 00:12:59.206
+Taken together they tell us both where a rule came from and what satisfied it.
+
+00:12:59.856 --> 00:13:03.305
+For the bird question, the rule bucket is empty and the fact
+
+00:13:03.305 --> 00:13:06.639
+store contains only the dog event and its argument places.
+
+00:13:06.879 --> 00:13:11.927
+An existential search still has to find an event that fits all the requirements.
+
+00:13:12.167 --> 00:13:16.336
+This search ends without a candidate that can supply a bird for Adam.
+
+00:13:16.576 --> 00:13:20.174
+The trace records a failed existential in a single step.
+
+00:13:20.414 --> 00:13:24.165
+The holds field is false. The list of children is empty.
+
+00:13:24.405 --> 00:13:27.676
+The closed-world flag is set because absence of evidence
+
+00:13:27.676 --> 00:13:30.889
+in this knowledge base was enough to decide the result.
+
+00:13:31.129 --> 00:13:35.665
+The Rust line near the bottom shows how the final verdict is selected.
+
+00:13:35.665 --> 00:13:39.358
+With no non-definitive candidate, it falls back to false.
+
+00:13:39.598 --> 00:13:43.677
+An unresolved dependency can instead leave the answer unknown.
+
+00:13:43.677 --> 00:13:47.690
+A search that runs out of depth can report resource exceeded.
+
+00:13:47.930 --> 00:13:51.332
+The caller can tell those outcomes apart from this completed search.
+
+00:13:51.963 --> 00:13:55.285
+Two choices in the Rust implementation save work on this example.
+
+00:13:55.525 --> 00:14:00.525
+First, the rule index keeps each bucket sorted when the rules are written.
+
+00:14:00.525 --> 00:14:03.498
+The lookup borrows the already sorted slice.
+
+00:14:03.738 --> 00:14:07.501
+The reasoner can visit each candidate without cloning the
+
+00:14:07.501 --> 00:14:11.528
+vector or sorting it again for every condition of every rule.
+
+00:14:11.768 --> 00:14:14.638
+Second, proof collection is a type parameter of
+
+00:14:14.638 --> 00:14:16.531
+the backward-chaining function.
+
+00:14:16.531 --> 00:14:20.622
+The first pass probes the verdict with a sink that records nothing.
+
+00:14:20.862 --> 00:14:24.247
+Rust knows its recording flag is false at compile time,
+
+00:14:24.247 --> 00:14:27.878
+so the recording branch can be eliminated for that version.
+
+00:14:28.118 --> 00:14:32.122
+The program tries successive depth limits until it resolves the goal.
+
+00:14:32.362 --> 00:14:35.995
+Then the recording pass builds the proof once at that depth.
+
+00:14:36.235 --> 00:14:39.422
+It keeps the same rule semantics and collects the child
+
+00:14:39.422 --> 00:14:42.378
+references and source information we just examined.
+
+00:14:42.618 --> 00:14:45.853
+Those are concrete savings in allocations and repeated work.
+
+00:14:45.853 --> 00:14:49.790
+Their effect on elapsed time depends on the knowledge base and the query.
+
+00:14:50.440 --> 00:14:53.212
+The browser playground is a Dioxus application.
+
+00:14:53.452 --> 00:14:57.117
+The release command on the slide runs from the Nibli UI crate.
+
+00:14:57.117 --> 00:14:59.896
+It builds the static files the site will serve.
+
+00:15:00.136 --> 00:15:02.180
+Those include a JavaScript loader and a
+
+00:15:02.180 --> 00:15:04.853
+WebAssembly module containing the Rust application.
+
+00:15:05.093 --> 00:15:09.929
+When the browser starts the module, Dioxus draws the playground panels in the tab.
+
+00:15:10.169 --> 00:15:12.758
+Follow the selected query across that boundary.
+
+00:15:12.758 --> 00:15:16.119
+The Dioxus handler receives the preset text and the question.
+
+00:15:16.359 --> 00:15:20.223
+The Rust code in the browser admits the premises into a core session.
+
+00:15:20.463 --> 00:15:24.582
+It calls the same method for a proof that a native Rust caller can use.
+
+00:15:24.822 --> 00:15:27.096
+The renderer consumes the returned trace,
+
+00:15:27.096 --> 00:15:30.868
+turns it into the explanation and the tree, and displays the result.
+
+00:15:31.108 --> 00:15:34.175
+In this preset the parser, semantic compiler,
+
+00:15:34.175 --> 00:15:38.061
+reasoner and proof renderer run on the browser UI thread.
+
+00:15:38.301 --> 00:15:40.713
+Once the static assets have loaded,
+
+00:15:40.713 --> 00:15:46.365
+another query can run without a network round trip. Pure Rust compiles directly to
+
+00:15:46.365 --> 00:15:51.190
+self-contained WebAssembly with no C++ FFI or external solver runtime.
+
+00:15:51.430 --> 00:15:55.203
+The web-specific code starts the application and displays the answer.
+
+00:15:55.443 --> 00:15:58.186
+The native application and the browser can share the
+
+00:15:58.186 --> 00:16:01.509
+implementation that actually decides whether the claim follows.
+
+00:16:02.159 --> 00:16:05.067
+Authorization gives this pattern a practical job.
+
+00:16:05.307 --> 00:16:07.892
+The owner rule in nibli-auth means that,
+
+00:16:07.892 --> 00:16:12.480
+for any agent and any resource, ownership is a condition for this rule.
+
+00:16:12.720 --> 00:16:16.372
+If the condition holds, the owner may update that resource.
+
+00:16:16.612 --> 00:16:21.517
+The same variables appear on both sides, and the action is the literal word update.
+
+00:16:21.757 --> 00:16:26.334
+For Alice the application supplies a fact. Alice owns document one.
+
+00:16:26.574 --> 00:16:30.756
+Her update request matches the rule and the condition is satisfied.
+
+00:16:30.756 --> 00:16:33.439
+There is a proof of the authorization goal.
+
+00:16:33.679 --> 00:16:36.571
+Bob makes the same request for the same document.
+
+00:16:36.571 --> 00:16:41.293
+His request context is empty, and the example policy has no other grant for him.
+
+00:16:41.533 --> 00:16:45.446
+The adapter sets allowed only for a true authorization verdict.
+
+00:16:45.446 --> 00:16:48.614
+Alice gets an allow decision and Bob gets a denial.
+
+00:16:48.854 --> 00:16:51.672
+An application can enforce that decision immediately,
+
+00:16:51.672 --> 00:16:55.552
+and the supplied rule and ownership fact explain why the outcomes differ.
+
+00:16:56.202 --> 00:17:01.019
+In the Axum example, the request is an HTTP PUT for document one.
+
+00:17:01.259 --> 00:17:04.675
+The demo reads the agent name from the request header and
+
+00:17:04.675 --> 00:17:08.390
+uses that name to look up its context in the application data.
+
+00:17:08.630 --> 00:17:12.224
+The path supplies the object. The handler passes the agent,
+
+00:17:12.224 --> 00:17:14.174
+the action and the object to the
+
+00:17:14.174 --> 00:17:17.525
+authorization helper together with those context facts.
+
+00:17:17.765 --> 00:17:21.122
+Inside the adapter, the helper calls the verdict API.
+
+00:17:21.122 --> 00:17:25.874
+When Alice passes, the handler continues to select fields for its response.
+
+00:17:26.114 --> 00:17:29.204
+Bob receives a forbidden response, HTTP 403.
+
+00:17:29.204 --> 00:17:31.944
+The question mark in the Rust statement
+
+00:17:31.944 --> 00:17:35.105
+propagates that rejection out of the handler.
+
+00:17:35.345 --> 00:17:39.590
+When someone needs supporting evidence, the explanation API can return the proof.
+
+00:17:39.830 --> 00:17:42.761
+For Alice’s update, it can show the ownership
+
+00:17:42.761 --> 00:17:45.691
+fact and the rule that authorizes the update.
+
+00:17:45.931 --> 00:17:48.676
+The sample PUT handler uses the verdict path.
+
+00:17:48.676 --> 00:17:52.701
+The sample GET handler shows a separate option for an explanation.
+
+00:17:52.941 --> 00:17:55.492
+That distinction keeps ordinary requests simple
+
+00:17:55.492 --> 00:17:57.879
+and leaves the evidence available on demand.
+
+00:17:58.529 --> 00:18:01.573
+Two other teaching presets use the same machinery.
+
+00:18:01.573 --> 00:18:05.103
+The first models consent for a particular processing case.
+
+00:18:05.343 --> 00:18:08.059
+The permission applies to the controller, person,
+
+00:18:08.059 --> 00:18:10.720
+records and purpose bound to that reviewed case.
+
+00:18:10.960 --> 00:18:15.268
+Changing the case or purpose changes the facts needed to establish permission.
+
+00:18:15.508 --> 00:18:19.861
+The medication example applies a simple review rule to a pair of medicines.
+
+00:18:20.101 --> 00:18:22.799
+A candidate pair must have a shared pathway,
+
+00:18:22.799 --> 00:18:27.154
+and exposure to both drugs must belong to the same patient and episode.
+
+00:18:27.394 --> 00:18:31.238
+An exposure from somebody else’s record cannot complete the pair.
+
+00:18:31.238 --> 00:18:35.968
+When the matching conditions hold, the conclusion is a duty to review that pair.
+
+00:18:36.208 --> 00:18:38.892
+Each example lets the reader trace a narrowly
+
+00:18:38.892 --> 00:18:41.814
+worded result back to the inputs that support it.
+
+00:18:42.464 --> 00:18:45.405
+I wrote Ultimate Neuro-Symbolic Reasoning for AI
+
+00:18:45.405 --> 00:18:48.284
+Engineers with Nibli as the running case study.
+
+00:18:48.524 --> 00:18:51.961
+The subtitle is Auditable Reasoning Engines with Logic,
+
+00:18:51.961 --> 00:18:55.648
+Proof Traces, and WebAssembly. The publisher is Orange AVA.
+
+00:18:55.888 --> 00:18:58.597
+The book follows the same syllogism we’ve just seen.
+
+00:18:58.837 --> 00:19:03.252
+It walks through the successful eating query and the missing bird witness,
+
+00:19:03.252 --> 00:19:07.070
+then applies the same approach to consent and medication review.
+
+00:19:07.720 --> 00:19:11.665
+Thank you. The QR code and address open the full Nibli playground.
+
+00:19:11.905 --> 00:19:15.348
+The Syllogism preset starts with the same three premises.
+
+00:19:15.348 --> 00:19:18.731
+The eating query traces them back to the given dog fact.
+
+00:19:18.971 --> 00:19:21.172
+The bird query shows what the engine returns
+
+00:19:21.172 --> 00:19:23.373
+when the knowledge base supplies no witness.
+

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "image": "screens/playground-5.png",
+  "sha256": "04a849eb05608a5cf74b0874580aee5e58a4d3ce33519389166580be20ebd46b",
+  "width": 890,
+  "height": 528,
+  "browser": "Chromium 143.0.7499.169 · local deployed Nibli playground · device scale 2",
+  "targets": {
+    "if-dog": [
+      [
+        339.5625,
+        282.78125,
+        202.84375,
+        34
+      ]
+    ],
+    "then-animal": [
+      [
+        573.5625,
+        282.78125,
+        296.4375,
+        34
+      ]
+    ],
+    "universal": [
+      [
+        136.78125,
+        282.78125,
+        171.625,
+        34
+      ]
+    ],
+    "adam-row": [
+      [
+        136.78125,
+        469.96875,
+        218.40625,
+        34
+      ]
+    ]
+  }
+}

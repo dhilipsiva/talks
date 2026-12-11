@@ -1,0 +1,3663 @@
+{
+  "schema": 1,
+  "entries": {
+    "rehearsal/takes/s01-01-b/s01-fact": {
+      "binding": {
+        "audio": "918b0f37cd205476f0253c164a840e60d13f9a7998be7fff73904f4fec345426",
+        "rate": 48000,
+        "samples": 115462,
+        "words": "9881a0a20a41c75b4f4243b87bac01c4b70d1d2838646963cf8a643e405e567e",
+        "definition": "9bc4fceee088adeaf3ac387b5228511a1761e5b1ced22e3006f98539cdd304bd",
+        "visual": "14040af46bc74ad9352baad2f9ead8c266929c39858f9dfc1f35b6b98d6e8b58"
+      },
+      "interval": {
+        "start": 6720,
+        "end": 62400
+      }
+    },
+    "rehearsal/takes/s01-01-b/s01-rule": {
+      "binding": {
+        "audio": "918b0f37cd205476f0253c164a840e60d13f9a7998be7fff73904f4fec345426",
+        "rate": 48000,
+        "samples": 115462,
+        "words": "9881a0a20a41c75b4f4243b87bac01c4b70d1d2838646963cf8a643e405e567e",
+        "definition": "6f997897b1178f1ed7653436252b92a3834d0c8dab9b869856af91768ce79d57",
+        "visual": "bb67c27f3a513bcf2cfbabaf901eea595c91ea8f7d52d30e0be2a9846b98f39f"
+      },
+      "interval": {
+        "start": 62400,
+        "end": 115200
+      }
+    },
+    "rehearsal/takes/s01-01-c/s01-01-c-adam-name": {
+      "binding": {
+        "audio": "f786f07bcaf99a24f344a5e6212825330a7e9a230ab71d3f1ed3845fce75a63c",
+        "rate": 48000,
+        "samples": 247906,
+        "words": "2de00fe044534a3b5a831f7759c6f34a0a8d8070f59d8eceebbc0aa3c392f9ae",
+        "definition": "40d81a9ecdfda7315d4a042cf2173b27fa56627334283515d751d1b4b6646752",
+        "visual": "0b6dea3414c1a2216ac224ce9287c2d6f74a8c005e149ad479e8387354ed9b45"
+      },
+      "interval": {
+        "start": 160800,
+        "end": 226080
+      }
+    },
+    "rehearsal/takes/s01-01-c/s01-01-c-general-dogs": {
+      "binding": {
+        "audio": "f786f07bcaf99a24f344a5e6212825330a7e9a230ab71d3f1ed3845fce75a63c",
+        "rate": 48000,
+        "samples": 247906,
+        "words": "2de00fe044534a3b5a831f7759c6f34a0a8d8070f59d8eceebbc0aa3c392f9ae",
+        "definition": "a412378d3538fb1f129a0e7ea6cb30a4792a9a1f68df5e96ed5ac06f00988c5c",
+        "visual": "b119aac51337b59fe4d8825048d62d625433f24c240dd345480bb83936a6cb48"
+      },
+      "interval": {
+        "start": 58080,
+        "end": 118080
+      }
+    },
+    "rehearsal/takes/s01-01-d/s01-result": {
+      "binding": {
+        "audio": "c70275ec1a692ef0abd3492ef9dc0dd55b368a283ef93e347ee6088c0cf9bfb6",
+        "rate": 48000,
+        "samples": 226209,
+        "words": "76d1ea738ab9cd12687708ae375edcc9ec17559e78b24f723ae3c43e2c5d0982",
+        "definition": "361d8d64530635acbf7b085c07bed853a7042d06ff6a30a41ea8423a67a22322",
+        "visual": "28293c2b5aa9836a46cd50b900ef5527fcccd68a7c097a18fcbe8404f13452d8"
+      },
+      "interval": {
+        "start": 195840,
+        "end": 218880
+      }
+    },
+    "rehearsal/takes/s01-01-e/s01-01-e-rule": {
+      "binding": {
+        "audio": "4f7604784742471a58a01463df7fd4f66433435e0d61e1b5b0a3a5049ef1cf49",
+        "rate": 48000,
+        "samples": 177101,
+        "words": "4bea6e99820c973729e35551260326921ba593d810b592c5d3b3e5810a6d9286",
+        "definition": "f84c6ec6d79324a9aa6c91a12316806fe44500eed5f3d613349f0acebdfc14e2",
+        "visual": "7d99d591cc546ec0886328f6d12bbb1fe071d105fe0abfabeb35f99302f9254a"
+      },
+      "interval": {
+        "start": 88320,
+        "end": 172800
+      }
+    },
+    "rehearsal/takes/s01-01/s01-01-two-premises": {
+      "binding": {
+        "audio": "a45bce17b992b7b5842b6a0366b5d7663b32759507173870de0666b831109f94",
+        "rate": 48000,
+        "samples": 141386,
+        "words": "0a2f57a14fc010e5cb1a35e0faac03b7f723bd834f7dcfef82fcc6cfb98bf651",
+        "definition": "bcbfdad72cb68deaa21d564cc87d3ccd2809c530697fe444a43e38b95b46b9e9",
+        "visual": "8c951602a96313cabd510023ebd87259e770259176064c172ce4f879c34062ce"
+      },
+      "interval": {
+        "start": 108480,
+        "end": 141386
+      }
+    },
+    "rehearsal/takes/s01-02-b/s01-02-b-dog-word": {
+      "binding": {
+        "audio": "8918383cdbce75b48f44d207fc7cbf44677e343543b9fc9414e0d31bf82cf9a8",
+        "rate": 48000,
+        "samples": 284059,
+        "words": "2fa39c8c0c3903e0763e4994b58d0588c4c6df1a69136cc1a1649369784ab6e3",
+        "definition": "90b8950861c9d4cb797a2d54a84b1ef9567ec6a64a110f3ce9c03e8b5a946543",
+        "visual": "5d37765706014466e9e3fd99f76c02d0336cf8336087c216d3f842f5df6bfd4f"
+      },
+      "interval": {
+        "start": 143040,
+        "end": 186720
+      }
+    },
+    "rehearsal/takes/s01-02-c/s01-02-c-follows": {
+      "binding": {
+        "audio": "520ee2b0af6face3461680f1e0f399af885b4340b6c4fef21d76a7bee2a0d3c4",
+        "rate": 48000,
+        "samples": 269872,
+        "words": "9e691087a57d53bfcabdc4021473df85b02507ca785aa17e6c37c0cc175f43fa",
+        "definition": "abe0622e34685a2ad9fde2e6c551cf18ae86639e9c88f0efa6962eb4edef73be",
+        "visual": "ddde7b8be12e97cfb90999d82c55285ed608eb2c6cdc660e064a674265cbde89"
+      },
+      "interval": {
+        "start": 234240,
+        "end": 268800
+      }
+    },
+    "rehearsal/takes/s01-02-c/s01-02-c-rules-text": {
+      "binding": {
+        "audio": "520ee2b0af6face3461680f1e0f399af885b4340b6c4fef21d76a7bee2a0d3c4",
+        "rate": 48000,
+        "samples": 269872,
+        "words": "9e691087a57d53bfcabdc4021473df85b02507ca785aa17e6c37c0cc175f43fa",
+        "definition": "63713976f18013628e32b6a0e0bde223be7896148a0a6c95b88454263160f908",
+        "visual": "d652ee2a29f9dbc4ffa8a1822bd416bb673cd1a55153f9aeb84f29046ab9aba8"
+      },
+      "interval": {
+        "start": 153600,
+        "end": 195840
+      }
+    },
+    "rehearsal/takes/s01-02-d/s01-02-d-reasoner": {
+      "binding": {
+        "audio": "38c92f0023fd762b8ea743258e57dde3acaaff9cfb63a9a3841f04f5d3b9ce13",
+        "rate": 48000,
+        "samples": 122198,
+        "words": "21ff924d6180accf7dec0aad480740eb5a3fe70e8a0afc46c7d4dbe3bca623a8",
+        "definition": "d77054d883e9794e5739201d937cd0ac65b504e0ca0784762c593640e409922a",
+        "visual": "6d257e1352ab32f5933be9a548b127a857199f4c8f360f733318f6d7ffd70e70"
+      },
+      "interval": {
+        "start": 36480,
+        "end": 85440
+      }
+    },
+    "rehearsal/takes/s01-02/s01-02-adam-name": {
+      "binding": {
+        "audio": "2a0ba9780ccc25766a08074bfad42f7dfa7c0761e574409cd44bbd648bdc0dfc",
+        "rate": 48000,
+        "samples": 181595,
+        "words": "30d9975cc7bcfa25a179f97007a807c027c3de77463959afd096a2863f1ad05e",
+        "definition": "5adc94ed0d3a6d02fce0fb983fd4f1a40161fc5d6730e44925e77baeb8ee40d4",
+        "visual": "efef10518893cd2d8cf521080890442548a190e272679fe47b1b7376dea55a41"
+      },
+      "interval": {
+        "start": 137280,
+        "end": 176640
+      }
+    },
+    "rehearsal/takes/s01-02/s01-02-symbols": {
+      "binding": {
+        "audio": "2a0ba9780ccc25766a08074bfad42f7dfa7c0761e574409cd44bbd648bdc0dfc",
+        "rate": 48000,
+        "samples": 181595,
+        "words": "30d9975cc7bcfa25a179f97007a807c027c3de77463959afd096a2863f1ad05e",
+        "definition": "a030c0b39d9d1a31a9f190d4a37255773c54459148782272a07aefe181a29b6e",
+        "visual": "0643e726ef74b16a3e34c77e96a559b8c7b3f51d4ed2617bc6db2d8c2f5b065f"
+      },
+      "interval": {
+        "start": 19200,
+        "end": 87840
+      }
+    },
+    "rehearsal/takes/s02-01-b/s02-01-b-forall": {
+      "binding": {
+        "audio": "f1da51352a9ef591ed34de6e7ca5b6fd052639ea96480234e0e52213774ea6cb",
+        "rate": 48000,
+        "samples": 281963,
+        "words": "d9fac5f065b785cc115527a8fb26dc2b3bc9be81f3e615ff5e2ec00b38c2e02c",
+        "definition": "e30f8ebdc36052632a17b542897aacaf2cf4956e4c352e349338cd6e08b5213b",
+        "visual": "0b843c2bf4d9a054b453586b8cceb5b22d18732c93334bec4998d705f228c4c3"
+      },
+      "interval": {
+        "start": 243360,
+        "end": 276480
+      }
+    },
+    "rehearsal/takes/s02-01-b/s02-logic": {
+      "binding": {
+        "audio": "f1da51352a9ef591ed34de6e7ca5b6fd052639ea96480234e0e52213774ea6cb",
+        "rate": 48000,
+        "samples": 281963,
+        "words": "d9fac5f065b785cc115527a8fb26dc2b3bc9be81f3e615ff5e2ec00b38c2e02c",
+        "definition": "febe31e872b558bf2b3c6dfc89bfeab78ad65a955da09321deded74e9b905495",
+        "visual": "181ff938bd06c005ce97dcebe6401253be28de250112e7c7a3c145085a2c1d3c"
+      },
+      "interval": {
+        "start": 7200,
+        "end": 148800
+      }
+    },
+    "rehearsal/takes/s02-01-c/s02-01-c-animal-term": {
+      "binding": {
+        "audio": "9512b4e2aecb1a8e6ce5c54d47537f9bd8a2c60fe07c557e77abb4cc923319a0",
+        "rate": 48000,
+        "samples": 289353,
+        "words": "a0c7c387f0aea84ee319a22e588b555b1b33fc937e9cc609dc978bcb05dc7d74",
+        "definition": "7c7421f396d1f342494c6e843a5b7019e9118d9a69f262caa47f2b91f29f2437",
+        "visual": "e1ccea396e2d4ceb0c568ed18d9f1a6b46be65b6a30c1b8d1e5beb61f37c0695"
+      },
+      "interval": {
+        "start": 186240,
+        "end": 228480
+      }
+    },
+    "rehearsal/takes/s02-01-c/s02-01-c-dog-test": {
+      "binding": {
+        "audio": "9512b4e2aecb1a8e6ce5c54d47537f9bd8a2c60fe07c557e77abb4cc923319a0",
+        "rate": 48000,
+        "samples": 289353,
+        "words": "a0c7c387f0aea84ee319a22e588b555b1b33fc937e9cc609dc978bcb05dc7d74",
+        "definition": "ebfc4b2416074a416d89f8ffeb29dd5340c81ec47a3f53dfcb2ade5a108d3b2b",
+        "visual": "23670300106361422c0ef31dd7ecaabcd945e91a082196f636847e18ed2115ac"
+      },
+      "interval": {
+        "start": 115680,
+        "end": 173280
+      }
+    },
+    "rehearsal/takes/s02-01-d/s02-01-d-arrow": {
+      "binding": {
+        "audio": "f6ed51875e84cdd0c5b1db09fea4f78ba72791ad62afc2ffaadb33b124527269",
+        "rate": 48000,
+        "samples": 283505,
+        "words": "8c884a2e2d487486f36f9a7846ce4f380911a8bc1efedbf6d8cddec8c83ba360",
+        "definition": "f3510ddbb16debf53eddc7270d3518dbed99f052cecda4c4e18b751ee27f66d6",
+        "visual": "5e6f546bc565b1e1ccc63c0d6f6a6db6a774cbcd3d2b9af0b0484d0e8a96455d"
+      },
+      "interval": {
+        "start": 55680,
+        "end": 112800
+      }
+    },
+    "rehearsal/takes/s02-01/s02-01-english": {
+      "binding": {
+        "audio": "a8534d96f08577f9c1eb1853d99f17baf0fb604a3f0492f7f2f8e62612552da2",
+        "rate": 48000,
+        "samples": 288514,
+        "words": "53f5b3d2353b332fae5649f2677a5283748ec220fedeecaca97c11fcf3af89c9",
+        "definition": "7820b37ebed3be21b7653ee0e547b2b786862102a5934564f25693d4941aac03",
+        "visual": "f19daa7c767e99f5b2f90c78cd398aa3a66754fa6f6b6d23533734c0b2c9f118"
+      },
+      "interval": {
+        "start": 220800,
+        "end": 284160
+      }
+    },
+    "rehearsal/takes/s02-02-c/s02-02-c-animal-term": {
+      "binding": {
+        "audio": "381c96f50c0a7895c449870bce4185525e1587bc9416d38d5202c95634613b42",
+        "rate": 48000,
+        "samples": 307936,
+        "words": "927c6650b55cd813f18461c8caf11f80f148d109b74cade29440473850939b4d",
+        "definition": "a616d7898bf5040fc1c2a3c2e1e4960cdc849eb9d5242f2095e2b7da029d1fc6",
+        "visual": "6774bad9eafc4ec1adc2451053fee6ac359531df277cb73c793f66f24e67ab2d"
+      },
+      "interval": {
+        "start": 248160,
+        "end": 299520
+      }
+    },
+    "rehearsal/takes/s02-02-c/s02-02-c-dog-test": {
+      "binding": {
+        "audio": "381c96f50c0a7895c449870bce4185525e1587bc9416d38d5202c95634613b42",
+        "rate": 48000,
+        "samples": 307936,
+        "words": "927c6650b55cd813f18461c8caf11f80f148d109b74cade29440473850939b4d",
+        "definition": "afd1dbc818c11d1d6da4da330982adafb3874b4eb48df1b14583f09e98913d2e",
+        "visual": "b6ef7456b1e12d23f45c74cb14ffdf251c5daedffc74b6a28f3376910924ab6d"
+      },
+      "interval": {
+        "start": 71040,
+        "end": 102240
+      }
+    },
+    "rehearsal/takes/s02-02/s02-02-pred-name": {
+      "binding": {
+        "audio": "550d802722c84928813f1e1130d783ba5a3b48ce11045511ecb69b0e07547ced",
+        "rate": 48000,
+        "samples": 275981,
+        "words": "2c999e8a3f821e9f08bd990d4bc733e2f68f1ba03f6eb20ba9b26e9eba171971",
+        "definition": "f1b3478f96a3061d6606a28682dc6c3609ce60b14e443463264d30eb06b23fb1",
+        "visual": "34a1e2ee56daec480c02aab85981ac4cc70630ab7dbe8feed55ef176573a7fcb"
+      },
+      "interval": {
+        "start": 31200,
+        "end": 124320
+      }
+    },
+    "rehearsal/takes/s02-02/s02-predicate": {
+      "binding": {
+        "audio": "550d802722c84928813f1e1130d783ba5a3b48ce11045511ecb69b0e07547ced",
+        "rate": 48000,
+        "samples": 275981,
+        "words": "2c999e8a3f821e9f08bd990d4bc733e2f68f1ba03f6eb20ba9b26e9eba171971",
+        "definition": "c090d2fbf267ca46cf63a8bb8f32731c07a9b9feddef5bbdcdf162cfe9f7e391",
+        "visual": "2a0b73dc7a73f19b2871508b4a1d2dbb071fca36f033d5f860c1e4cdba0f993b"
+      },
+      "interval": {
+        "start": 124320,
+        "end": 264960
+      }
+    },
+    "rehearsal/takes/s02-03-b/s02-03-b-kr-output": {
+      "binding": {
+        "audio": "6a5fc828007ff0fa1194651323e28d952c7f0db989577b00b971e721ba5907be",
+        "rate": 48000,
+        "samples": 356986,
+        "words": "2b7da1f9a0b83d2367abb706fbaada7d4cec339924d5032c6e96ee7f5be33570",
+        "definition": "fa7d3d40864e7b5d2966943d26b022addd6615223a47175c2be0f669afab4009",
+        "visual": "6e997d0a4c75c6b6b3e7a7bb442dbfbb7c3f0dae44157d457074bf6ae4ca63c8"
+      },
+      "interval": {
+        "start": 118080,
+        "end": 192000
+      }
+    },
+    "rehearsal/takes/s02-03-c/s02-03-c-execute": {
+      "binding": {
+        "audio": "b7434251cf77ded519ba1d6ce579eb6454e4c5896f71bc70b3672372c9b6d961",
+        "rate": 48000,
+        "samples": 393019,
+        "words": "8f6f12c383dc39ae9be32f5cb9616ae4cf5f965a1c3230e47ec410925155ac13",
+        "definition": "c36ca149e820aa2007ce74f894004a522bb2d312317b9031446ceac8d072c4c7",
+        "visual": "6f7a41397f0a50ffba042c4c0bb54f9b0ab6e766f74b1121a9a28be3ac6a7582"
+      },
+      "interval": {
+        "start": 317280,
+        "end": 381120
+      }
+    },
+    "rehearsal/takes/s02-03-c/s02-03-c-valid": {
+      "binding": {
+        "audio": "b7434251cf77ded519ba1d6ce579eb6454e4c5896f71bc70b3672372c9b6d961",
+        "rate": 48000,
+        "samples": 393019,
+        "words": "8f6f12c383dc39ae9be32f5cb9616ae4cf5f965a1c3230e47ec410925155ac13",
+        "definition": "5f04947bb8d408ae49676ba0a076d0ca0ecff3c75d160032424ce09064e20756",
+        "visual": "aa6f6430a28e680ddfee1c5e91de09e7c632c5fa7ffa0a67d272f5da394a018c"
+      },
+      "interval": {
+        "start": 177600,
+        "end": 252960
+      }
+    },
+    "rehearsal/takes/s02-03/s02-03-kr-input": {
+      "binding": {
+        "audio": "68170f587e01c4b2dcb42934274d6a192f7cc25087f37cab5eb98d4000c1fbac",
+        "rate": 48000,
+        "samples": 301652,
+        "words": "5494a894e77ee89c6bb2ba7930a382f69147abb8b3a11a5ea20567f563ba66c3",
+        "definition": "8ed088ddeee2548148d2c09a335c57d799d57d23af2fc357b168e7f4ba1b407b",
+        "visual": "ee42da3226b346ec00d9a01d3d38ca5a4e6179b44a5ea945eb522257f1df143a"
+      },
+      "interval": {
+        "start": 268800,
+        "end": 299520
+      }
+    },
+    "rehearsal/takes/s02-03/s02-kr": {
+      "binding": {
+        "audio": "68170f587e01c4b2dcb42934274d6a192f7cc25087f37cab5eb98d4000c1fbac",
+        "rate": 48000,
+        "samples": 301652,
+        "words": "5494a894e77ee89c6bb2ba7930a382f69147abb8b3a11a5ea20567f563ba66c3",
+        "definition": "1ab05a05e2ce7f8d57e1469230570f52c43e910f73760ac020c43ebc30829a1a",
+        "visual": "4ab89297d1e544b8e06848e80020e53b3c835b10a5b01a453db05ec0db00db89"
+      },
+      "interval": {
+        "start": 7200,
+        "end": 146880
+      }
+    },
+    "rehearsal/takes/s03-01-b/s03-source": {
+      "binding": {
+        "audio": "ee37a64b1dc974914130b8d318e35f162ec8a27126424188eab2870b2f2e1866",
+        "rate": 48000,
+        "samples": 331247,
+        "words": "4e26cb702a070bc5c86ceb2ec9703325e9f402ffbc40642bc7430185f40db6de",
+        "definition": "e2ef47737aceda6ed5ae16d67a693bd6beb590a3c3049197e1089d10b1e33ec5",
+        "visual": "834fa6dbe410f14d288fc9c340201db09ba9f0c3b19daf4ea82e9137e1a9b5c2"
+      },
+      "interval": {
+        "start": 10560,
+        "end": 42240
+      }
+    },
+    "rehearsal/takes/s03-01/s03-01-preset-name": {
+      "binding": {
+        "audio": "e7098009567b37413a904907d03d86e58aebd9b6bbe5726dede91f90aec7d4ba",
+        "rate": 48000,
+        "samples": 349730,
+        "words": "62bb201451bd27cd792482f34d738acfa9b933398f43b79eda9283413953365f",
+        "definition": "fb066a391f562dc0f30fd6359fce1cef1f45405a42c19e490c3321f673fce948",
+        "visual": "475e5785343c33a8e8d19fdff5c0a05ced80c255ff00d4cbdbbea3ba7c6f4a5e"
+      },
+      "interval": {
+        "start": 80160,
+        "end": 120480
+      }
+    },
+    "rehearsal/takes/s03-01/s03-01-triad-name": {
+      "binding": {
+        "audio": "e7098009567b37413a904907d03d86e58aebd9b6bbe5726dede91f90aec7d4ba",
+        "rate": 48000,
+        "samples": 349730,
+        "words": "62bb201451bd27cd792482f34d738acfa9b933398f43b79eda9283413953365f",
+        "definition": "537e5c72629458a8277649ce7a839f241bd3087fc1a87e07ad35f8d460eed9f0",
+        "visual": "5628a340edcad2e4e0666abd722acc1dfd9a137deb7736c6b1c94a88a51a7fff"
+      },
+      "interval": {
+        "start": 303360,
+        "end": 349730
+      }
+    },
+    "rehearsal/takes/s03-02-b/s03-02-b-dogs-rule": {
+      "binding": {
+        "audio": "c3047f8897bba3d9c993e174e75b4bf916b0279c556eb3dd6be10f8dde6aa67b",
+        "rate": 48000,
+        "samples": 149167,
+        "words": "49d5e32bb7413999bbc2a57686fa1f9db01faaa8e62cf2c64703368099fafb8a",
+        "definition": "658cecc304b74b9dcde1a42dd9809dd760991c6cf249a0e71afb61dbc7c10836",
+        "visual": "05f1db2bbb129ab0a15a91463e8d9172a9e724e346b61c4a58c9903c5443e01c"
+      },
+      "interval": {
+        "start": 7680,
+        "end": 86880
+      }
+    },
+    "rehearsal/takes/s03-02-b/s03-02-b-eating-rule": {
+      "binding": {
+        "audio": "c3047f8897bba3d9c993e174e75b4bf916b0279c556eb3dd6be10f8dde6aa67b",
+        "rate": 48000,
+        "samples": 149167,
+        "words": "49d5e32bb7413999bbc2a57686fa1f9db01faaa8e62cf2c64703368099fafb8a",
+        "definition": "c1ef031e36bd54248554435a4961dda5855ecdf880ff50a54dba4fe1677d95e8",
+        "visual": "0f639a3f32a52e1c22b532d6357e16a46394d66efc79e1859e9d1f990d0681c6"
+      },
+      "interval": {
+        "start": 86880,
+        "end": 139200
+      }
+    },
+    "rehearsal/takes/s03-02-c/s03-02-c-adam-fact": {
+      "binding": {
+        "audio": "3a9a21793abb30a4851ed8f7a3dba374b2d9b4ddeeced9d1c8809c6b0b9e0bc1",
+        "rate": 48000,
+        "samples": 201505,
+        "words": "a243036cafb749086312407405555b9de39025b3e292ed1acb2e767126b359a1",
+        "definition": "ca1423354ac3e34a229120facc5d6137654a79192a73fce308c80a15f913f790",
+        "visual": "2a61222773ad53057781dd95ae15fd501d1b00aff3aef853d4b270d52541e707"
+      },
+      "interval": {
+        "start": 154080,
+        "end": 195840
+      }
+    },
+    "rehearsal/takes/s03-02-c/s03-fact": {
+      "binding": {
+        "audio": "3a9a21793abb30a4851ed8f7a3dba374b2d9b4ddeeced9d1c8809c6b0b9e0bc1",
+        "rate": 48000,
+        "samples": 201505,
+        "words": "a243036cafb749086312407405555b9de39025b3e292ed1acb2e767126b359a1",
+        "definition": "7c82711e3f1a90124f71ea3abd372a92ecf67b4da84946a94e0b0a990013aee1",
+        "visual": "0cd8ed7b906f00710fb1287f342ffba729fdc6ae5dc61eea9d227af3f2357f57"
+      },
+      "interval": {
+        "start": 43680,
+        "end": 154080
+      }
+    },
+    "rehearsal/takes/s03-02-d/s03-02-d-eating-rule": {
+      "binding": {
+        "audio": "d936e3664ddbc502ac981f681d82604ea76ad8445936ee8b908f2eb4b8d81ae5",
+        "rate": 48000,
+        "samples": 200269,
+        "words": "17dcf1e0c89deb416d3835ad4b202caa6c7d4f4a4c424a2f5f11093f411ac9e6",
+        "definition": "100355e6cf5ef1b554db633873b839410a0db8d7c9542cfd7b9628256b4ea67b",
+        "visual": "60c1d292c81ee52b9379d6f7ebe8f895ac951fa06a56ebd32e78157f1772fefc"
+      },
+      "interval": {
+        "start": 146400,
+        "end": 200269
+      }
+    },
+    "rehearsal/takes/s03-02-e/s03-02-e-dogs-rule": {
+      "binding": {
+        "audio": "186655eb549319bf558607d8cea8508e659ec027735b601179a0d26379856d3d",
+        "rate": 48000,
+        "samples": 212661,
+        "words": "20f495fd9f253efd7e0ed72fafd219a44f00febc43cbde6a759536420e4adad9",
+        "definition": "ca7761946e02843459e9c730c58f6f3d656468a41cc582dc8562654326642481",
+        "visual": "de3ab57256e1f71cafe9f03f3922702f7d97a7ff68ec9b86323394b6443af661"
+      },
+      "interval": {
+        "start": 35520,
+        "end": 102240
+      }
+    },
+    "rehearsal/takes/s03-02-e/s03-02-e-eating-rule": {
+      "binding": {
+        "audio": "186655eb549319bf558607d8cea8508e659ec027735b601179a0d26379856d3d",
+        "rate": 48000,
+        "samples": 212661,
+        "words": "20f495fd9f253efd7e0ed72fafd219a44f00febc43cbde6a759536420e4adad9",
+        "definition": "cd24c28cec26fcc498726d9af55e30ed33c616eb51b73b94a445dd4b068fa11f",
+        "visual": "f8cbd235b71d5f355b18fc06a73b23125172c2aabb3c0eda0e7294f0ab601cc3"
+      },
+      "interval": {
+        "start": 148320,
+        "end": 203520
+      }
+    },
+    "rehearsal/takes/s03-02/s03-rules": {
+      "binding": {
+        "audio": "1dbc4e61df8e88d2afc7d00a5952a9d5a0cfff570c089813220825f3bbc7d7ad",
+        "rate": 48000,
+        "samples": 96566,
+        "words": "8ca11eb0ce659a78c72cd0ed63e0e44065aeb84dfa98787338e513184026d922",
+        "definition": "7769f0c84a80f381774c59b651241ea235b0837cadb767cda08d8e1b2542c596",
+        "visual": "3b4b06e107faf6853e123a5892cb18b51fc5fe6fc6ed16a747d2d1eda484a6dd"
+      },
+      "interval": {
+        "start": 33120,
+        "end": 96000
+      }
+    },
+    "rehearsal/takes/s04-01-b/s04-01-b-web-comment": {
+      "binding": {
+        "audio": "543e609162f72e5f220c92618a7a23073109632ea3a10fedaa5016d304763afe",
+        "rate": 48000,
+        "samples": 362690,
+        "words": "f1c92a787d8617d6c535adcd72ac4a3d64f4a082b0cce498607ad3d83c41c829",
+        "definition": "d5ede88792cd06c264107c5aa3fe0ce78ce35dd3f8b3033c11fc72a5a162bca7",
+        "visual": "3156c1e43a1597f059a69f9dd10223065640e0dced1ae7c98d3679f7ccc63f71"
+      },
+      "interval": {
+        "start": 137760,
+        "end": 178560
+      }
+    },
+    "rehearsal/takes/s04-01/s04-kr": {
+      "binding": {
+        "audio": "f93ef6adfd9d2d8650786e5621b088651cf8b38cb4a2127c4016ad8fd0f5c195",
+        "rate": 48000,
+        "samples": 292367,
+        "words": "2e4ed043595d4ab611fc8c9e81bd17e3415dfc0aa9d15740e6908e9be66eff66",
+        "definition": "0d1f39de3a8921f727f1fc1aa91f210a06933f35526e3db0c47f3454cea3d2d9",
+        "visual": "498e238551ddf17c985099eeb5cb9d09a396ee6f8d2e45d90c7f395574c21cfd"
+      },
+      "interval": {
+        "start": 202080,
+        "end": 284160
+      }
+    },
+    "rehearsal/takes/s04-02-b/s04-02-b-period": {
+      "binding": {
+        "audio": "52a5c4144f7f599f3a4597b897e3c773b32f3a16f7f9e51e406a80afd0687f8e",
+        "rate": 48000,
+        "samples": 293343,
+        "words": "e5a683450144f1cb30755810d061343baeb410f98781b188068675bf896a2b2e",
+        "definition": "18f3fd2d216c0c649bb203c43304e2c1df2caf8a45a9f82abc44aa0ea47892a7",
+        "visual": "a1fac641c2b92834309732c563875fbe1d53a1a0b2a7fc9bcf148cf6bd41b238"
+      },
+      "interval": {
+        "start": 260160,
+        "end": 284160
+      }
+    },
+    "rehearsal/takes/s04-02-b/s04-02-b-web-dog-fact": {
+      "binding": {
+        "audio": "52a5c4144f7f599f3a4597b897e3c773b32f3a16f7f9e51e406a80afd0687f8e",
+        "rate": 48000,
+        "samples": 293343,
+        "words": "e5a683450144f1cb30755810d061343baeb410f98781b188068675bf896a2b2e",
+        "definition": "fd209913cd9ab4ca3995939aa8f030f8b85ab2c146b4f7c2c1ab3aded0210ef4",
+        "visual": "342734dc6d19d834e78065db3ba052585c8c0828fcb4547893c43ec3c34fe59b"
+      },
+      "interval": {
+        "start": 42720,
+        "end": 95040
+      }
+    },
+    "rehearsal/takes/s04-02-c/s04-02-c-fact": {
+      "binding": {
+        "audio": "b9c9dcad65977c9ecfba864646b937fcf88c9eadc18f7bbde00a7eac99ce5f29",
+        "rate": 48000,
+        "samples": 343581,
+        "words": "a0bf7f3af85e97cf321fec9d118e5ec7604cec6cf3a42f0dec9ea0d9ba510034",
+        "definition": "34a2ea00e0a3478e778a080b442b8b57b90f6e682a5a4459ee9b95db54702e47",
+        "visual": "6c5eb9fcc5d825ce47cfa4950d994efb4c090c11872679f7d52c38028e8ad9ec"
+      },
+      "interval": {
+        "start": 216960,
+        "end": 266400
+      }
+    },
+    "rehearsal/takes/s04-02/s04-first": {
+      "binding": {
+        "audio": "4c6b5f8f0295659c2a48241d6347a4afbff8141a8967e5ad515fce5f86cb42a8",
+        "rate": 48000,
+        "samples": 264015,
+        "words": "4f3489fe9302c4522e8651168100cb13288555cc1b1f458bd85ef60aa0404edb",
+        "definition": "cac8b2baf6dfd091f3cb5ecf223dd9c111db2c1f5f43cb09f17f34d8a6ebb983",
+        "visual": "9dbf5608a8e4cc0573b0a085029bd059506ab053e917f0b8616aeec796d412c0"
+      },
+      "interval": {
+        "start": 14400,
+        "end": 124800
+      }
+    },
+    "rehearsal/takes/s04-02/s04-second": {
+      "binding": {
+        "audio": "4c6b5f8f0295659c2a48241d6347a4afbff8141a8967e5ad515fce5f86cb42a8",
+        "rate": 48000,
+        "samples": 264015,
+        "words": "4f3489fe9302c4522e8651168100cb13288555cc1b1f458bd85ef60aa0404edb",
+        "definition": "74d0f8188faa745b09231fa83eccef1daaa92503375c73022c81caa43118a4b6",
+        "visual": "425fabd668299bc3c05da78cc11d9d102aed95c4e6c5c3115903a0b090722a83"
+      },
+      "interval": {
+        "start": 139200,
+        "end": 261120
+      }
+    },
+    "rehearsal/takes/s04-03-b/s04-03-b-web-rule-one": {
+      "binding": {
+        "audio": "f9fe8546d88609c42dd411a91f763a94fd29087afb3042f683b9651f3dbb91cc",
+        "rate": 48000,
+        "samples": 282228,
+        "words": "b35c59d100151c1f31e7d3829c063b9a4b43e5fb051917c9244754d0d818bc3a",
+        "definition": "e198167788d619486df498bd2739b376882497f3e965dc778f063f222fbc2410",
+        "visual": "8a764125b12234c5f4f905e0bfc59cfc7aa55746815e7280b1e67f419f925905"
+      },
+      "interval": {
+        "start": 11520,
+        "end": 114240
+      }
+    },
+    "rehearsal/takes/s04-03-b/s04-fact": {
+      "binding": {
+        "audio": "f9fe8546d88609c42dd411a91f763a94fd29087afb3042f683b9651f3dbb91cc",
+        "rate": 48000,
+        "samples": 282228,
+        "words": "b35c59d100151c1f31e7d3829c063b9a4b43e5fb051917c9244754d0d818bc3a",
+        "definition": "024718fdb88d56d06615cc3d98f76d759ae4ed65f0a6994b3da317e83a0d9a0b",
+        "visual": "d65fb8e3f17c9b5c93ec46cbddcecbbc8890049586cc34d900d762115a47c27c"
+      },
+      "interval": {
+        "start": 114240,
+        "end": 212160
+      }
+    },
+    "rehearsal/takes/s04-03/s04-03-web-rule-zero": {
+      "binding": {
+        "audio": "79836af87168e102181add8b4a95566f03a2bb45a1420d9783554e7d86cbed20",
+        "rate": 48000,
+        "samples": 359515,
+        "words": "6d3b0e701875fb01a879984af9528e0f588646634d029d80e7893ec884ddd7ef",
+        "definition": "2e87e9e20a2439823c562093b9299e8b73e85c5ce658859116876b319b5a5b6a",
+        "visual": "54851620e7f4e4b37288d01cb91151281225db651a6a0f2ec11b962fbe523329"
+      },
+      "interval": {
+        "start": 276960,
+        "end": 329760
+      }
+    },
+    "rehearsal/takes/s05-01-b/s05-01-b-web-if-dog": {
+      "binding": {
+        "audio": "3ebcfc7754e2625bbf1f78afda8a48052a1be9561809dd7c65258652775ea2e9",
+        "rate": 48000,
+        "samples": 372089,
+        "words": "b928da301e0686381bd820c876e87a6e932e192b241cf6a5a83e3d7dc9a22db0",
+        "definition": "062608b3d82c89e6a1a703e5c7909e5ab9397f8181068f45e57a8ed8831e4e8c",
+        "visual": "2abaf567d380382ab2bacbe8df287c50461c611caeb748429cc0db61a68f6f1d"
+      },
+      "interval": {
+        "start": 250080,
+        "end": 279840
+      }
+    },
+    "rehearsal/takes/s05-01-b/s05-01-b-web-then-animal": {
+      "binding": {
+        "audio": "3ebcfc7754e2625bbf1f78afda8a48052a1be9561809dd7c65258652775ea2e9",
+        "rate": 48000,
+        "samples": 372089,
+        "words": "b928da301e0686381bd820c876e87a6e932e192b241cf6a5a83e3d7dc9a22db0",
+        "definition": "938cae2c5965d9c7f8e5cd0d42b7c36f428a55cd7fdc16d105fc806b9c7eb96b",
+        "visual": "193799fdc5830bd323bff55be887c1f6e7ceb24b8cd2be930a43ed7eaeaae1ac"
+      },
+      "interval": {
+        "start": 336000,
+        "end": 364800
+      }
+    },
+    "rehearsal/takes/s05-01-b/s05-01-b-web-universal": {
+      "binding": {
+        "audio": "3ebcfc7754e2625bbf1f78afda8a48052a1be9561809dd7c65258652775ea2e9",
+        "rate": 48000,
+        "samples": 372089,
+        "words": "b928da301e0686381bd820c876e87a6e932e192b241cf6a5a83e3d7dc9a22db0",
+        "definition": "158c9fd235f81a406c03fa6ac62666a9756771380606320f757de4caf5829ee5",
+        "visual": "c8793cc3e21c6aa79c7915d7d7bb288b413da0619df39b03dc2050dc5350467a"
+      },
+      "interval": {
+        "start": 89280,
+        "end": 188160
+      }
+    },
+    "rehearsal/takes/s05-01/s05-back": {
+      "binding": {
+        "audio": "47328c9f1a7a43c0292c98e90c9e1763643756713834670f6f6c4e8816374b34",
+        "rate": 48000,
+        "samples": 241600,
+        "words": "b48b2b4e8eb108a5408c6150d14d4d0698d8fed140f8564fa30e625712c3b748",
+        "definition": "19baae3588debd1cce3303f0414be4a5634a1e1d22a832eab142acf0c4a8dd98",
+        "visual": "efba8259c0160d60304ba37e1294ab2e7674598c0edeee30bc4d6fd952f8562d"
+      },
+      "interval": {
+        "start": 45600,
+        "end": 99840
+      }
+    },
+    "rehearsal/takes/s05-02-b/s05-02-b-dog-first": {
+      "binding": {
+        "audio": "7bec5652127e5ee3a811eacf9653e943aebca098cbad5d91f7bb50b1e6a8ca47",
+        "rate": 48000,
+        "samples": 204362,
+        "words": "edd676701f9cf0c46f4289b7eb5850f1970ef35c37d0cfe5d28cc61b405630ea",
+        "definition": "a9d8685d646991337930a0cdc517b15538bd54d280007211aa0680ef8733b021",
+        "visual": "a747c5c78007f837a12c7be9f2e45e6a0fa316830c53def2019e9a24d889b105"
+      },
+      "interval": {
+        "start": 6240,
+        "end": 47520
+      }
+    },
+    "rehearsal/takes/s05-02-b/s05-02-b-web-then-animal": {
+      "binding": {
+        "audio": "7bec5652127e5ee3a811eacf9653e943aebca098cbad5d91f7bb50b1e6a8ca47",
+        "rate": 48000,
+        "samples": 204362,
+        "words": "edd676701f9cf0c46f4289b7eb5850f1970ef35c37d0cfe5d28cc61b405630ea",
+        "definition": "5e98c367d7be035ab2f97304d42b6b034f8ebf1083dd0e38d2ff6d4415043928",
+        "visual": "db81851a987374b18b57c98474e62c0f90811c33b45bd9e4a61c484c781d4640"
+      },
+      "interval": {
+        "start": 158880,
+        "end": 199680
+      }
+    },
+    "rehearsal/takes/s05-02-c/s05-02-c-species-open": {
+      "binding": {
+        "audio": "7b7dfef1923975ceaf4589a9652beb0e71d935d5f7aca273104c8cf8cca27f91",
+        "rate": 48000,
+        "samples": 422803,
+        "words": "4863fb40745d821dcf0562c02e0e18ad67790690a3cce7959a91358289f12e8d",
+        "definition": "c2b6666a1aa4222d8f27538e8c57b2ead313ee16de7e490e693873cfa0a9f3d0",
+        "visual": "e850549e56274c1afa6b12f1e76c283cccd8a54fddc6e97ed0b11455efb31dfd"
+      },
+      "interval": {
+        "start": 88800,
+        "end": 154080
+      }
+    },
+    "rehearsal/takes/s05-02-d/s05-02-d-web-adam-row": {
+      "binding": {
+        "audio": "fbfff5ccd1c0f99bbd0f829a4f281d6079a5c114db08d9a926ccee5878769839",
+        "rate": 48000,
+        "samples": 274164,
+        "words": "73d3f3f98dfb530099579caffb3c506fdb54ad454855fda6c531a407947fcaea",
+        "definition": "47792e01683f0180d4f3492458aff996cf638bcb7efd64eacba5d23d609cbaa6",
+        "visual": "464e65ceecaaa3b8098b3bb3c595643e3730265de9f074f43c3427391cecb75e"
+      },
+      "interval": {
+        "start": 113280,
+        "end": 165600
+      }
+    },
+    "rehearsal/takes/s05-02/s05-direction": {
+      "binding": {
+        "audio": "c1fb0c2687b0222fd21e42eb65d0caece2481023753013d82e40e6deca99b3ea",
+        "rate": 48000,
+        "samples": 146360,
+        "words": "272ddfc42e8394c51f3495f36e62d718ab5c85661549a52f496fe42eed554315",
+        "definition": "711553013282c64ba20dc6783c9e3f779d2d9c0bec367bf64b569dcfd4848e22",
+        "visual": "0168d0801a15ff2cf70a9b120db26cc0bf5d5fd65d92bdb17430415522826013"
+      },
+      "interval": {
+        "start": 43680,
+        "end": 88800
+      }
+    },
+    "rehearsal/takes/s06-01-b/s06-01-b-web-eats-goal": {
+      "binding": {
+        "audio": "01e2c46778e35b53adc256254a8aa4e108bd2f8557789b40258e63b8c7ccc0da",
+        "rate": 48000,
+        "samples": 150867,
+        "words": "862741f7bb846f92b46fecc8f782523fba06b786f4540cecc93c83b307eb5fc1",
+        "definition": "5d136d3ae20501294a539dd4eb51d3becebf7b89ed4620cc47a75313268e9fc6",
+        "visual": "65ba731235be518506c51c7677d31820f81e294636a003a6398070a78d5a4ef8"
+      },
+      "interval": {
+        "start": 19200,
+        "end": 73440
+      }
+    },
+    "rehearsal/takes/s06-01-c/s06-01-c-web-given": {
+      "binding": {
+        "audio": "b2bf8cf5a6324a508e3dc99dbc50619af59cb62cd7b59e1c993f3f065133be84",
+        "rate": 48000,
+        "samples": 176463,
+        "words": "b2208a8c91a2c46c003d61a29aeadd06948a5496828b9c06a76f1a392744ac49",
+        "definition": "e86e26934a46442099527fb6dd4b4a7effa002f2040830894f3d9425702a4e85",
+        "visual": "2ac018b35a209b364c13c4c8329a58ca5e84136f952ee1bfcfbaa43ea2ed42ec"
+      },
+      "interval": {
+        "start": 132960,
+        "end": 152160
+      }
+    },
+    "rehearsal/takes/s06-01-d/s06-01-d-web-dog-leaf": {
+      "binding": {
+        "audio": "7b45d7999054540b43975e70a189a454caf478b57820c46ab812f95665058ac6",
+        "rate": 48000,
+        "samples": 162057,
+        "words": "a9051b4f0577bfddc5131164e568ada68b2c21b190ded7b681201c688ff30f14",
+        "definition": "a4af6e1d0382bf4df8d998bca1bc9d049ba38c2b63c8225be438d7185a7b5efe",
+        "visual": "e41e3d43e4f9ce3b0065bb92c608d2ff7aa7adbcce99584be75a0399b85d2865"
+      },
+      "interval": {
+        "start": 49920,
+        "end": 96000
+      }
+    },
+    "rehearsal/takes/s06-01/s06-01-yes": {
+      "binding": {
+        "audio": "bce49f24ea97a7d52f930baa55f013a3866ec6ca43cd42e66a47a3d7bd7ac92c",
+        "rate": 48000,
+        "samples": 225573,
+        "words": "d6ec29718d59440ea67a06b9ad3fd56104114ed4c4c4f14bffdc1cbbbf603b69",
+        "definition": "95e81a41a3957856222ddcdca82a9587af02cbefe6ec93c58e09977caa736b2d",
+        "visual": "b2cd4d3f3ef71ed2521718d53e0bc94fd3f92ccb18a62452d9625b1ef709d76d"
+      },
+      "interval": {
+        "start": 181440,
+        "end": 216960
+      }
+    },
+    "rehearsal/takes/s06-01/s06-query": {
+      "binding": {
+        "audio": "bce49f24ea97a7d52f930baa55f013a3866ec6ca43cd42e66a47a3d7bd7ac92c",
+        "rate": 48000,
+        "samples": 225573,
+        "words": "d6ec29718d59440ea67a06b9ad3fd56104114ed4c4c4f14bffdc1cbbbf603b69",
+        "definition": "336b3cff90b99066a261aead38a5c20e2be21d01b242e97d92b450e1bddcceaa",
+        "visual": "ff2b63544496d00faeddfa56ffbe988493ff1471027c7018db4e8931e3cf3036"
+      },
+      "interval": {
+        "start": 100800,
+        "end": 152160
+      }
+    },
+    "rehearsal/takes/s06-02-b/s06-02-b-web-eats-goal": {
+      "binding": {
+        "audio": "5cf17b2230561c536a3b8952a960390dd451f23f1e66896a24919d4e629d97f1",
+        "rate": 48000,
+        "samples": 371759,
+        "words": "a6ac98de65cc0490ba1d095c773561b7f3239de185550b0ed22d324851322c31",
+        "definition": "7a6613498ab98017f279c42ab0d5e3519264e8cb6bf40e3c5b6b8aefa5dcc826",
+        "visual": "b4765aa994aee4d5e97ef2c58dbbdb31460f3c90cf181ccb90098adce20406aa"
+      },
+      "interval": {
+        "start": 121920,
+        "end": 228480
+      }
+    },
+    "rehearsal/takes/s06-02-b/s06-yes": {
+      "binding": {
+        "audio": "5cf17b2230561c536a3b8952a960390dd451f23f1e66896a24919d4e629d97f1",
+        "rate": 48000,
+        "samples": 371759,
+        "words": "a6ac98de65cc0490ba1d095c773561b7f3239de185550b0ed22d324851322c31",
+        "definition": "13d14349a87f8a2647b84c1c259f75aad1d31a9a307e4e2a78892ab773540345",
+        "visual": "07ab805a74d3b408664486251fa55b7c8e9097d80b4b1d63ce14fcbc4a51ce00"
+      },
+      "interval": {
+        "start": 6720,
+        "end": 21120
+      }
+    },
+    "rehearsal/takes/s06-02-c/s06-02-c-web-given": {
+      "binding": {
+        "audio": "947566ecf375967159c3f40e091001cd285ecb104aa33f8528e6a0a75d79deeb",
+        "rate": 48000,
+        "samples": 320368,
+        "words": "d28c44cf2ecf2ec75282c7004f800f99c9ebe4e0f586d8cad43551d26cf25be1",
+        "definition": "5f3169be9b463ed01ef4054e7e2906c75a69493d33ded50b6fd3d07af0b97e44",
+        "visual": "0fcc060a098387a611336fee18a8b0ccc20954fc515dbcc5bd7d59929bd08d8c"
+      },
+      "interval": {
+        "start": 257280,
+        "end": 273600
+      }
+    },
+    "rehearsal/takes/s06-02/s06-02-web-animal-goal": {
+      "binding": {
+        "audio": "e04a821e97bbbb9eb3d8c4c14c93da4a9c38cae569d79cc7339f65b30f9178f6",
+        "rate": 48000,
+        "samples": 354426,
+        "words": "f674ad468ebb08bd4b8770f8d0f13b6c24e204d8a0e3ee17faf8e814019cad2c",
+        "definition": "4dae8f75c3a105d3e60dde0e6aa149a20e67bcb137d556693a22667afbd3f6d7",
+        "visual": "bb3ffb7473eadb4d40e56df1e69b97bc31c63e9223d190a616279f65db8002ed"
+      },
+      "interval": {
+        "start": 295680,
+        "end": 349440
+      }
+    },
+    "rehearsal/takes/s06-02/s06-02-web-animal-source": {
+      "binding": {
+        "audio": "e04a821e97bbbb9eb3d8c4c14c93da4a9c38cae569d79cc7339f65b30f9178f6",
+        "rate": 48000,
+        "samples": 354426,
+        "words": "f674ad468ebb08bd4b8770f8d0f13b6c24e204d8a0e3ee17faf8e814019cad2c",
+        "definition": "019e16e2c3ad379890a711c2452f06dcda9940e6accefc9076568a5bffdc5145",
+        "visual": "d542cc4ab72058a005adef4c23d5d4031a046efef9871fe436daf49dea22d323"
+      },
+      "interval": {
+        "start": 114720,
+        "end": 139200
+      }
+    },
+    "rehearsal/takes/s06-03-b/s06-03-b-web-explanation": {
+      "binding": {
+        "audio": "e2c642c5126c67b59bcdb573ba42aa40af323c5224685e5202cf2845bdb7897e",
+        "rate": 48000,
+        "samples": 369882,
+        "words": "951b5dc3c25d996a0ad9eb32c8b3e1dafc4b03342ef6d676d20c97b05004c280",
+        "definition": "ceceed1c49972df5a1a2c5e81c4ed1e49d21a78a617751af1fe5b0fd68a854a9",
+        "visual": "84e2d77ec8587301c060a14e5c9d77d8c974b217b6249ea4d520dc1fd75fb166"
+      },
+      "interval": {
+        "start": 192000,
+        "end": 252000
+      }
+    },
+    "rehearsal/takes/s06-03/s06-chain": {
+      "binding": {
+        "audio": "fee1833080cf0d1501b2eb7e7567c3a5d1fac7231966fc84daa34954141f3c3d",
+        "rate": 48000,
+        "samples": 316740,
+        "words": "401e7dde21d4abf05c3297f7b181ffb7c21ee5d50a54310454ca4fc4be94aa31",
+        "definition": "5739045d61524bf169385a0d7cdee813ba5f61bf6c588752124fdf2c905c74e1",
+        "visual": "8c24d11ff5dde31f6a107921d3b3a8500ca5c2c4a35f9a447b1b70769bbeecd9"
+      },
+      "interval": {
+        "start": 172800,
+        "end": 314880
+      }
+    },
+    "rehearsal/takes/s07-01-b/s07-01-b-false-on-slide": {
+      "binding": {
+        "audio": "3aad9843eb23f875750a419a03b7235bb3391a5805d3761dfa90ba8ccbec55f8",
+        "rate": 48000,
+        "samples": 352471,
+        "words": "10f499ab4cdde2cfbb4ca1f19e71994556dbb0cb1fcdd75f7f0f4dfa6a2ed165",
+        "definition": "7feccdb03b65bb112c6d96d3812699926c38963b4e62b8eadd2d6cf3dbf05f42",
+        "visual": "6612ad4ab913bcf30d12083f047a50908404ca5d1ecf4991950aead7127f3d80"
+      },
+      "interval": {
+        "start": 143040,
+        "end": 206880
+      }
+    },
+    "rehearsal/takes/s07-01-b/s07-witness": {
+      "binding": {
+        "audio": "3aad9843eb23f875750a419a03b7235bb3391a5805d3761dfa90ba8ccbec55f8",
+        "rate": 48000,
+        "samples": 352471,
+        "words": "10f499ab4cdde2cfbb4ca1f19e71994556dbb0cb1fcdd75f7f0f4dfa6a2ed165",
+        "definition": "13c2623393be2033540a8d9c3467c7932395179043c9ffd45d9da13fbf9b8f5f",
+        "visual": "f9ef18465d95f75ec8aac10adf0df9c5dd80637dc2ad8ab7828612f4cf7080d2"
+      },
+      "interval": {
+        "start": 291840,
+        "end": 323520
+      }
+    },
+    "rehearsal/takes/s07-01/s07-query": {
+      "binding": {
+        "audio": "1785c414d057b9cd86650cc08218749529e7c0544bb56ead4d70956221220bc3",
+        "rate": 48000,
+        "samples": 166264,
+        "words": "3fc8349d2a044167821490074b14837a6d495fa1ef972e0759f0ac3607efdb2e",
+        "definition": "931e59558bbf5388cc1ff18576fb906b7a3b19042f9f4e7da7b3f11c820922ad",
+        "visual": "f50bf5332ec6a9b764c2ea3df9ff06c89621a92c58beabbdf62c7c640b414f7a"
+      },
+      "interval": {
+        "start": 108960,
+        "end": 159360
+      }
+    },
+    "rehearsal/takes/s07-02-b/s07-02-b-no-bird-fact": {
+      "binding": {
+        "audio": "17ba845306b0feda2c102e03a129d333015e6c40fa7cef2a90b5973f8e875c1a",
+        "rate": 48000,
+        "samples": 223689,
+        "words": "ae29f527c41933c37396562c93bc4bc77224b3bc03f30b55e92f3dccf4258968",
+        "definition": "d4fbd114a314f5af53010f2093a8c441f9260b5f37e2c71a56a921e65a00e233",
+        "visual": "e52d6f5929e20cd094d0a018821581ed92cde33e39d98c2edef28183d2c7beba"
+      },
+      "interval": {
+        "start": 11520,
+        "end": 45600
+      }
+    },
+    "rehearsal/takes/s07-02-b/s07-02-b-no-bird-rule": {
+      "binding": {
+        "audio": "17ba845306b0feda2c102e03a129d333015e6c40fa7cef2a90b5973f8e875c1a",
+        "rate": 48000,
+        "samples": 223689,
+        "words": "ae29f527c41933c37396562c93bc4bc77224b3bc03f30b55e92f3dccf4258968",
+        "definition": "25cc01876304577093160c6f25d3f9b04e02faa7dfe3b518529aeb47af837e7f",
+        "visual": "9280899cdbb1e15ea88744aeb0aeefce190feae661c7c082c8fbd9c3b1454d26"
+      },
+      "interval": {
+        "start": 158400,
+        "end": 181440
+      }
+    },
+    "rehearsal/takes/s07-02-c/s07-02-c-web-why": {
+      "binding": {
+        "audio": "5276d9af6db0cefcc949beac7062b04491a69c8bbd29e3736ed181bea1f4e814",
+        "rate": 48000,
+        "samples": 207181,
+        "words": "dde1cf714c5b15144438ab0f8ff42f8041afb39357268049f804e092c74b2e92",
+        "definition": "f8b8a705fb3677a437ad6bbf0c37f13cd89153cb3fc89c91a9b3e78ea9a25b6a",
+        "visual": "8c775882fed76cdf8b40bbf8ff0e72a7a234fda723b4802258522cc445559229"
+      },
+      "interval": {
+        "start": 52800,
+        "end": 130080
+      }
+    },
+    "rehearsal/takes/s07-02/s07-02-bird": {
+      "binding": {
+        "audio": "4daa5679026c6ea1a1efd9b0e8ccc5a5319ebc95294f0ab8fbc32197ae713f44",
+        "rate": 48000,
+        "samples": 250121,
+        "words": "9512919fc6b1f6195a6e481206ed52b7b4212e18683b519d0d732fa5e2f9e9a1",
+        "definition": "f07900dc92992fa217e1108ed23dfb8b499c8346e687b1e34d38b173e113d645",
+        "visual": "670e8709b94fa50723a02a1c1156847e357c169b4c2048b8176e37a10f27ad26"
+      },
+      "interval": {
+        "start": 195840,
+        "end": 230400
+      }
+    },
+    "rehearsal/takes/s07-03-b/s07-03-b-no-bird-fact": {
+      "binding": {
+        "audio": "0fbf216a16ae7f474fb94a1aa81c22474ff7113d8983219a3f4d93ffcbe270db",
+        "rate": 48000,
+        "samples": 182414,
+        "words": "5264b96b9aef9464ac921e5072e4b18c443faad2d0f17814bb5e988f343f5a92",
+        "definition": "096a25fd5409fd23e0df8860711a9c902921ed0d141678704e7d38a6de3048ee",
+        "visual": "e05d7ef1d8c3150c8c3614fc9add4bb2ebb12272481ed2ca7f051b50d95b3e1c"
+      },
+      "interval": {
+        "start": 90720,
+        "end": 137760
+      }
+    },
+    "rehearsal/takes/s07-03-d/s07-03-d-web-failure": {
+      "binding": {
+        "audio": "21c83884abd95fc51f4e3abe4f384a31b40cc93f8ea97d4dcf052f1d4a603f0a",
+        "rate": 48000,
+        "samples": 186232,
+        "words": "673cbeee088ebb3ef38dd041bdabaf19d608019dbc59612349ce922fe8a0b6db",
+        "definition": "828a961b70ff307fd9e8b9003a502f0bd26076332d82dde387aee946e719d645",
+        "visual": "12716b7532f6fe9d750e87603e93fa2aa825bcf5aedf5da1c2bdaed5ed71d514"
+      },
+      "interval": {
+        "start": 59040,
+        "end": 96000
+      }
+    },
+    "rehearsal/takes/s07-03/s07-03-closed-result": {
+      "binding": {
+        "audio": "40fb5ed5d323494b788d5da1ecac3048c8adfe78b63cd185161ba434d1fbbbf8",
+        "rate": 48000,
+        "samples": 238600,
+        "words": "310f18f0f608dff032bf5b7fceec59b49792653b2b92b40b7662bdaa8ac590f1",
+        "definition": "3841e304034412bd85c8fd8100b56f3be4dbbc9feaacd92f56e8f20ea818a5f6",
+        "visual": "94d23738ca39445cca5715e107c132f9b2963604358f9db21689ea3462b6c6d4"
+      },
+      "interval": {
+        "start": 166080,
+        "end": 234240
+      }
+    },
+    "rehearsal/takes/s07-03/s07-closed": {
+      "binding": {
+        "audio": "40fb5ed5d323494b788d5da1ecac3048c8adfe78b63cd185161ba434d1fbbbf8",
+        "rate": 48000,
+        "samples": 238600,
+        "words": "310f18f0f608dff032bf5b7fceec59b49792653b2b92b40b7662bdaa8ac590f1",
+        "definition": "84d018cb886da16051e92a74d00ba7e64458baa3752ef5e39e59b882f486702b",
+        "visual": "3be24aedcaaaff939d051d3ec287512d1139eecabc4bad3a75e5f800c17f81e0"
+      },
+      "interval": {
+        "start": 19200,
+        "end": 151680
+      }
+    },
+    "rehearsal/takes/s08-01-b/s08-01-b-entails-adam": {
+      "binding": {
+        "audio": "4b0bab3a67cf925a796cb5472980b526b40340eb00fbf7e1037f644055d62a99",
+        "rate": 48000,
+        "samples": 356535,
+        "words": "6610bba7d4ce4df966a81880346a1b6dfd02e1c9617d03d47284612f3ad79cb5",
+        "definition": "edac7b0b9ce760e68a00e4e17becc99d93b2ac9a31f98fb76390738c11efa0c5",
+        "visual": "2be3b9f7b924cc6441512ba979cfb2b5966d8217f80b5cae278ff2bdd8ba017c"
+      },
+      "interval": {
+        "start": 141120,
+        "end": 240480
+      }
+    },
+    "rehearsal/takes/s08-01-b/s08-01-b-rules-word": {
+      "binding": {
+        "audio": "4b0bab3a67cf925a796cb5472980b526b40340eb00fbf7e1037f644055d62a99",
+        "rate": 48000,
+        "samples": 356535,
+        "words": "6610bba7d4ce4df966a81880346a1b6dfd02e1c9617d03d47284612f3ad79cb5",
+        "definition": "5cf29248dbbe604363c4a06afd3a62d1e7707340382e3156592982cea8732177",
+        "visual": "f220d78384aded8e30497f83d01bb8d1c4a94becd8ec912368fd5de75ac2f7f0"
+      },
+      "interval": {
+        "start": 263040,
+        "end": 283680
+      }
+    },
+    "rehearsal/takes/s08-01/s08-01-name": {
+      "binding": {
+        "audio": "82d381a40ad7753c99c07916ba12fc2233f67a1c5951e59bebd0d9adc08d2ae5",
+        "rate": 48000,
+        "samples": 365619,
+        "words": "4ec6c60e2dc730cd92de8f458ff54cd6b445229941c40db6d150b209e59d858a",
+        "definition": "896290f8cb2ef738c326d31d39e0d4fad3e8be8f02c9808b8dd90890b1944394",
+        "visual": "5f620f767e0cd24db7d3f43e72df6343e78c58317a8f5b2cb3a1f60246c55637"
+      },
+      "interval": {
+        "start": 6720,
+        "end": 22080
+      }
+    },
+    "rehearsal/takes/s08-01/s08-entail": {
+      "binding": {
+        "audio": "82d381a40ad7753c99c07916ba12fc2233f67a1c5951e59bebd0d9adc08d2ae5",
+        "rate": 48000,
+        "samples": 365619,
+        "words": "4ec6c60e2dc730cd92de8f458ff54cd6b445229941c40db6d150b209e59d858a",
+        "definition": "580e5d7cca29c87a6a529733dde946dd65f0fbb54c75e524f3c71b6037cad859",
+        "visual": "0f366a55df6be91826540d36761ddb0d3d9b0e90505dc4a23712b3dc0b26ad37"
+      },
+      "interval": {
+        "start": 182880,
+        "end": 302400
+      }
+    },
+    "rehearsal/takes/s08-02-b/s08-02-b-grammar": {
+      "binding": {
+        "audio": "df0ac54c6b7962577a6d24c325fd2143024a43e8a8a3057ff505493a5dca019c",
+        "rate": 48000,
+        "samples": 286801,
+        "words": "77c145fe683ca1339f7d554a0989c3eae2b896cb980e568825fe3b218f80e313",
+        "definition": "002ca743de1d25c78b0f8cbd4ea8873d5f902dcb01ab8f38a7f651b1b8f03433",
+        "visual": "e81023707aa92eafe32f0b058fe67abdfe8ed4b9d75c6b824a632ae487629aea"
+      },
+      "interval": {
+        "start": 151200,
+        "end": 207360
+      }
+    },
+    "rehearsal/takes/s08-02-b/s08-02-b-logic-roots": {
+      "binding": {
+        "audio": "df0ac54c6b7962577a6d24c325fd2143024a43e8a8a3057ff505493a5dca019c",
+        "rate": 48000,
+        "samples": 286801,
+        "words": "77c145fe683ca1339f7d554a0989c3eae2b896cb980e568825fe3b218f80e313",
+        "definition": "9132bfbb6dfd45e7dc18f38a71633bdb50a221082202a0e1179bbd2de6053d7a",
+        "visual": "1e65b7695ab3410a36cfada35ecf71bf852a416be9c29621d33c9c0e7157820c"
+      },
+      "interval": {
+        "start": 215520,
+        "end": 280320
+      }
+    },
+    "rehearsal/takes/s08-02/s08-history": {
+      "binding": {
+        "audio": "56b1804e430b25a1571cedb16bcb62e9441fc042019fada073c03d45da214746",
+        "rate": 48000,
+        "samples": 232505,
+        "words": "3ddd7149bf1eef5d65487b2c64fdc09626c846a230bb22be17358afa1a217015",
+        "definition": "df1ac3a8c489265a8c0ea62597d993669c84d7ff64a69bdb091ddcb7772cd57c",
+        "visual": "af0c4859383afbbd0c937b80e713a9d4d3d0a214204bf16c2f02c9a1834a9d91"
+      },
+      "interval": {
+        "start": 22080,
+        "end": 150240
+      }
+    },
+    "rehearsal/takes/s09-01-b/s09-01-b-meaning": {
+      "binding": {
+        "audio": "b7840e996a3a4fe84098648bee31b959c1a8451816076db7af300051041b3197",
+        "rate": 48000,
+        "samples": 179672,
+        "words": "ec3ecd0fc2754df637039de67b95770ffa7387b700d40f319eaef62d5dc94254",
+        "definition": "0f714a0cd7506a2e0e5d2d279584ad5287b7f47b8cf26b75bde62e7ef95bf8e9",
+        "visual": "73b33a7ca563895c31b5bf9c51a857b74b4cc4924f4a1b2db0a0c872cafe5bb8"
+      },
+      "interval": {
+        "start": 140640,
+        "end": 176640
+      }
+    },
+    "rehearsal/takes/s09-01-c/s09-01-c-name-intro": {
+      "binding": {
+        "audio": "babaa2d09921797466fada9b61cb03a2caf081127f5296cc8bee931c9b97077c",
+        "rate": 48000,
+        "samples": 234285,
+        "words": "24beb7d044af9894f95f2dda3d6884028724fd56267c051ad0d126eacf7c3758",
+        "definition": "c4d8ac2c4bd3fce107dac51f385ee326464acb8460ae2576663c74e103e5edd5",
+        "visual": "544a60e559e13a17e8b7083acdf096a703bb85d14abf6b31b7d2e5745fee948a"
+      },
+      "interval": {
+        "start": 8640,
+        "end": 82560
+      }
+    },
+    "rehearsal/takes/s09-01-c/s09-01-c-pred-boundary": {
+      "binding": {
+        "audio": "babaa2d09921797466fada9b61cb03a2caf081127f5296cc8bee931c9b97077c",
+        "rate": 48000,
+        "samples": 234285,
+        "words": "24beb7d044af9894f95f2dda3d6884028724fd56267c051ad0d126eacf7c3758",
+        "definition": "95590fd0389c4e2068d8ac96e1f5e68fc9e773468f51afbe730f31f508ce18d5",
+        "visual": "1d9dc8bd4e0fb4b6c031fe3a3420dc4cb0e08a7a0c63b2b4bb617da01ebf4628"
+      },
+      "interval": {
+        "start": 99360,
+        "end": 163200
+      }
+    },
+    "rehearsal/takes/s09-01-d/s09-01-d-lojban-pred": {
+      "binding": {
+        "audio": "a6b3ae7bbeb98970201d58a676be3923f2800983d77f7f49cbcbf0782f010796",
+        "rate": 48000,
+        "samples": 88300,
+        "words": "51fb90de2025ee59b1684f242734d05854da466746d8cbf87bae57a78ff8c095",
+        "definition": "c2c8f02c79cfa6c249abba246a94481092407a05a3d3f35ffe57a9bcd3b1ef21",
+        "visual": "43bbe7287e466bac85e49c058cb293e4839dc47f25f6ade1a7f07a5e401094bc"
+      },
+      "interval": {
+        "start": 58080,
+        "end": 80640
+      }
+    },
+    "rehearsal/takes/s09-01/s09-original": {
+      "binding": {
+        "audio": "9d4b94732bf5d322d9f887ea0fdbd65eac21c42ffc2e013689c781df6e9857c1",
+        "rate": 48000,
+        "samples": 174016,
+        "words": "ca6673cc87a4fdcbdfe1be372b392915fbfd853e2b6c2b26f709d1347c58a961",
+        "definition": "3e050589f8f3f0d6ff62f7e0fc6fc1e5834b2f4b1111e75c5466e18d04804723",
+        "visual": "04bdd6e196d3a9e2ecb64852ce98ccbdab43a3249186625afe81eb920e28b27e"
+      },
+      "interval": {
+        "start": 74880,
+        "end": 174016
+      }
+    },
+    "rehearsal/takes/s09-02-b/s09-02-b-name-adam": {
+      "binding": {
+        "audio": "dda48a878cb2c71882e84114abfd735049201addb049e85795e8ce37ca2e1a93",
+        "rate": 48000,
+        "samples": 198415,
+        "words": "66ada08d34f0c65f62736d9d0ac5a429e16af481e5ed93509c810e2bc3500c2d",
+        "definition": "6b04765ce0a8823e675cd6caf0840f6689ea15851de78c32eb51ae427c013a58",
+        "visual": "e09d82ffc9ebacfd7b07f22eff91e653d8b4d081b97dc4058759faf265c0dd5f"
+      },
+      "interval": {
+        "start": 135840,
+        "end": 198415
+      }
+    },
+    "rehearsal/takes/s09-02-b/s09-dog": {
+      "binding": {
+        "audio": "dda48a878cb2c71882e84114abfd735049201addb049e85795e8ce37ca2e1a93",
+        "rate": 48000,
+        "samples": 198415,
+        "words": "66ada08d34f0c65f62736d9d0ac5a429e16af481e5ed93509c810e2bc3500c2d",
+        "definition": "cf7c607b5f152e2f0519aa2eb77eaa5d14d23bc7bec0fd743d4f1d6710b119f1",
+        "visual": "3323330026511ce7019d41fd3ed4382dfa0d123de8d0d0cdc0a4e3fe1e5ed6ab"
+      },
+      "interval": {
+        "start": 18720,
+        "end": 131520
+      }
+    },
+    "rehearsal/takes/s09-02-c/s09-breed": {
+      "binding": {
+        "audio": "7d85eb6f8371af57a97d5858d4f112bd4dd17a1cdd05e5d7dd3340035c5b7fb1",
+        "rate": 48000,
+        "samples": 243142,
+        "words": "2e8bb8ac026f2d305f173abd8ae621fe32d0e458018ea5d895af2049422ee6a8",
+        "definition": "61c22fe148dd7027391bacad8884edd456b1f704271d41c44aec943368171118",
+        "visual": "78c66dd9836e0c8cfca3a9e48e9f4ad37feed5d1b4cb60c151c475d66dba7413"
+      },
+      "interval": {
+        "start": 23040,
+        "end": 135360
+      }
+    },
+    "rehearsal/takes/s09-02-d/s09-02-d-open-slot": {
+      "binding": {
+        "audio": "094c01525cf1a094f0512553f8bb5e62c84e4a89b87ac4e71914cff4d62ce1b4",
+        "rate": 48000,
+        "samples": 245529,
+        "words": "a01bca88b9f2a46c729e3514d23327cf962a36e10afe729f46e6c4e3897bc8c3",
+        "definition": "cfc55b08d880ef44d54d2fe81d5bc44671bcfd4d78f4667c640acb9c33b98126",
+        "visual": "494252ac9a5d73736f0667f474cc41a0de31e3f70866fb47dc4c617baf8dd6d9"
+      },
+      "interval": {
+        "start": 72960,
+        "end": 110880
+      }
+    },
+    "rehearsal/takes/s09-02/s09-02-ordered": {
+      "binding": {
+        "audio": "5c2c823d54ccefc5b96cdb21e3a4f6fd257eea3f34d241a535a143c9ef8eeab8",
+        "rate": 48000,
+        "samples": 168907,
+        "words": "4400846008aad2430d3c9c3b309a39302b5e375bb05085e7efa0b2eaf28e212c",
+        "definition": "9a7e6beb14ff0fdf954fe03a89071b6d50523fb2300fe9e5d607f9167339b385",
+        "visual": "102639dde3e646b7c295510798804a874e130672c9e382941869a0e070acd585"
+      },
+      "interval": {
+        "start": 92160,
+        "end": 132000
+      }
+    },
+    "rehearsal/takes/s09-03-b/s09-modern": {
+      "binding": {
+        "audio": "beb06c9841e560aa095831ccac48303794476406894ae68439cdbc7920c23425",
+        "rate": 48000,
+        "samples": 273789,
+        "words": "32e570acd177cbcda1bbb4cd4f3a6c156d9204c31f78f8d618ba22cc806e7a6e",
+        "definition": "f14056e9fde59e2bb79a892868bf29513dd1c4820ded0a2dcf12af358a47039e",
+        "visual": "59f985e8a8806830232a1a4ad80c0eb09119e5dd7292fa898f0c4ca4a51db773"
+      },
+      "interval": {
+        "start": 18720,
+        "end": 140640
+      }
+    },
+    "rehearsal/takes/s09-03-c/s09-03-c-ordered": {
+      "binding": {
+        "audio": "b89395f2bd76018204f8cfb1126ccb4cfc35d3cc42a78cdc0e7c58eb81f30460",
+        "rate": 48000,
+        "samples": 305466,
+        "words": "1eac754a4fa252029c229e757e6b03a49b3c0fda9c2d21842fc256f4812a7b7b",
+        "definition": "1701e11d48a6f34bd2518005b849d142f0f5bb25e435392077e4f5238129d3dd",
+        "visual": "537ce725d40b5ca774b805f6e54734fb5e355a5b530beb8f6ca05850101ad715"
+      },
+      "interval": {
+        "start": 6240,
+        "end": 41760
+      }
+    },
+    "rehearsal/takes/s09-03/s09-03-role-dictionary": {
+      "binding": {
+        "audio": "c55be76aa96e3c5ac6ce5ebe2710d7fc4a0f1de03a10c862f4e49287a5a9f97c",
+        "rate": 48000,
+        "samples": 295146,
+        "words": "81450817e4550eaf53d9e6080daeb986e1aec181196abd6d4e77183386e7f020",
+        "definition": "36f91e6c39fd32af1b8dfd6068e4e695a810bd908fdd6ada9b9396421b96bce8",
+        "visual": "b822cf7deef9ba03b2f32eee008be8e28fa589406ed8cb279e068cda1843273c"
+      },
+      "interval": {
+        "start": 161280,
+        "end": 218400
+      }
+    },
+    "rehearsal/takes/s10-01-b/s10-event": {
+      "binding": {
+        "audio": "75bd0ccdf61c932508ae8e4801802270bd27d72d7036ce01ed1da433ad8742f4",
+        "rate": 48000,
+        "samples": 313256,
+        "words": "583162ea07d2a2899938d3603672578d4e10202527b29ee79e2637960e9c4a61",
+        "definition": "b2bcf37161e389ecb2f7bb672baaec06330e15d7e042173d1d942738ba0f1ebb",
+        "visual": "04e9f05c40dbd050fbc912bad7184d3ce77ef56189de6a30bdf2e31dd4f9c07a"
+      },
+      "interval": {
+        "start": 212640,
+        "end": 271680
+      }
+    },
+    "rehearsal/takes/s10-01-c/s10-01-c-event-id": {
+      "binding": {
+        "audio": "adb2851f39932f2660d41108a02193392adb46cbf735cf108f2ce6c567d0d40d",
+        "rate": 48000,
+        "samples": 218700,
+        "words": "691f0843b5fede48e15922017224d188419854b0f3078e0b098f5c15d6134a89",
+        "definition": "87237501e734903050904577cc33d2787f7d1e9ec2b8a4b9063b71504d18e8f2",
+        "visual": "3fdb25e58261202629582bc722ab957b074c5dfa7e3557e6adac56e6aa557285"
+      },
+      "interval": {
+        "start": 21120,
+        "end": 124800
+      }
+    },
+    "rehearsal/takes/s10-01-d/s10-01-d-adam-slot": {
+      "binding": {
+        "audio": "7b78006131b9536ed2bf20d7914f1e87856f62a65d08bf8aad4b62391fff8ce3",
+        "rate": 48000,
+        "samples": 217240,
+        "words": "55d3efc3e2931bf83c7f5f683659fd0dac243a5fae8b0561b43c05ef03c307ae",
+        "definition": "8b6a5e874d43fc379dd30cc55fc498090defe6e6f69b2c7360ea2af54e5e84ea",
+        "visual": "7ba73adbee1a97434f60e4ab5619c0cae24d319723435d04949a134d72b07c5d"
+      },
+      "interval": {
+        "start": 131520,
+        "end": 200160
+      }
+    },
+    "rehearsal/takes/s10-01/s10-01-assertion-two": {
+      "binding": {
+        "audio": "b550932b6dd644c656ae1eb2b735d18c853cd3cf8d0a027d40663b0561f696e1",
+        "rate": 48000,
+        "samples": 295378,
+        "words": "d7c5a8871de7cb34e78d6b372431ca6e7422e11937cdde87b9ce5084aeea5acc",
+        "definition": "80dc6345bc7327af584f9b138a20c72b1b586d49a8500d20281ed552ce0ecb72",
+        "visual": "0294674837c367dbeda6a59c55dafcd7291173123591faaf643cb70d8ab22506"
+      },
+      "interval": {
+        "start": 129600,
+        "end": 176640
+      }
+    },
+    "rehearsal/takes/s10-02-b/s10-02-b-blank-slot": {
+      "binding": {
+        "audio": "60479b2b30cf56dce9563e75c4f02b8d654a4acf8516b0316b4fe16f2a1cd038",
+        "rate": 48000,
+        "samples": 360384,
+        "words": "fa22bcdc3e199a3f2afbc4fd1fcc20ff51a751abc87aa85e6cd9fba7e36ee22d",
+        "definition": "9bc43d392cc66bf91f450956d3ad7ebd41c94dfaa518985a334cca3f56a0c55f",
+        "visual": "4f7ca4364051238efde2871bd66de2311e4dedc04e7e33ea337bbf5720533c06"
+      },
+      "interval": {
+        "start": 78240,
+        "end": 153600
+      }
+    },
+    "rehearsal/takes/s10-02-b/s10-breed": {
+      "binding": {
+        "audio": "60479b2b30cf56dce9563e75c4f02b8d654a4acf8516b0316b4fe16f2a1cd038",
+        "rate": 48000,
+        "samples": 360384,
+        "words": "fa22bcdc3e199a3f2afbc4fd1fcc20ff51a751abc87aa85e6cd9fba7e36ee22d",
+        "definition": "f7062a0b1e8f02c7e7b0b58b12ba03fc04b29bb28f3067a71f6c2114581500f3",
+        "visual": "d2fbf0d455734ace086e569571eac4ada92be53ff243f299192be5ed77221f1b"
+      },
+      "interval": {
+        "start": 153600,
+        "end": 252960
+      }
+    },
+    "rehearsal/takes/s10-02/s10-02-adam-slot": {
+      "binding": {
+        "audio": "cff67c57dd81d908b81201f7873a8784ed62685c14f58c077e7dfc1ab50f29d1",
+        "rate": 48000,
+        "samples": 440202,
+        "words": "b52678d55e35f5f3b029d971e6079d56ef65e5f0ff820bd8adf36d93892d0199",
+        "definition": "1b6bfbe5d3f38b1a186b684f09926f7194ac262312566ecdbeed0e6396213760",
+        "visual": "d705b8baedb441195cfd6d11a265a394260e8f93768aa53c7ae39daeec617daa"
+      },
+      "interval": {
+        "start": 373920,
+        "end": 437760
+      }
+    },
+    "rehearsal/takes/s10-02/s10-person": {
+      "binding": {
+        "audio": "cff67c57dd81d908b81201f7873a8784ed62685c14f58c077e7dfc1ab50f29d1",
+        "rate": 48000,
+        "samples": 440202,
+        "words": "b52678d55e35f5f3b029d971e6079d56ef65e5f0ff820bd8adf36d93892d0199",
+        "definition": "76bbda4b223140fc43104a52cdeac583cefbde7a24b559657c42a4e6bda69dd0",
+        "visual": "9b5f6dfb3759dc7470191cce518276b54f05a45ec33f95fc93ea3490c2b18cc1"
+      },
+      "interval": {
+        "start": 15360,
+        "end": 78720
+      }
+    },
+    "rehearsal/takes/s10-03-b/s10-03-b-assertion-two": {
+      "binding": {
+        "audio": "4f7c2f8095556eece0253b15a94fd8ebc9cd656c6cd7bfd8d0170949956648b9",
+        "rate": 48000,
+        "samples": 367566,
+        "words": "2de12a0ed9f16be30302b3f1b7c0b29dee234044bf28cb4ec41e13f0407e7d9d",
+        "definition": "f9cfba32adf82c8d7df287cab83407acf8e7c37e3642731443d7e2ed5230d1c8",
+        "visual": "1dabcb5123e1f6a75cff6af05e5dd61e9d9d1f6d471d4e1cc0080e926196cd59"
+      },
+      "interval": {
+        "start": 69120,
+        "end": 112320
+      }
+    },
+    "rehearsal/takes/s10-03/s10-03-joined-id": {
+      "binding": {
+        "audio": "7f5ebb8c6b37b17d9745a6fbfff08fe1161594a4b48af993ab02569dd1b761a0",
+        "rate": 48000,
+        "samples": 287990,
+        "words": "a101aea9b51df730aa38b8a0b93dbb9c65f157164e418fe3b187bfa05f1da690",
+        "definition": "0ebe6cc8536773a874f3eccdac6dfdcd8b1f4104ec7cc349700392b5c9555066",
+        "visual": "aa60ddef7b217aa44dd697acdd96eb556880caf9d2cf0fd1aa245ff563d28166"
+      },
+      "interval": {
+        "start": 83040,
+        "end": 161760
+      }
+    },
+    "rehearsal/takes/s11-01-b/s11-01-b-universal": {
+      "binding": {
+        "audio": "70e2c940f3f0143155ba6108337a571595aef7f220070c71066bb036b7281a34",
+        "rate": 48000,
+        "samples": 168570,
+        "words": "6715edacbad39d28f184190ca1d3762ca9b2886305591261b7e2c747fe520053",
+        "definition": "5e407f4fee0d88ea259fd135019c98a9494651195f52e1736bfc9d7d5e9377f9",
+        "visual": "80abf1b86464d6ef6dde84468e7b384dcd9a17ae0bf9ed166d3c7535af4a4646"
+      },
+      "interval": {
+        "start": 33120,
+        "end": 168570
+      }
+    },
+    "rehearsal/takes/s11-01-c/s11-conclusions": {
+      "binding": {
+        "audio": "a75e8d923d6856b2a9648a143a7542e80b664a006205c5986de851b892a9e149",
+        "rate": 48000,
+        "samples": 427573,
+        "words": "2ef3e9bd2994187cc01d841301aa36f56e3e7630f85bdda903abb7985e5cfeaa",
+        "definition": "327cc0a77a28c8ce4f5517bca81bab6a682dfc8c7cac2db038e697a3f9dcbd92",
+        "visual": "8a8a56420c6c45119a3c7614c27f8f7e5f22c9615ff45d28c9b24d30fd14cab3"
+      },
+      "interval": {
+        "start": 251040,
+        "end": 334560
+      }
+    },
+    "rehearsal/takes/s11-01-c/s11-conditions": {
+      "binding": {
+        "audio": "a75e8d923d6856b2a9648a143a7542e80b664a006205c5986de851b892a9e149",
+        "rate": 48000,
+        "samples": 427573,
+        "words": "2ef3e9bd2994187cc01d841301aa36f56e3e7630f85bdda903abb7985e5cfeaa",
+        "definition": "e939e306029700157e8e24c37d4605a996319fa31a8bd5e7435ddfde01baa0e3",
+        "visual": "feafc6ec3d8e9a66cbda64dc7a0ef925d8f5fa383f7a732e924bba525ccb3824"
+      },
+      "interval": {
+        "start": 16320,
+        "end": 96480
+      }
+    },
+    "rehearsal/takes/s11-01-d/s11-01-d-concl-places": {
+      "binding": {
+        "audio": "9f03f568cdd13c47119e4b5c920239d8ce7aa212122b744f91417c8f43f691cb",
+        "rate": 48000,
+        "samples": 243392,
+        "words": "3f43a3de9cac70890bed357af3275ed686adceb8203e07a75626d7ac2c4e8b21",
+        "definition": "54a5424439ee3116bd23739cc4b9eccdb1da6e8de919a3ea0cbf580f5723bb71",
+        "visual": "11a968b3f091c4b8be138d6885c26031ab1532f553776b28e1a09394379c9921"
+      },
+      "interval": {
+        "start": 154080,
+        "end": 238080
+      }
+    },
+    "rehearsal/takes/s11-01-d/s11-01-d-cond-places": {
+      "binding": {
+        "audio": "9f03f568cdd13c47119e4b5c920239d8ce7aa212122b744f91417c8f43f691cb",
+        "rate": 48000,
+        "samples": 243392,
+        "words": "3f43a3de9cac70890bed357af3275ed686adceb8203e07a75626d7ac2c4e8b21",
+        "definition": "e2495662f7e899528912bde7f540b977e896bed61696ede54e568646a79165c3",
+        "visual": "428e54839fabf0d38c19b2c4da41c4a59568b0821fa13258d25639b37d10d8c3"
+      },
+      "interval": {
+        "start": 56640,
+        "end": 143520
+      }
+    },
+    "rehearsal/takes/s11-01/s11-01-rule-kr": {
+      "binding": {
+        "audio": "e9eefd457d9dfa7686cb1d377d649390ac5d6c5f801b3b01bc9161101e2f18aa",
+        "rate": 48000,
+        "samples": 303040,
+        "words": "4d43d04819bb82b29fb4dd27808071d95528acd02a9ee4255edefc275a396a40",
+        "definition": "4b427a9553c3b879ab9441f979c164eb028485e18bbf6ebf5134a3d956a0d85f",
+        "visual": "8c30f990f79ad8f5585bbb58ed93e12c898b555843b58e4b3036ec276a8709c3"
+      },
+      "interval": {
+        "start": 168960,
+        "end": 249120
+      }
+    },
+    "rehearsal/takes/s11-02-b/s11-02-b-bucket-name": {
+      "binding": {
+        "audio": "2646d599e896203de16d419ba4e0d43c1d7828edb6ca69edb4c9672f65728063",
+        "rate": 48000,
+        "samples": 243332,
+        "words": "92b6c2bdc4b26b7211f3f7ee7d92bf6ca36723570f5321e9a5a69e99e304a910",
+        "definition": "2e845f377669234e9235838ec6af81dcf6a650bbbcddf14e7539f5547db81b29",
+        "visual": "6adfc75921103feccd7f068b5f27b0293a9cc7b33932e1f7e13be52152638dcf"
+      },
+      "interval": {
+        "start": 178560,
+        "end": 238080
+      }
+    },
+    "rehearsal/takes/s11-02-c/s11-02-c-ordinal": {
+      "binding": {
+        "audio": "0cc80b62dff36b0fde92fb3c4e8b1fa569898909934491ec85265a35ebd74259",
+        "rate": 48000,
+        "samples": 463634,
+        "words": "8e85845b73be5ab31fbb54b59b491f22cc5f1f68eaabdb7a948b3529bc4da70e",
+        "definition": "dc840012c8e9b720b4dd222037997c4843d34c02cf483dec1d5af4ff3ac4b6ce",
+        "visual": "afa1e91e02667d4f913d521fcaee1f075c36864e935c804b781649d1e8dbc666"
+      },
+      "interval": {
+        "start": 378240,
+        "end": 379200
+      }
+    },
+    "rehearsal/takes/s11-02-c/s11-02-c-source-number": {
+      "binding": {
+        "audio": "0cc80b62dff36b0fde92fb3c4e8b1fa569898909934491ec85265a35ebd74259",
+        "rate": 48000,
+        "samples": 463634,
+        "words": "8e85845b73be5ab31fbb54b59b491f22cc5f1f68eaabdb7a948b3529bc4da70e",
+        "definition": "ec4572b074d9e2bafd2db3f096feff83b5cba984034717c2a541cf416ad3d4d0",
+        "visual": "2c880af2e2da603a37eae2bcb06a1966428e270d6a9c1b44d036a5647fc27bec"
+      },
+      "interval": {
+        "start": 294240,
+        "end": 346560
+      }
+    },
+    "rehearsal/takes/s11-02-d/s11-02-d-registry": {
+      "binding": {
+        "audio": "9f1961d7ec617c274ddec0eaa60ad1984209643ca36e7a8df32bf287ae804319",
+        "rate": 48000,
+        "samples": 179580,
+        "words": "983aab29898db172037ce1f71d6a1882ca2963c3161aec4428f8295c64b94cff",
+        "definition": "fd5f099538161a560967878f1ed94a3e97da594329a506d7204baff19e76a414",
+        "visual": "ea207df0b6cf31d0cfb08087ca267497161662ad20862c3ae53588116e42389e"
+      },
+      "interval": {
+        "start": 9120,
+        "end": 56640
+      }
+    },
+    "rehearsal/takes/s11-02/s11-index": {
+      "binding": {
+        "audio": "b2245e50ba63399afad93a87b40df2de7b32737d733a7eed997a4b80f03b4141",
+        "rate": 48000,
+        "samples": 218900,
+        "words": "dc08c3d1821ed9e6e2f403b11eeee2e7a4539f6fff2350eaedb2355f07123b19",
+        "definition": "118b79ce16da44fff32c16d89e1079a443cddd7096b367732cc2d799872b164f",
+        "visual": "4f6152990d1facb4b876944da5cd339589ecfdf2e078391a2fa5bd2264de4922"
+      },
+      "interval": {
+        "start": 81600,
+        "end": 128160
+      }
+    },
+    "rehearsal/takes/s12-01-b/s12-admit": {
+      "binding": {
+        "audio": "bfe427f9879f15132fd0200c6169dfc54c9d9216f22083b920614426d1476fa9",
+        "rate": 48000,
+        "samples": 304661,
+        "words": "b47a9b2f0da15aac2795c140e09c1c86ca69330255b666a7e2eb9e2b5ad7bf8a",
+        "definition": "53819946f1112c141a38ac6c63b17a79491acf992b1939643c79ba5953be44da",
+        "visual": "b0c3ea59103fe5fbdeb4628f9a7b8d7a7298e586e191b6ae1c358484bff3a3de"
+      },
+      "interval": {
+        "start": 35520,
+        "end": 117120
+      }
+    },
+    "rehearsal/takes/s12-01-b/s12-assertion": {
+      "binding": {
+        "audio": "bfe427f9879f15132fd0200c6169dfc54c9d9216f22083b920614426d1476fa9",
+        "rate": 48000,
+        "samples": 304661,
+        "words": "b47a9b2f0da15aac2795c140e09c1c86ca69330255b666a7e2eb9e2b5ad7bf8a",
+        "definition": "4b2a3078fd7813b8c80a66771a622adab717b3efa2efc70074413ef40a081405",
+        "visual": "b4d86dfafacbd1eddc37fb7bb05e6232ac82f749def73cb5f96e3bc1ce02258b"
+      },
+      "interval": {
+        "start": 224160,
+        "end": 303360
+      }
+    },
+    "rehearsal/takes/s12-01-c/s12-01-c-core": {
+      "binding": {
+        "audio": "efb82054d5acd4fc4a9c62c139401617e312c7ca6d25af8a376ebee295ec096d",
+        "rate": 48000,
+        "samples": 164347,
+        "words": "e0041306eddf38fade0cc106d77d78fcb7fabfcc38020483e71e6d785db70aff",
+        "definition": "8c959516abf309486911dbb9ff691ec1a97442793a2c30b6a23c21ac5dc20e68",
+        "visual": "8852db70f8976ffae2653a8a8f3205a33519f0d7a92461c211870f3a0f6f1c40"
+      },
+      "interval": {
+        "start": 14880,
+        "end": 71040
+      }
+    },
+    "rehearsal/takes/s12-01-d/s12-01-d-all-admitted": {
+      "binding": {
+        "audio": "9658dff75a98b4b834f791ab2be956cafb2245ac8c3efa30aa086e56f0d47bec",
+        "rate": 48000,
+        "samples": 240096,
+        "words": "e530db20297872147a6c63cd041cd7809eb5e56a75d92b4179e19be806c11aaa",
+        "definition": "5f126e3c3434e97181b706b75fbf332136b95a73bb78c4b4250f2750f8714158",
+        "visual": "38a72572220493d2673ac471c6c39ea93594d65408e7127757a8953b65d8b5f2"
+      },
+      "interval": {
+        "start": 158880,
+        "end": 238080
+      }
+    },
+    "rehearsal/takes/s12-01/s12-01-kb-argument": {
+      "binding": {
+        "audio": "7b587a5d9f51c7b7e484a9e2baf0b9d84b13279ff98786d6022aa2b9edb0cf6c",
+        "rate": 48000,
+        "samples": 422266,
+        "words": "839337b65868f6332a726a51aaab73b14df3f6db9d065c15e366bd3b523d93d0",
+        "definition": "168e41b3aef889eab47b29156d95238039ea8fffb7fbecae1cb66ac370e6014c",
+        "visual": "55242f9486d25a809e573484a7b4b2d89d2b7558c6b9077b84db767db001eb46"
+      },
+      "interval": {
+        "start": 292800,
+        "end": 352800
+      }
+    },
+    "rehearsal/takes/s12-01/s12-01-query-argument": {
+      "binding": {
+        "audio": "7b587a5d9f51c7b7e484a9e2baf0b9d84b13279ff98786d6022aa2b9edb0cf6c",
+        "rate": 48000,
+        "samples": 422266,
+        "words": "839337b65868f6332a726a51aaab73b14df3f6db9d065c15e366bd3b523d93d0",
+        "definition": "18aadcd0f76ea43cb4ec532e276d2bb3472638e779ca71cff81e2944db93e07a",
+        "visual": "067dfe005f31e19663b370397ce07abf35ee982139ccdbea559019f6205ac756"
+      },
+      "interval": {
+        "start": 378720,
+        "end": 412800
+      }
+    },
+    "rehearsal/takes/s12-02-b/s12-02-b-query-argument": {
+      "binding": {
+        "audio": "82acccf953d65291fa93dfe1f84c308d2f1313800d12f9fd35df458763ec1db8",
+        "rate": 48000,
+        "samples": 258732,
+        "words": "47114a831968741fb8637ea63065a8344084b22542efca643c83afb70334205b",
+        "definition": "1f59957116ccdbce74b19bfc5b549fd3dce62d43ac4a0919fd815c99bff54112",
+        "visual": "e7fddd1b4262b33f275d59f25880eed765945544b2a33438a7ae5ef72d29ff8b"
+      },
+      "interval": {
+        "start": 97440,
+        "end": 171840
+      }
+    },
+    "rehearsal/takes/s12-02-c/s12-02-c-ids": {
+      "binding": {
+        "audio": "7a8b5fedc79e6f387638390e2aee0df3e37027f489cd79f06e2037b286c88cf8",
+        "rate": 48000,
+        "samples": 341588,
+        "words": "85c74a825447e63626257660751f821e642129fef8bfcb0121485f2f38a691d4",
+        "definition": "4c6ebb7dc3b47d6143a57510e012fef97e7b2644d4b826f8ee175c7b6423ca9e",
+        "visual": "4ad75070e6bc209e576b4907f3333762b7e1731426dda3de6259a38e9d07d198"
+      },
+      "interval": {
+        "start": 271680,
+        "end": 324960
+      }
+    },
+    "rehearsal/takes/s12-02/s12-ask": {
+      "binding": {
+        "audio": "16336a785dabe0fb3a4cc632f0f3ee809c9e29fe3a565ca564d794d00a3d47fc",
+        "rate": 48000,
+        "samples": 279670,
+        "words": "4d03604addb79b996c21be79f0b9a006f67602cccdc82f5baa746afd4f9d6b12",
+        "definition": "3babf5fb1303c1090be49fb777f97cfb5a0c632432fdbd08d5bde8e17df6a824",
+        "visual": "310c07c05cb061073588597ca752e8a25203bde6ad2d5da3b5077dca38c6c96b"
+      },
+      "interval": {
+        "start": 103680,
+        "end": 169920
+      }
+    },
+    "rehearsal/takes/s13-01-b/s13-01-b-node-vec": {
+      "binding": {
+        "audio": "d10286ea6e3e466331dc9f064acdea525608143d747c89de79ec3d80d81c20a8",
+        "rate": 48000,
+        "samples": 233408,
+        "words": "e8ef54d349892692da06fcd018ff6756a1fe75b810f817f4dba2e857830148ed",
+        "definition": "46bd26210300d124f6dd6dc2235d73cee3d3129f5c5b5e1f3eb4122a3d94a38d",
+        "visual": "509a30a143321b43d039ec8004ce544874c0fad7f05aeddeb6b1946896e8eade"
+      },
+      "interval": {
+        "start": 50880,
+        "end": 101760
+      }
+    },
+    "rehearsal/takes/s13-01-b/s13-01-b-root-vec": {
+      "binding": {
+        "audio": "d10286ea6e3e466331dc9f064acdea525608143d747c89de79ec3d80d81c20a8",
+        "rate": 48000,
+        "samples": 233408,
+        "words": "e8ef54d349892692da06fcd018ff6756a1fe75b810f817f4dba2e857830148ed",
+        "definition": "f156e4d5bff885c6766540e5263d37bb13ca9dd4beacf8bc972a1406b5c8060f",
+        "visual": "c48152cde7f16e2d9cbe9815a1a978700515da6940c73105060aca9f2e10598b"
+      },
+      "interval": {
+        "start": 177120,
+        "end": 233280
+      }
+    },
+    "rehearsal/takes/s13-01-c/s13-01-c-exists": {
+      "binding": {
+        "audio": "566c9d4a86cc329fe2337e6514da3fa6fb92719fa38c6fdf946ee73195746be1",
+        "rate": 48000,
+        "samples": 328742,
+        "words": "94bfd8ac84e3e142aee80ec76dcbd14e68d04a292c4b6b0af4fbbb1ae797ce46",
+        "definition": "ea202cd13234ae29f9e1a4b5b12bee69209060e0455c1cdb9e9b4cc6d515afee",
+        "visual": "deb9e80abdf675581b96b059e0672fa9c036c5e39b4761b7f05f31610ec40477"
+      },
+      "interval": {
+        "start": 250080,
+        "end": 310560
+      }
+    },
+    "rehearsal/takes/s13-01-c/s13-root": {
+      "binding": {
+        "audio": "566c9d4a86cc329fe2337e6514da3fa6fb92719fa38c6fdf946ee73195746be1",
+        "rate": 48000,
+        "samples": 328742,
+        "words": "94bfd8ac84e3e142aee80ec76dcbd14e68d04a292c4b6b0af4fbbb1ae797ce46",
+        "definition": "ac6a05e90490303c1126e9e3d909b78f1916a406043dbb378d12b3f7c3223394",
+        "visual": "55dd5c9a4dd8d5ca3ca7a0f9295c455db10b25e07093b18a2e1dfffda46dd9db"
+      },
+      "interval": {
+        "start": 3840,
+        "end": 81600
+      }
+    },
+    "rehearsal/takes/s13-01/s13-01-buffer": {
+      "binding": {
+        "audio": "f155244a186deba7f8d703ad338f2d13c27e20540278c982249ff6761bade00f",
+        "rate": 48000,
+        "samples": 285626,
+        "words": "8a3efe8aff4e6612a0f0ba58da95cecf712e90ce199cb557b940e9a0480d306f",
+        "definition": "30189d083577db75aacc41968842e9fda7f4eab516025be95bb9a427ff3b09ff",
+        "visual": "488c4c89e734565f6ff939ff8bca6b5a4c83ec688bf7a204d7c282941858b1d5"
+      },
+      "interval": {
+        "start": 184800,
+        "end": 226560
+      }
+    },
+    "rehearsal/takes/s13-02-b/s13-02-b-event": {
+      "binding": {
+        "audio": "bf355ea26872426109901f2eb3c41e794595ce5c6a34e56aea3ec69136bd0ad0",
+        "rate": 48000,
+        "samples": 364472,
+        "words": "5bc3c18bfd0ea378b612882c3e0a0bdd8691bfefdf5887d493e1ed035d35412a",
+        "definition": "b8eae14c871e88dab6fe30b4380074c0b34f5394a6e2ca3697f85fd428a335cc",
+        "visual": "9de5ada9cb2e7b1d4340c2d3b7f411ef35cdb9b8cf364fff4f05a331b53ef3c6"
+      },
+      "interval": {
+        "start": 68160,
+        "end": 148320
+      }
+    },
+    "rehearsal/takes/s13-02-b/s13-adam": {
+      "binding": {
+        "audio": "bf355ea26872426109901f2eb3c41e794595ce5c6a34e56aea3ec69136bd0ad0",
+        "rate": 48000,
+        "samples": 364472,
+        "words": "5bc3c18bfd0ea378b612882c3e0a0bdd8691bfefdf5887d493e1ed035d35412a",
+        "definition": "6fdeee97506400e5eede691de38c8095f2a4b5ca908e29adfd8c26092be807e6",
+        "visual": "1a50dc7132758c5281a332785a6fa8f01cd0dbd359b83ff4f6179ef7cbfbd6fb"
+      },
+      "interval": {
+        "start": 197760,
+        "end": 260160
+      }
+    },
+    "rehearsal/takes/s13-02-c/s13-open": {
+      "binding": {
+        "audio": "dec4b068762d469a6dfe948843d0109d50e185adb6608213df4e857bde957148",
+        "rate": 48000,
+        "samples": 121125,
+        "words": "351a637e444c5695e7811e664bd858c26ebb0de10a1d04dd3e8f11eb6fb326c9",
+        "definition": "f894faeae7884258851ebd158b46431ce548116b1a6b20a01ab1074c4579f272",
+        "visual": "c00e2f6f9ec09af18a8e742c9b8ac4d460dbd05faa0a7a4e0b9f9a1f3a91b6f6"
+      },
+      "interval": {
+        "start": 24960,
+        "end": 71040
+      }
+    },
+    "rehearsal/takes/s13-02-d/s13-02-d-same-event": {
+      "binding": {
+        "audio": "d49fa24995121491b2c7d0e6cfeb1d618d193085d5e8ec9821d624a93d174ab1",
+        "rate": 48000,
+        "samples": 477120,
+        "words": "57da8afd4c888fcd51cd2c2236af37ec80ed3c344f911be6b24b55ca74321369",
+        "definition": "5cb35c72dc48c464b486be269e3a33fe6bcdd434c9a3c640ebcffde327434b44",
+        "visual": "3bb1a44d2ccf850e0dcfb1c525cbc97c17ad0278428840e5afa1c5358038d4a1"
+      },
+      "interval": {
+        "start": 99840,
+        "end": 173760
+      }
+    },
+    "rehearsal/takes/s13-02/s13-02-inner-and": {
+      "binding": {
+        "audio": "73f7d8a0250a94fe34dff1d8becefb30adc8191edcb472bc5c8a0eb4736e7895",
+        "rate": 48000,
+        "samples": 284457,
+        "words": "bb9efe8d3c52787c7763a47741776d5f053806e1f361fd30c9b61882381107d4",
+        "definition": "3adb8c43e75bcf6ce3c4fe8ff4ead8137489da87f4d642ae98506ca0a7e103da",
+        "visual": "ce4b427627185310e1b4369f0d5e6b37a20e549862df5b09c5e67f98f6980fd0"
+      },
+      "interval": {
+        "start": 214080,
+        "end": 233760
+      }
+    },
+    "rehearsal/takes/s13-02/s13-02-outer-and": {
+      "binding": {
+        "audio": "73f7d8a0250a94fe34dff1d8becefb30adc8191edcb472bc5c8a0eb4736e7895",
+        "rate": 48000,
+        "samples": 284457,
+        "words": "bb9efe8d3c52787c7763a47741776d5f053806e1f361fd30c9b61882381107d4",
+        "definition": "f70cb7cd8f4cdff7ff4752a851b6b5c55f790812cf7670cbf652e0a90af0dc8e",
+        "visual": "4395d025f3c4e21f0a7174857749266ed86db542102169de005542632438a7cd"
+      },
+      "interval": {
+        "start": 40800,
+        "end": 70080
+      }
+    },
+    "rehearsal/takes/s13-03-b/s13-03-b-indices": {
+      "binding": {
+        "audio": "a345471af2e5f8f95191d416115968df455cd4e04d2e512528516064afe6ebe3",
+        "rate": 48000,
+        "samples": 361627,
+        "words": "b0f4273c3cbae71f8446a49c47879e5361996d7508eed2ea7185fd705912e110",
+        "definition": "c77cb58f9660fcda0bff6caf05f48924064ec565b0e955525e97d41610705624",
+        "visual": "c515064d56cbd027f1f5822b70e170f48bedb326d997d3e3e13781b41c8e6704"
+      },
+      "interval": {
+        "start": 291840,
+        "end": 336960
+      }
+    },
+    "rehearsal/takes/s13-03/s13-03-exists": {
+      "binding": {
+        "audio": "306d01a3d9554d4cf5d50fd85136d69a50cab9f5c73337710d624a27b5f77dcd",
+        "rate": 48000,
+        "samples": 273731,
+        "words": "2910468075fa32f92dbba64e961322a22637f4105a30cb2a84ff35241101b1cb",
+        "definition": "14bf2d02d8d9daf153d4f36f16cc480b10379ed0ff5e3a07dd11d0a19451cff1",
+        "visual": "ca6dac627bdd32ecd8701d507ec362fcb7dd1b34d0eb11d40bd6d55ce6c56081"
+      },
+      "interval": {
+        "start": 118080,
+        "end": 191040
+      }
+    },
+    "rehearsal/takes/s14-01-b/s14-01-b-animal-goal": {
+      "binding": {
+        "audio": "6309f7d43d167b8af6bcb23714f550a2295db907f1cf00899aa6c30432a5bf82",
+        "rate": 48000,
+        "samples": 266084,
+        "words": "10d215ab4f50c7cf7b6dee5e36ba147f9978d5ae439b0b8c08e8e75a3b51d856",
+        "definition": "4614fa8c95c75c1d65bf834fb7178f4413107d83b66e4500246d78132b80ed1d",
+        "visual": "63e2ca7860c2c44aaf5d04edfc82ac27eea424f65da40195347e39d3327c07cd"
+      },
+      "interval": {
+        "start": 120480,
+        "end": 169440
+      }
+    },
+    "rehearsal/takes/s14-01-b/s14-01-b-dog-goal": {
+      "binding": {
+        "audio": "6309f7d43d167b8af6bcb23714f550a2295db907f1cf00899aa6c30432a5bf82",
+        "rate": 48000,
+        "samples": 266084,
+        "words": "10d215ab4f50c7cf7b6dee5e36ba147f9978d5ae439b0b8c08e8e75a3b51d856",
+        "definition": "f632169a240ea67150771c44d354ce32d25751eadb9b510d36e9cb81a4bf6bc8",
+        "visual": "438674850c31c40b749b630830b85e612e27f78d4d79fd346d6d7cfb33efae8c"
+      },
+      "interval": {
+        "start": 169440,
+        "end": 212160
+      }
+    },
+    "rehearsal/takes/s14-01-c/s14-01-c-bucket-index": {
+      "binding": {
+        "audio": "bb96e104e114e7cf37636cba6ae891fe3b469bfc519d220e196f66272d60387f",
+        "rate": 48000,
+        "samples": 466880,
+        "words": "db19a6b982af808d4b07c16cc92f08569c3c34406df91f56c8089ea65ef91793",
+        "definition": "8a9abefa218441b089113304fcb8f2cbcc2941866152967877cd19a05d4baf8d",
+        "visual": "6b094b80a4b0ca30af22410ceee1afbb9ed9cd58bcde43222cf72eab6a174424"
+      },
+      "interval": {
+        "start": 396960,
+        "end": 455040
+      }
+    },
+    "rehearsal/takes/s14-01-c/s14-lookup": {
+      "binding": {
+        "audio": "bb96e104e114e7cf37636cba6ae891fe3b469bfc519d220e196f66272d60387f",
+        "rate": 48000,
+        "samples": 466880,
+        "words": "db19a6b982af808d4b07c16cc92f08569c3c34406df91f56c8089ea65ef91793",
+        "definition": "6c15fd36c3a1ea325bbec4dafafa2a2395ca75905db00c03b65911f909f6666b",
+        "visual": "0715b0441a3c93669dd0f1afdc036faa218b99f6f02a228121c0c3f0a373dc30"
+      },
+      "interval": {
+        "start": 65280,
+        "end": 159360
+      }
+    },
+    "rehearsal/takes/s14-01/s14-01-eats-goal": {
+      "binding": {
+        "audio": "f7fdad5328131c25158f40fea9b48894935dcdf65bdc678ee454d77a7b2f6f3d",
+        "rate": 48000,
+        "samples": 198950,
+        "words": "ca8c1186639b5b260c7c40688f41d55b4ba2eee10441e0396af43dcafd7d521d",
+        "definition": "9d461c756b17fd33721b5620549c74703fb5040c6b8b6cc0934e707bf4a589f5",
+        "visual": "8091b53574237e6c39d3345acd9ba8d976dced3e454e17f0d8246c2878b05fd9"
+      },
+      "interval": {
+        "start": 74400,
+        "end": 140160
+      }
+    },
+    "rehearsal/takes/s14-02-b/s14-02-b-agree": {
+      "binding": {
+        "audio": "a88dc81695139b718c2664a57c70b39332ef251da7c6325a51048ce364362cde",
+        "rate": 48000,
+        "samples": 468997,
+        "words": "38956f146adcb3a1f5a09a6addd309a99c8541deddd63370d6d70fa439397ffc",
+        "definition": "1c85fb1522ab7c8617ad2a9265b1521eac068947888bdc5ad557e5ffbfb97b51",
+        "visual": "3de095571469c11aa3e9f59d5380d74b682f0a029938195a5207b1629941b57a"
+      },
+      "interval": {
+        "start": 425760,
+        "end": 461760
+      }
+    },
+    "rehearsal/takes/s14-02/s14-bind": {
+      "binding": {
+        "audio": "6fce128e716151fced955e576162e031c0b2429b48eda3ba153ee92bde970ca7",
+        "rate": 48000,
+        "samples": 470852,
+        "words": "c6cf401242d70f68cfc4c83b9a54b8ea7c7e5da8a0b73c43ccaf7fa51307a491",
+        "definition": "72ff171bc7483243b59aa4ad4b3b1940cc9f5d873d1b8652c11f1f09dd1df080",
+        "visual": "ce274451bbe985f33d6f40d510ea3934f1e0b636e9091a14dba23b3362c8cdaa"
+      },
+      "interval": {
+        "start": 93600,
+        "end": 184320
+      }
+    },
+    "rehearsal/takes/s14-03-b/s14-03-b-animal-goal": {
+      "binding": {
+        "audio": "b238106040ff9ef7b12f5f98330d2860a10963b4ff1e7e34d7e4ab8a32b5a434",
+        "rate": 48000,
+        "samples": 453086,
+        "words": "b6a8d7522209aa9efe9b869f03c33fdd79bffd465c23a2869fd711bb55812be0",
+        "definition": "116c48dcad90920c2228d9b1b7926b78f2036c8a8a26692512e466a1362f2bd0",
+        "visual": "749302216d2bcc680f90e4e4ce651cd5715e2f41204a7afc57a1ffd06e77b1c2"
+      },
+      "interval": {
+        "start": 102720,
+        "end": 222720
+      }
+    },
+    "rehearsal/takes/s14-03-b/s14-03-b-dog-goal": {
+      "binding": {
+        "audio": "b238106040ff9ef7b12f5f98330d2860a10963b4ff1e7e34d7e4ab8a32b5a434",
+        "rate": 48000,
+        "samples": 453086,
+        "words": "b6a8d7522209aa9efe9b869f03c33fdd79bffd465c23a2869fd711bb55812be0",
+        "definition": "d01d458a429f0c4c035d879856c4f84059991bfb8ad569d8c116b8fc4f2d4e08",
+        "visual": "1129fa388ac716a3acc217a4bd895eb7bf18d15b967d1c8290dc76367763ab36"
+      },
+      "interval": {
+        "start": 375360,
+        "end": 445440
+      }
+    },
+    "rehearsal/takes/s14-03-c/s14-03-c-recurse": {
+      "binding": {
+        "audio": "2ac04b6c74bb480a73df127eccb14ea50761665a87f17b6df99e0a4a303510bf",
+        "rate": 48000,
+        "samples": 290752,
+        "words": "ad3ae516be12c2462881aaa66f3afeb7fc1b9871c8b9ba30a6792ac4287dfd1c",
+        "definition": "0fa61503b6a96e3df1ba648118ebe18161b90c3f58b249b33543cb4934042484",
+        "visual": "d38e22cb8a7e5d25ed0b8c036abec1d2d380f81f68c50e83284441688b37605a"
+      },
+      "interval": {
+        "start": 62400,
+        "end": 112320
+      }
+    },
+    "rehearsal/takes/s14-03-c/s14-03-c-visited": {
+      "binding": {
+        "audio": "2ac04b6c74bb480a73df127eccb14ea50761665a87f17b6df99e0a4a303510bf",
+        "rate": 48000,
+        "samples": 290752,
+        "words": "ad3ae516be12c2462881aaa66f3afeb7fc1b9871c8b9ba30a6792ac4287dfd1c",
+        "definition": "6542b7fbaf3544d5777cc6facb03427e48e0fa3394d0f14db76e8a5a4f41a219",
+        "visual": "b34b5532100f22f8be1859aa4231c52a5bfa5e2f4af953ba771345c152f5b4ec"
+      },
+      "interval": {
+        "start": 5760,
+        "end": 35520
+      }
+    },
+    "rehearsal/takes/s14-03/s14-03-depth": {
+      "binding": {
+        "audio": "9315206a3285fd1ebc84e3d29454d6fc0a5634f6bf701340aab3c3a9dc7b58f4",
+        "rate": 48000,
+        "samples": 425920,
+        "words": "3ff9de9b093d0c08f03ae816984e80fd5e78d27875e04654b1c0369b12bd1af1",
+        "definition": "af226db5e1ee493f6e60355ef5f9c7df61b2c01831504e966414a75939955d93",
+        "visual": "d6a947b236633f0ab897c8391c310f39a45bc555ca2649a4366e3ee0f5d150b5"
+      },
+      "interval": {
+        "start": 376320,
+        "end": 409920
+      }
+    },
+    "rehearsal/takes/s14-03/s14-sub": {
+      "binding": {
+        "audio": "9315206a3285fd1ebc84e3d29454d6fc0a5634f6bf701340aab3c3a9dc7b58f4",
+        "rate": 48000,
+        "samples": 425920,
+        "words": "3ff9de9b093d0c08f03ae816984e80fd5e78d27875e04654b1c0369b12bd1af1",
+        "definition": "7c5e48e387212b75be6fb12004fbe07027d5bddc8ac278efb1b10732c12d3cd7",
+        "visual": "7be136f0198a3940dde090e292e42d1ff342cea167d2ca0e0ba49ce910578559"
+      },
+      "interval": {
+        "start": 67680,
+        "end": 176640
+      }
+    },
+    "rehearsal/takes/s15-01-b/s15-01-b-given": {
+      "binding": {
+        "audio": "731413f5aa93052b81b3cda63626ace1e7e613ede80528f632f52b8ed4dfe465",
+        "rate": 48000,
+        "samples": 154512,
+        "words": "5df7b6d461aa3cd86902b7379d67c7864088f9b45ade9528e17bae3c16a6ffee",
+        "definition": "1239703104c35e333be0d30ba7892a6fb879612ec7892dab5cd6bf88bfc96027",
+        "visual": "512b5773fd1941bad2f019fa5e66e97fd9534d61a7db43e088136cf0466b083a"
+      },
+      "interval": {
+        "start": 108000,
+        "end": 153600
+      }
+    },
+    "rehearsal/takes/s15-01-c/s15-01-c-given-steps": {
+      "binding": {
+        "audio": "df564620a236047747a985eb8abcc5a1f0cc2f97bae07330b37f294e747afd8f",
+        "rate": 48000,
+        "samples": 404096,
+        "words": "8ba59d7e272d520bbd67aac7163acc771f148076e2a7812f33dc2104e9ed8a10",
+        "definition": "aa71fbec73d22a48213ebe6e08b2ee93095e85e05d5ed914b652cbc4fa6ef88f",
+        "visual": "e86ddb5fd83ebba0d021f12405bc1bee8a317e1e34545353bbbbf9c99b34acfe"
+      },
+      "interval": {
+        "start": 270720,
+        "end": 327360
+      }
+    },
+    "rehearsal/takes/s15-01-c/s15-dog": {
+      "binding": {
+        "audio": "df564620a236047747a985eb8abcc5a1f0cc2f97bae07330b37f294e747afd8f",
+        "rate": 48000,
+        "samples": 404096,
+        "words": "8ba59d7e272d520bbd67aac7163acc771f148076e2a7812f33dc2104e9ed8a10",
+        "definition": "bba6ac72259d38e4bd2d9c9602a3b9ec74d6ead0467d06a4ed07359e252d9167",
+        "visual": "124479ad8c74955c4245e01de6b16f9c80fca37702d11feedc8a32dd218a971e"
+      },
+      "interval": {
+        "start": 63360,
+        "end": 109440
+      }
+    },
+    "rehearsal/takes/s15-01/s15-stored": {
+      "binding": {
+        "audio": "163cdced02fa17c48284836a9500d2413b635ab3634cec2fc64a905a3cf93e5d",
+        "rate": 48000,
+        "samples": 300092,
+        "words": "a5702531fae296e6faff0f79ed4898615b5fb835b6ca5f1be7aab744af7c4c4c",
+        "definition": "626cd1b1e619e0f0a8a596bfe49e09c71fa733c5aaf252658d4ec45922312420",
+        "visual": "770a44315585ac2f086642399dbba6de12d39c38f2c499ff4b790e363b293ef7"
+      },
+      "interval": {
+        "start": 72480,
+        "end": 114240
+      }
+    },
+    "rehearsal/takes/s15-02-b/s15-02-b-eat-steps": {
+      "binding": {
+        "audio": "79c857f5bb79598007246963ce8aff43753a17c725cbe73db60f46784e6c6cba",
+        "rate": 48000,
+        "samples": 354198,
+        "words": "d645fd778b2f3c0a15d867572341673d27aab1721ace8c6780ffa2c0188e3943",
+        "definition": "e090b5be01cad612b66ace888eacd3d87cef149e78c5924cdc3ec33120b14abb",
+        "visual": "62bdb1a365f4af1e945ebdebbb365bc9b7ce16a2630a4d4c1c928cf3bd2c47c7"
+      },
+      "interval": {
+        "start": 19200,
+        "end": 72960
+      }
+    },
+    "rehearsal/takes/s15-02-c/s15-02-c-rule-eats": {
+      "binding": {
+        "audio": "2389f00d521afd3645949821d8c97202953f559ee9cf39bff114c5b831e2d00b",
+        "rate": 48000,
+        "samples": 147775,
+        "words": "de42dacf8b52e276bcc78a89898f2bc4fea47720e2a6dbb59a69ad4d0f2e841d",
+        "definition": "07aa2543e17a7b4a227acb0dba3c2960f4cf9ba1c942291305e71cb5aa7ca986",
+        "visual": "e95644f1622043d833f05a8322ea3015adfb23b8db8ca7a841dc47ae70e4fa60"
+      },
+      "interval": {
+        "start": 68160,
+        "end": 144000
+      }
+    },
+    "rehearsal/takes/s15-02/s15-02-animal-steps": {
+      "binding": {
+        "audio": "68f24c4a3bbf7bd731b67a42d0ebea13c11f893d1074a2414718cd316ca343e0",
+        "rate": 48000,
+        "samples": 325412,
+        "words": "a655b0ee74405149de9c7538c1c0f0e91ea56e3c0a92de30c5ce6cfb57f79aa8",
+        "definition": "1d367b0d5c78430e3f2210db8db8aebd3bfb0ccd778f1e1ab51ce0903562da70",
+        "visual": "d9168f1c51856a33b0ece096962a68e5b84dbcb69de0a67caa4d0877fcc70541"
+      },
+      "interval": {
+        "start": 276480,
+        "end": 322560
+      }
+    },
+    "rehearsal/takes/s15-02/s15-animal": {
+      "binding": {
+        "audio": "68f24c4a3bbf7bd731b67a42d0ebea13c11f893d1074a2414718cd316ca343e0",
+        "rate": 48000,
+        "samples": 325412,
+        "words": "a655b0ee74405149de9c7538c1c0f0e91ea56e3c0a92de30c5ce6cfb57f79aa8",
+        "definition": "d6c59073295812e4182baa8e1da1e3b3bc23e97a552352929999e8ff72adeb78",
+        "visual": "8fc5e41979e4617ede23195c8e39accd1c700fbd98e646430104f2244d0a958b"
+      },
+      "interval": {
+        "start": 24960,
+        "end": 82560
+      }
+    },
+    "rehearsal/takes/s15-03-b/s15-03-b-assertion-id": {
+      "binding": {
+        "audio": "739697efc0583fd155b16b01191d20bef65caf5643ec4140510077d70afa2a9b",
+        "rate": 48000,
+        "samples": 397741,
+        "words": "42d4bbe58741c74909991c72a5f2f4b1fe334a77ea168df07a513a0616b0451e",
+        "definition": "73ae09ca8d46cbcc4f7f4e658ae082dc2a8005d41741a74b86b9e52d7b8b90cb",
+        "visual": "426386df07f816e5e7e2c465b2c89f5b8acb95f54dd59389a61dd7521fcba94a"
+      },
+      "interval": {
+        "start": 108480,
+        "end": 163680
+      }
+    },
+    "rehearsal/takes/s15-03-b/s15-03-b-children": {
+      "binding": {
+        "audio": "739697efc0583fd155b16b01191d20bef65caf5643ec4140510077d70afa2a9b",
+        "rate": 48000,
+        "samples": 397741,
+        "words": "42d4bbe58741c74909991c72a5f2f4b1fe334a77ea168df07a513a0616b0451e",
+        "definition": "1fd60f8c6b7ceaa0919979b51740cbb8308d50214725c33c6c9a985ce1f0bc2d",
+        "visual": "24dda9f49a0d1c8715c9cc3d3db6cd6a55015cf6a5ca6c320c91404fea816811"
+      },
+      "interval": {
+        "start": 207840,
+        "end": 261120
+      }
+    },
+    "rehearsal/takes/s15-03/s15-03-witness-id": {
+      "binding": {
+        "audio": "55358ad0137ce6db072943ed3e5070c336c2eb0f6df11708399dcb94b62c5494",
+        "rate": 48000,
+        "samples": 461138,
+        "words": "aef6519d7b3a50ddbf5044a87a7ca94e7db5adb05be62e687253fac2569b463c",
+        "definition": "b77fece7d0bcb5165285887ce9c9abc71b911af7f5e0498e712b06fea8eebf27",
+        "visual": "9b1744901ec0302775f10748a2a7a12472928b07e44580859feceb8780d0f1ac"
+      },
+      "interval": {
+        "start": 295200,
+        "end": 389280
+      }
+    },
+    "rehearsal/takes/s15-03/s15-root": {
+      "binding": {
+        "audio": "55358ad0137ce6db072943ed3e5070c336c2eb0f6df11708399dcb94b62c5494",
+        "rate": 48000,
+        "samples": 461138,
+        "words": "aef6519d7b3a50ddbf5044a87a7ca94e7db5adb05be62e687253fac2569b463c",
+        "definition": "08435a58cfb4bb0f8ed6b91d78f1929f44fa57fe298f547141782419c18763de",
+        "visual": "53aeacc4fcbd79b1874000415767ef9a250fda7bbee9ef6477fd406da2fdcf28"
+      },
+      "interval": {
+        "start": 6720,
+        "end": 99360
+      }
+    },
+    "rehearsal/takes/s16-01-b/s16-01-b-bird-query": {
+      "binding": {
+        "audio": "ea0bc3c737ffd5b0a3de5f240ee4dc6f4309c80c533d2383025fe865f022f6f3",
+        "rate": 48000,
+        "samples": 242299,
+        "words": "f9e37ab60b53f7f0d5340f5dcd47b30772351f8b5d2fd5fa91dbe2a58b6fa959",
+        "definition": "81e2fcc80ea969f8074ffcd7e49dff85bf654b32953630ec671ae2535291084a",
+        "visual": "3284497309d45aa32b96a43cb57dfd468ff275153cd236df9b77fabbd5d43244"
+      },
+      "interval": {
+        "start": 174720,
+        "end": 241920
+      }
+    },
+    "rehearsal/takes/s16-01-c/s16-01-c-end": {
+      "binding": {
+        "audio": "c6b4a0b7306512f8fd3397296f28b3c8fe0c539491d1d96ad262120000ac5e4c",
+        "rate": 48000,
+        "samples": 200111,
+        "words": "e30d240c5f8e7e2fd2507b2d70095abac4eabe3d133bd15af0700ab76f021830",
+        "definition": "73bc8a9521c391e1c4a03c3b905263f6eed26c9066de75bbfc464a475fd60073",
+        "visual": "69c6b7e5ca22e5fd4856108384d4e41dc5074924fc59181046bf99e14875bd24"
+      },
+      "interval": {
+        "start": 45120,
+        "end": 104160
+      }
+    },
+    "rehearsal/takes/s16-01/s16-01-dog-store": {
+      "binding": {
+        "audio": "9717365398ba24b6e170f95fac8d377f8a1b7e5c34a1a86bcf0de02dfe9cd1bf",
+        "rate": 48000,
+        "samples": 325606,
+        "words": "74026e63a2046b81fc31819ac265c998e7356493220c5bbcd435f5cd360d308d",
+        "definition": "538d043387bab3fd37afd7b29ccd4a65aa61e04785c6a7a996785880d71ad78c",
+        "visual": "aa2eee124dd1327e359611232e4df628f3f08fd4495380fdf901a3d113afef06"
+      },
+      "interval": {
+        "start": 200640,
+        "end": 262560
+      }
+    },
+    "rehearsal/takes/s16-01/s16-bucket": {
+      "binding": {
+        "audio": "9717365398ba24b6e170f95fac8d377f8a1b7e5c34a1a86bcf0de02dfe9cd1bf",
+        "rate": 48000,
+        "samples": 325606,
+        "words": "74026e63a2046b81fc31819ac265c998e7356493220c5bbcd435f5cd360d308d",
+        "definition": "6affc1b1b5bbf4020de440476f235eccb679c6c70883c8500e81d4fdc3f9473b",
+        "visual": "504c77cc38fbe5a3efc7a620dea976eb629670de8c03b6222054b859a5e1cfa1"
+      },
+      "interval": {
+        "start": 71520,
+        "end": 134400
+      }
+    },
+    "rehearsal/takes/s16-02-b/s16-02-b-holds-field": {
+      "binding": {
+        "audio": "327f6bfc4a7edde4a04f3011ba52855c990fe40f231c18e13194190a050e048c",
+        "rate": 48000,
+        "samples": 180038,
+        "words": "bda1057e170c00086332c31ca07f775a76027248d362df5e5ca7ba95c9fd2d45",
+        "definition": "44cc8604000a37aab8ed13bbb949d772e94cdd8a1d56bf8dff60ae35ab27efb4",
+        "visual": "f495ec45cd28b9bacb509d8438c93635325b51bd33e5204ba2b391570a270e06"
+      },
+      "interval": {
+        "start": 34560,
+        "end": 101280
+      }
+    },
+    "rehearsal/takes/s16-02-c/s16-cwa": {
+      "binding": {
+        "audio": "cf00d10a5c7bcad873e25b72756c3ecfe4e7eba7c2dd3cb087090a7bec4f0ce0",
+        "rate": 48000,
+        "samples": 311232,
+        "words": "10a8e8df710f7ae97adf8b2ae35c1937a1e0b7b0ec666af26be3e2e6e1ab4aea",
+        "definition": "cd1049d6b114bce1ce7e3a4d628f437c52d62b645d6e3eae961329f693d10da4",
+        "visual": "addf28b75babc983acea0cb23e2dfebcd2d27d0bed6e823de5314bb91a4eea73"
+      },
+      "interval": {
+        "start": 46560,
+        "end": 76800
+      }
+    },
+    "rehearsal/takes/s16-02/s16-failed": {
+      "binding": {
+        "audio": "332faca158ffefeaf27a067d17fb4e2a9c7c6de9f908a9dff2c9d2ff7bddf18b",
+        "rate": 48000,
+        "samples": 172720,
+        "words": "0436a63c3830acfb74835a9bd38b716246820d3b512e69fd9092b7a6c0f3b426",
+        "definition": "0f0851b38e768d903b7f1d4a81f670afe57aa589506d5d6ad6e1cb5a26c165c1",
+        "visual": "c00fc7f46310d2a723c949cfb9a6cf86c86f9fdd912955f0c6abe1efca02e7cb"
+      },
+      "interval": {
+        "start": 6720,
+        "end": 48960
+      }
+    },
+    "rehearsal/takes/s16-03-b/s16-03-b-limit": {
+      "binding": {
+        "audio": "b576d20b1baff5d54f310a62021b5c8654f5b34fa4a0f1f2a3f8c4077717dc04",
+        "rate": 48000,
+        "samples": 388411,
+        "words": "f41b85e9f12f2d7b775e405f069882e06e3f629a01de045dcb4fa3afd947ba3b",
+        "definition": "35883d2011305b627d2f252225e3fb52a6f84851042d1e72c1c83178afebc923",
+        "visual": "26ecfd9ef8120e185ed2963fa3b060c405802f3836a77f85c82ca60a52050765"
+      },
+      "interval": {
+        "start": 333120,
+        "end": 384000
+      }
+    },
+    "rehearsal/takes/s16-03-b/s16-03-b-unknown": {
+      "binding": {
+        "audio": "b576d20b1baff5d54f310a62021b5c8654f5b34fa4a0f1f2a3f8c4077717dc04",
+        "rate": 48000,
+        "samples": 388411,
+        "words": "f41b85e9f12f2d7b775e405f069882e06e3f629a01de045dcb4fa3afd947ba3b",
+        "definition": "6600ed53c61d04f05cfdd3aedf88492a6802c8f80fb99b5aeb479c3f32a6f641",
+        "visual": "582a113e34a143bdb1bf58a3a2adaf36cb00f70cba68e28f76348a3e8fad361c"
+      },
+      "interval": {
+        "start": 154080,
+        "end": 209280
+      }
+    },
+    "rehearsal/takes/s16-03/s16-03-default-false": {
+      "binding": {
+        "audio": "ca091ca199e6990da8a32d41bb587571210494a7124c23c79859ff347464e192",
+        "rate": 48000,
+        "samples": 394977,
+        "words": "a98aae55e0b6db7500aa2f890ed436cdedd5748f047a1ad915768436a6d7a3d0",
+        "definition": "a558dd8da5f0b56e779a6cc605293f7ed3591406822a23c419c137cdae19b33f",
+        "visual": "801309d400a63c1d206e147c623791fb341a750836f813683f61945ec495a673"
+      },
+      "interval": {
+        "start": 328320,
+        "end": 393600
+      }
+    },
+    "rehearsal/takes/s17-01-b/s17-01-b-writes": {
+      "binding": {
+        "audio": "2c838284329532e526bdc83e37ccd789af561ed4dbf7040305a821725e97d791",
+        "rate": 48000,
+        "samples": 382709,
+        "words": "dfc169d9ee6900327d42d58affe30293bcef0366d6a23ca504a82cef4c8943a9",
+        "definition": "2f74fd19da9584b379f97ffbda63692517f1934f8037fe69be1d7053e1a1df0c",
+        "visual": "d9107d373bbbe824f92e1ee01098ef85f212f1e2612daa97bcf3e8e5a5d4d4fa"
+      },
+      "interval": {
+        "start": 172800,
+        "end": 253440
+      }
+    },
+    "rehearsal/takes/s17-01-b/s17-slice": {
+      "binding": {
+        "audio": "2c838284329532e526bdc83e37ccd789af561ed4dbf7040305a821725e97d791",
+        "rate": 48000,
+        "samples": 382709,
+        "words": "dfc169d9ee6900327d42d58affe30293bcef0366d6a23ca504a82cef4c8943a9",
+        "definition": "5ff2c09c0d445071cb74cfe8238a2caca4b2ec8eafd62b9e7eb8658ffbd55448",
+        "visual": "78ada3460ab121411a16fdd5b9bce6a883fa9617828ac6bd970b51c97646f5da"
+      },
+      "interval": {
+        "start": 290400,
+        "end": 380160
+      }
+    },
+    "rehearsal/takes/s17-01-c/s17-01-c-borrow": {
+      "binding": {
+        "audio": "8a3fc65c6507b8a95ae6ed29cb3fd8463aa62528ce67cc0cf0590937bca2039e",
+        "rate": 48000,
+        "samples": 373939,
+        "words": "c7505cb525e3dc35a4e73bfeb9e9e99a98b1522d7844b171e6ddad443b529a66",
+        "definition": "0299a282370dee7d3cf2a33f3ded11684e3050dc59d8ae6b0a264699e4fb0b82",
+        "visual": "61f4a6790c3d4f459d216e71d1cb1a974805344e9467fd76d97864745163f73e"
+      },
+      "interval": {
+        "start": 114240,
+        "end": 188160
+      }
+    },
+    "rehearsal/takes/s17-02-b/s17-02-b-no-record": {
+      "binding": {
+        "audio": "4dd3305483a21b81bdbce1c30e62f01d0cc6d305fdef931313b25bef07879678",
+        "rate": 48000,
+        "samples": 336738,
+        "words": "6af13074d63a5b9d0f7e7330825e73f79ba857cca1bca120e118fd2a7f180994",
+        "definition": "ed17f9a41984ce46d66b1ddb63b911a03ecc94e7ab412131f75dfb136cc2b598",
+        "visual": "9dde6964924363754c2119ac036c438c6fed0b7b5962ee334efcbaa8b90aaf3a"
+      },
+      "interval": {
+        "start": 106080,
+        "end": 180480
+      }
+    },
+    "rehearsal/takes/s17-02-c/s17-02-c-depths": {
+      "binding": {
+        "audio": "bb7e3888da4ed1aa4abff1ab5ab83ce9ff8aa94ec1b069f3f59220ffc997d374",
+        "rate": 48000,
+        "samples": 192224,
+        "words": "a84c26c5640e553538be5fbcc04dc0b79dcfabaf4619bb3c486bb93b7f0e825c",
+        "definition": "8dd733eaaf21d999dbdf92c10bdb4a8abf5040ef9d54a1141decb0a9a269348b",
+        "visual": "32ba7bf59093068f4b945a6b93d06fd622565b8923e7c77f645fbcc12ab51063"
+      },
+      "interval": {
+        "start": 59520,
+        "end": 124800
+      }
+    },
+    "rehearsal/takes/s17-02/s17-02-trace-type": {
+      "binding": {
+        "audio": "9e11ecda3bbaafe5bc4e772a03a3809535d13f2974f2b673b426d62c667a7a09",
+        "rate": 48000,
+        "samples": 424990,
+        "words": "1369b5f09ca36e726fa7abd80dd66a76e69f36c34f7536e4f45ddc7757f171ad",
+        "definition": "5bd08b181deca646da50bfcff56a630de92ecae355ef2a0de5f8b2c60f6d07fc",
+        "visual": "eddaeac5f1cd2dd5909eb85dc37918eef767b02d990f32a1344838e3f8a2d01e"
+      },
+      "interval": {
+        "start": 89280,
+        "end": 137280
+      }
+    },
+    "rehearsal/takes/s17-02/s17-noop": {
+      "binding": {
+        "audio": "9e11ecda3bbaafe5bc4e772a03a3809535d13f2974f2b673b426d62c667a7a09",
+        "rate": 48000,
+        "samples": 424990,
+        "words": "1369b5f09ca36e726fa7abd80dd66a76e69f36c34f7536e4f45ddc7757f171ad",
+        "definition": "37d6fa9cf03e4aa96c473e922e222ef164d1a9b0eaf30384e5e4e4d14a3f1957",
+        "visual": "a9ad5ca566046580328646aa94103a23bc674a5622d998fc7443f3d2f40a74ac"
+      },
+      "interval": {
+        "start": 251520,
+        "end": 335040
+      }
+    },
+    "rehearsal/takes/s17-03/s17-03-one-depth": {
+      "binding": {
+        "audio": "ec0d292aabfca41635d517d64dba0944a950471071db4ac8d44b823319202b14",
+        "rate": 48000,
+        "samples": 174370,
+        "words": "396435ea29dd02977b403a3088bce886e944dde33a6a259c55ecdc155615afb6",
+        "definition": "87cf14299477449d9ef84df696d7221ce372e43c9490ccdeef797f8021016886",
+        "visual": "e0da6d5bea030e353b891fdfccb502d30ed8bf787dadaffab276e26ac8374c97"
+      },
+      "interval": {
+        "start": 149760,
+        "end": 172800
+      }
+    },
+    "rehearsal/takes/s17-03/s17-record": {
+      "binding": {
+        "audio": "ec0d292aabfca41635d517d64dba0944a950471071db4ac8d44b823319202b14",
+        "rate": 48000,
+        "samples": 174370,
+        "words": "396435ea29dd02977b403a3088bce886e944dde33a6a259c55ecdc155615afb6",
+        "definition": "9f411bd3d3b1fc8e58e2b1f84e3b0dcaa04f4cc6f11fcb93929a7d9c83fbc14a",
+        "visual": "ca82be95ab5dea5e9a13043aa0519bc31619dab8d2db5236ce0a175d5f976192"
+      },
+      "interval": {
+        "start": 22560,
+        "end": 65280
+      }
+    },
+    "rehearsal/takes/s18-01-b/s18-01-b-native-ui": {
+      "binding": {
+        "audio": "cdc2360c39fd7610980ec20b8e18958a31ed174ad8afa5c2cdd3025d2c7adfdd",
+        "rate": 48000,
+        "samples": 309334,
+        "words": "b34a832624cf40cc466e3aae468c724a2dffd06b8b0e04599133dd2ab4563638",
+        "definition": "f596c49a3eb53132337e6ff7684e281ed36590a58ff6467d6b4c56fce82ea6c0",
+        "visual": "a0326658b3eddab094a7b2dab6d09c3858244f6e348b1bfc06b96f2cde408528"
+      },
+      "interval": {
+        "start": 81600,
+        "end": 114720
+      }
+    },
+    "rehearsal/takes/s18-01-b/s18-build": {
+      "binding": {
+        "audio": "cdc2360c39fd7610980ec20b8e18958a31ed174ad8afa5c2cdd3025d2c7adfdd",
+        "rate": 48000,
+        "samples": 309334,
+        "words": "b34a832624cf40cc466e3aae468c724a2dffd06b8b0e04599133dd2ab4563638",
+        "definition": "87bec3fd6ecbba69c0c8f69c1ec5346c6f65ce557da7f7b626c5d8cc91945f23",
+        "visual": "4bf32b07a9f2b60dc2e725955b154eceb70fca8ef9b11971120edd47c2aa8323"
+      },
+      "interval": {
+        "start": 202080,
+        "end": 245280
+      }
+    },
+    "rehearsal/takes/s18-01-c/s18-01-c-loader": {
+      "binding": {
+        "audio": "2c06ad32855b40032929bfd092b437a3be2d3cbaa4758b97dd8b59503b6a3040",
+        "rate": 48000,
+        "samples": 226397,
+        "words": "3289e899c13b70018dc098bc71610adcb30f1f18def0467d5cf40a18f3b57702",
+        "definition": "ce01d2dda56e5f6a298c1d8a247a39b0aa5ad4c3c927e2e0a3e30fb7a0e600de",
+        "visual": "7c8811e0b0033274f4ff4facec4a8f7ee2bb0d7a37a864f37a1923f722957af3"
+      },
+      "interval": {
+        "start": 38880,
+        "end": 90720
+      }
+    },
+    "rehearsal/takes/s18-01-c/s18-wasm": {
+      "binding": {
+        "audio": "2c06ad32855b40032929bfd092b437a3be2d3cbaa4758b97dd8b59503b6a3040",
+        "rate": 48000,
+        "samples": 226397,
+        "words": "3289e899c13b70018dc098bc71610adcb30f1f18def0467d5cf40a18f3b57702",
+        "definition": "1de614ddde3915f53c31ef86eb027c718c35da5e7d8579cde9f6eef85ec36cf4",
+        "visual": "157c28c9a83fba6f1ecb0a00100b8c8eb431ab46935010e707a467aba0e1122d"
+      },
+      "interval": {
+        "start": 98880,
+        "end": 145920
+      }
+    },
+    "rehearsal/takes/s18-01-d/s18-01-d-browser": {
+      "binding": {
+        "audio": "082f02a05ba60923317515077798d1916220acf80ec5561fcd48628ecdc663af",
+        "rate": 48000,
+        "samples": 232128,
+        "words": "003ecd8425a40a7555ab66683d88ec96d738e74144f6bbb2e4f836fa53dd7488",
+        "definition": "b1ddb973f408875a39d94c0e26a1f4d4c4daa0b5f397050cb099e784bf046673",
+        "visual": "6ecce4acc54ff51876a5f23421ccac7ff47e923aecbb9d8050fae58506c35a88"
+      },
+      "interval": {
+        "start": 205920,
+        "end": 230400
+      }
+    },
+    "rehearsal/takes/s18-01/s18-01-dioxus": {
+      "binding": {
+        "audio": "9c8817a17f1682c943e46f5768f2ebdcd6ee788bb04925641c214fb3b3687927",
+        "rate": 48000,
+        "samples": 133056,
+        "words": "2d00478916b0103c7db5f43ddb26938a5c8b9464dd9d415c9474df21a3e24c1a",
+        "definition": "3c63b187714584d08d2b7c99409d323c2f4239877bdcdc5dc7f72af25ef14f46",
+        "visual": "e6333d0e72a2113d60b575695f6bc01e3f4eec3490a0c1c1df31f17d0363b768"
+      },
+      "interval": {
+        "start": 9120,
+        "end": 62400
+      }
+    },
+    "rehearsal/takes/s18-02-b/s18-02-b-session": {
+      "binding": {
+        "audio": "a0d211b2d003c6736523785efa13b302048722797874d555e2806faec5bec57b",
+        "rate": 48000,
+        "samples": 185511,
+        "words": "fde1b2fc9dc4ac376c1e38035aa5890df5aa72fbea56fe813e9ae4fd7fda8873",
+        "definition": "36e50cedd310d230e7c157f8479e7a7c2939bcca2cbe6dacc7f5391619ce502d",
+        "visual": "21be61c41f3751fc6a9e3e0c9d369f835f2be9bb59f8930527a3a999caf47caf"
+      },
+      "interval": {
+        "start": 155520,
+        "end": 181440
+      }
+    },
+    "rehearsal/takes/s18-02-c/s18-query": {
+      "binding": {
+        "audio": "9b185b5cd75dc8544899461376461433c02b73f9ad424845cb98232ab6d5c7cf",
+        "rate": 48000,
+        "samples": 197710,
+        "words": "a387be67a00087d6dc50554da11c984055b8d0455ff0d13df4b41531e2c428e5",
+        "definition": "4fe2084b4da90425aecb4721b852f1982a0571a2bd377e6d8c4c7b43986c5661",
+        "visual": "52baff80d891e0f141b21aa5e46b1ce5df4117e11eab4a25e4eade7e3b85008b"
+      },
+      "interval": {
+        "start": 6720,
+        "end": 71520
+      }
+    },
+    "rehearsal/takes/s18-02-d/s18-02-d-renderer": {
+      "binding": {
+        "audio": "60d3e4e748a6ac0e6b5e62d995a98ed361f5bf452cdf87ef16dd1dd6a323b2b7",
+        "rate": 48000,
+        "samples": 290169,
+        "words": "aa8684900fb65d0fc0cca26f3723af495d57e5ff21f0c0ca219108600ca3ef99",
+        "definition": "a9199b11f2962cb4d44a7ea9dd06327026dfb943f357a85cb6e86d23c6ea3486",
+        "visual": "7897d39113e2485a143dfbd2923ee66f40a64dc4f8c235bbbec5b3663d4b9bc3"
+      },
+      "interval": {
+        "start": 155520,
+        "end": 226080
+      }
+    },
+    "rehearsal/takes/s18-03-b/s18-offline": {
+      "binding": {
+        "audio": "67dd25f952f75dc81417364ce120c9a4976d5bb35caf7fe5fc546397a3b6d753",
+        "rate": 48000,
+        "samples": 618665,
+        "words": "e6d3360093e22b4f7ac4533105ebf04a1f4bebf01c528c43e4e96cd4e8ef2b8f",
+        "definition": "290f0b347b761e3b100af706c41717ffeeb1c2c97f5d17f0488279270a18fe63",
+        "visual": "b90f84e70dd8435e043b9b461b1fd56f1a9988a62286e48c89f93b4ea2ab49b1"
+      },
+      "interval": {
+        "start": 137760,
+        "end": 204960
+      }
+    },
+    "rehearsal/takes/s18-03-c/s18-03-c-compiled": {
+      "binding": {
+        "audio": "60951663dc4757fa10aadac8699e630838e9dd811187b44849fcb435e1740697",
+        "rate": 48000,
+        "samples": 181125,
+        "words": "1b802b212c8f24578173725a8f4781565e76e7240cad4c488d5188446c8ab253",
+        "definition": "c72b9f664ed4bea2a9695239f99dcec981e590ebc43768ccc99618692518f955",
+        "visual": "ade3af0d753208f1bf22bc299ee2f4dbdac3611d040cec9bc0010c2940319e1f"
+      },
+      "interval": {
+        "start": 57120,
+        "end": 122400
+      }
+    },
+    "rehearsal/takes/s18-03-d/s18-03-d-query": {
+      "binding": {
+        "audio": "34e8037b2052199e73a442bbffdaa9d8844c3555f5f28cbfe822f07a9a3d30e3",
+        "rate": 48000,
+        "samples": 291143,
+        "words": "f1cacf77ad5119b3beec6420670ea1a9a58ccb90084eed667d27c0ca11062d86",
+        "definition": "5e006a51882d8f102c7537db0bc41eaa6e7777a025707e8587fa0af2f9bffbcf",
+        "visual": "f472816528a51229f4b9491d32225ef0e9dcb04d814204268224fb292b955abd"
+      },
+      "interval": {
+        "start": 107520,
+        "end": 170880
+      }
+    },
+    "rehearsal/takes/s18-03/s18-03-render-thread": {
+      "binding": {
+        "audio": "cf497ca00e3685ce98f422c16446d3b8ce6fad48682cdc776a95ce88b46fe107",
+        "rate": 48000,
+        "samples": 333760,
+        "words": "2e87f72cec592b1e505e402c1760f0b555aa41c28dcebfd3cebfe81b66001fb9",
+        "definition": "375cb9cb43b360e5cb7c4766ec126c91cd43ffe3f990207c1248f799995d9db2",
+        "visual": "e8150afc8bab6a759508573235bd6e96966ab5d169dda4e78619e86600cacf29"
+      },
+      "interval": {
+        "start": 277440,
+        "end": 327360
+      }
+    },
+    "rehearsal/takes/s19-01-b/s19-owns": {
+      "binding": {
+        "audio": "661fbecba681b79c00e3c7a4a2a41c6d08df1fbaf1c39bdc7937732d550c2e6e",
+        "rate": 48000,
+        "samples": 344300,
+        "words": "4b906fd3e4784fa1f79487ac1e3d2145877ee9bf46a043fee49790cec4da1daa",
+        "definition": "ab9c36e9e5cc949322288ee2bec3340b6692b0df2c7ccf66e89ccc67f393a373",
+        "visual": "76b79990c9afd739d53ed4e666a85bdcddbaee71c90a1721950690cc15ace544"
+      },
+      "interval": {
+        "start": 248160,
+        "end": 303360
+      }
+    },
+    "rehearsal/takes/s19-01-c/s19-allowrule": {
+      "binding": {
+        "audio": "fb53a22fa15bbba7dab37bea5076d5606bab00614da02997d23bbdc6477f652e",
+        "rate": 48000,
+        "samples": 175294,
+        "words": "46b3161f87b095823a3adc369b3d01b14103b64a2e30bca7b8ac66aa838c2cbc",
+        "definition": "2f6605a773e3253b7377e550ecaa7ca2b5b8d73ff0eadcf0ae8ce7396114d5d0",
+        "visual": "2a06377de658e46428dc7c941533740a829b434142d913926cb0cce18ea43c5d"
+      },
+      "interval": {
+        "start": 99360,
+        "end": 130560
+      }
+    },
+    "rehearsal/takes/s19-01-d/s19-01-d-agent-resource": {
+      "binding": {
+        "audio": "3443e8428fb0774f4d80fe590402715e15e088697327cfb89d4a1a30a6039ea4",
+        "rate": 48000,
+        "samples": 235456,
+        "words": "acc8385783e195c4a9bd9c98820c822ccd25654c0cfe15858590c1b179a97457",
+        "definition": "3d9c94ab98e4eb61d24cab2da410ce1cf7fe19a84ffb77f9c7f64c4fd7c605e4",
+        "visual": "6675968a669c1a28be529b79db6fb412ab3799a2dcf76000c7c2d1477a888651"
+      },
+      "interval": {
+        "start": 14400,
+        "end": 50400
+      }
+    },
+    "rehearsal/takes/s19-01-d/s19-01-d-update-verb": {
+      "binding": {
+        "audio": "3443e8428fb0774f4d80fe590402715e15e088697327cfb89d4a1a30a6039ea4",
+        "rate": 48000,
+        "samples": 235456,
+        "words": "acc8385783e195c4a9bd9c98820c822ccd25654c0cfe15858590c1b179a97457",
+        "definition": "dccc06ba5da83914d2a23ac225148032aa3b4a73305dbdcee6a9dae87dea3397",
+        "visual": "51b573a2881a284af3cb0230e0eb58da6d58539cff9acd5d28cb94d3dbce9467"
+      },
+      "interval": {
+        "start": 166080,
+        "end": 230400
+      }
+    },
+    "rehearsal/takes/s19-02-b/s19-02-b-allow-word": {
+      "binding": {
+        "audio": "19b2a24d9b083a535272ea25d4d57566f83a6f5c883b537315b3aebeff042279",
+        "rate": 48000,
+        "samples": 329520,
+        "words": "984116af7815a8c4567cdab791163675660ebe51785ab6b9b79a695c12a29b3f",
+        "definition": "88883286e218a129db2f6e0af0d37091174b59c28f4cc58a645b5783d2511bf1",
+        "visual": "dfea6f1187853d5305f1e6a8d7fbdd52877da72be3de0a11200daa691bbc4b3c"
+      },
+      "interval": {
+        "start": 246720,
+        "end": 322560
+      }
+    },
+    "rehearsal/takes/s19-02-c/s19-bob": {
+      "binding": {
+        "audio": "d2e7736ae166cd12ef1d0993b3be38fa2ac75b8e1e8a398d8659fc64fde5606a",
+        "rate": 48000,
+        "samples": 365461,
+        "words": "33fbe15ce4ae8217974fda76a98f2fb2ed50345257964b35d5a14f47707f8610",
+        "definition": "de07f9e1e0f65fc4203dc96780dfe1edc864651c972f70eecb8163b5495f955a",
+        "visual": "bdd56677d2ea655bf7f704928ee8d1a8db1da2b33fb5fba2f84bf6ccb76cc043"
+      },
+      "interval": {
+        "start": 139200,
+        "end": 229920
+      }
+    },
+    "rehearsal/takes/s19-02/s19-alice": {
+      "binding": {
+        "audio": "0db75c72ce083d5eeea86be1a84ccf3b82448c8bdde922e4db83652432daa14b",
+        "rate": 48000,
+        "samples": 219706,
+        "words": "28d2ba2ef0f7753b66ab80889d124a8d74c90882639db0be323fa1e58713e730",
+        "definition": "033e240875fa17b625e60f401de2adb184d5387b803cfc60d683b405e4df607c",
+        "visual": "e181d494e1b2cf3a596ee8fab92ce9173d697d9e338d4f7e49c6a97a2fee4cb4"
+      },
+      "interval": {
+        "start": 126240,
+        "end": 163680
+      }
+    },
+    "rehearsal/takes/s19-03-b/s19-03-b-alice": {
+      "binding": {
+        "audio": "11a8c6e727d6561505e45a8d56842f763183426fc29976c2f9bdf5d996fd17ed",
+        "rate": 48000,
+        "samples": 321491,
+        "words": "4ec5fa7156a4d5125227c5e3ce375d415228f8988eb533d29f4b329aef3f6131",
+        "definition": "e6812c2f7113b94a0acdc5af7e82aa03089b93dbc4e87af55894f6c552bb8b67",
+        "visual": "14ba9c52648d9be4ffb0d0d27803824a908430178072b56eeb5138854cee2175"
+      },
+      "interval": {
+        "start": 184320,
+        "end": 242400
+      }
+    },
+    "rehearsal/takes/s19-03/s19-03-allow-word": {
+      "binding": {
+        "audio": "177fe1835af238bee6e1a296e365fc74b127ae8274efd5fa175223c470c030ce",
+        "rate": 48000,
+        "samples": 339904,
+        "words": "54dbc2a3f128943ebd9e6514302f9e21d560e907ae4b63f52fffa7aded7c6fe0",
+        "definition": "bf8168a41852477ed80787420b25ac5b0b8e11acb7ca24c7dfdc278db34b87d4",
+        "visual": "f09f1725f31ddca338b550787908b3d953db06bcd00a7a7742ada8e939d06fb6"
+      },
+      "interval": {
+        "start": 188160,
+        "end": 218880
+      }
+    },
+    "rehearsal/takes/s19-03/s19-03-deny-word": {
+      "binding": {
+        "audio": "177fe1835af238bee6e1a296e365fc74b127ae8274efd5fa175223c470c030ce",
+        "rate": 48000,
+        "samples": 339904,
+        "words": "54dbc2a3f128943ebd9e6514302f9e21d560e907ae4b63f52fffa7aded7c6fe0",
+        "definition": "82b9381dfb5c37e20a548fbf13454098a742def59a2b2a2c0d4c8678ff025155",
+        "visual": "37b52a3596dcae4768af8f2cf9d88ffdf1c8f4975afba81151a1d19c041e5c8c"
+      },
+      "interval": {
+        "start": 296160,
+        "end": 332160
+      }
+    },
+    "rehearsal/takes/s19-03/s19-03-true-verdict": {
+      "binding": {
+        "audio": "177fe1835af238bee6e1a296e365fc74b127ae8274efd5fa175223c470c030ce",
+        "rate": 48000,
+        "samples": 339904,
+        "words": "54dbc2a3f128943ebd9e6514302f9e21d560e907ae4b63f52fffa7aded7c6fe0",
+        "definition": "63e3c03c659ee8c950c217b4aa171c0589ffd80a0603d47aa8591e3efa96ddf8",
+        "visual": "2cc24f7126a35aa368ac2ebd28d3317f809aee4a9aaf0e109fe22ead96dc8a03"
+      },
+      "interval": {
+        "start": 97440,
+        "end": 188160
+      }
+    },
+    "rehearsal/takes/s20-01-b/s20-01-b-agent": {
+      "binding": {
+        "audio": "f1e0bb4f12587232ee1789155865bc98b29357f19c934fd59cb8a3668c52eff9",
+        "rate": 48000,
+        "samples": 342295,
+        "words": "5658c5f9513f72375264ef0a40805496579e5170a83fa97b356b1f2d0df853eb",
+        "definition": "d99a8bb3adc4af366503224cd3656de14066220c0f5ba9191cab6c88d99bcafb",
+        "visual": "59a01768eb46a2c6b2fc251ee227865b871f32ae6a3610d63e60de47f833b849"
+      },
+      "interval": {
+        "start": 50400,
+        "end": 81600
+      }
+    },
+    "rehearsal/takes/s20-01-b/s20-01-b-context": {
+      "binding": {
+        "audio": "f1e0bb4f12587232ee1789155865bc98b29357f19c934fd59cb8a3668c52eff9",
+        "rate": 48000,
+        "samples": 342295,
+        "words": "5658c5f9513f72375264ef0a40805496579e5170a83fa97b356b1f2d0df853eb",
+        "definition": "0654405c3875dafb078433b565167e8e73119fccd59ce58833a7a5be2bd44a39",
+        "visual": "3769425666de8981ac60de94998436aedab8be0a007f1a3ca65690455036f8f9"
+      },
+      "interval": {
+        "start": 236640,
+        "end": 278880
+      }
+    },
+    "rehearsal/takes/s20-01-c/s20-01-c-object": {
+      "binding": {
+        "audio": "b299164c9b50673632da8ea6d1504c5e9f993c05bf9d82e165662146a01e2a66",
+        "rate": 48000,
+        "samples": 426955,
+        "words": "8ab35eab971921e1e9dd9616591ea0d1c21d4bd4e6282871f9d3fc26a3bd2f51",
+        "definition": "b239737ccdfb9e67a4138d3ef78b8b2764e0fc2512bf5c5abd4c9feef6e79284",
+        "visual": "53c9e0ab5ae32a0d6c5f767fdbb248fde0f2c7d3a3ea21f752f45f3b25f5c6c9"
+      },
+      "interval": {
+        "start": 13440,
+        "end": 91680
+      }
+    },
+    "rehearsal/takes/s20-01-c/s20-require": {
+      "binding": {
+        "audio": "b299164c9b50673632da8ea6d1504c5e9f993c05bf9d82e165662146a01e2a66",
+        "rate": 48000,
+        "samples": 426955,
+        "words": "8ab35eab971921e1e9dd9616591ea0d1c21d4bd4e6282871f9d3fc26a3bd2f51",
+        "definition": "7c1c52e778bc86a0f2b35a8e23cfb1ef02786161bb4438d1b6b2d075533a6d27",
+        "visual": "dd40b962e59d50398913721854b19cb3152d7dbf9e9b7c76f60236af230882e0"
+      },
+      "interval": {
+        "start": 98880,
+        "end": 267840
+      }
+    },
+    "rehearsal/takes/s20-01/s20-01-request": {
+      "binding": {
+        "audio": "8b54a6aed21fa5ae737d82c73ea75ca9ead7d2aa2544a1249f4651efdfc8e004",
+        "rate": 48000,
+        "samples": 231202,
+        "words": "2051fc59e648d2113c02713b6f98134c05085587a39e01d43963eeae19002ec6",
+        "definition": "ec6c752251342a72a9f0c767d9066cf5169da61ae86de9e6afb7df1cce89a3d4",
+        "visual": "32709c603d159949b352698ed1606b033ff4cbb7d3f03c8e8a2c1815de36d01a"
+      },
+      "interval": {
+        "start": 126240,
+        "end": 154560
+      }
+    },
+    "rehearsal/takes/s20-02-b/s20-02-b-early-return": {
+      "binding": {
+        "audio": "40b98bf20b51dcd78962cb380e11124746a764303ec2f4fe27755c77394a4945",
+        "rate": 48000,
+        "samples": 431590,
+        "words": "e67617ae1b65b4b46ef0562938cfee4508b0fd935c045ed50528908b3c5804b2",
+        "definition": "a19adf2f902d282216dcedafe5a1fe74d9fe7d15e35fb69cbd07923db25a5f00",
+        "visual": "63b3d9e1a8d4f4a60ff54ef8f56849ba482db158bdd15ae0ed2bce6af851d4f7"
+      },
+      "interval": {
+        "start": 214080,
+        "end": 247680
+      }
+    },
+    "rehearsal/takes/s20-02-b/s20-forbidden": {
+      "binding": {
+        "audio": "40b98bf20b51dcd78962cb380e11124746a764303ec2f4fe27755c77394a4945",
+        "rate": 48000,
+        "samples": 431590,
+        "words": "e67617ae1b65b4b46ef0562938cfee4508b0fd935c045ed50528908b3c5804b2",
+        "definition": "787cd3fb4b61bc8f0c9b23e6ce566cff33aba859c7f3980db93ededc9103c8a4",
+        "visual": "c801c0749762e6ec93a98b087a840fc1462177beb84eac2c7335515c2f9983c5"
+      },
+      "interval": {
+        "start": 52320,
+        "end": 140640
+      }
+    },
+    "rehearsal/takes/s20-02/s20-02-pass": {
+      "binding": {
+        "audio": "fdfa15ffc1357340c02b5769df38f0ee6fa4c26f661f743ddccd791305c9e8c5",
+        "rate": 48000,
+        "samples": 389217,
+        "words": "68964f8577f70a7e1a14979677e9cbf56f5b71f463ff3f0fd0819586050ad364",
+        "definition": "f4bc07b2ae39325686c4d8b47fb861358736a710521f619558cae9e8a67c14fe",
+        "visual": "808604e2b0e5cbb481bc1802981b696773e72a9e5ddf26a6fb23134e29281448"
+      },
+      "interval": {
+        "start": 175200,
+        "end": 234240
+      }
+    },
+    "rehearsal/takes/s20-02/s20-02-verdict-api": {
+      "binding": {
+        "audio": "fdfa15ffc1357340c02b5769df38f0ee6fa4c26f661f743ddccd791305c9e8c5",
+        "rate": 48000,
+        "samples": 389217,
+        "words": "68964f8577f70a7e1a14979677e9cbf56f5b71f463ff3f0fd0819586050ad364",
+        "definition": "68544c8ce988ea09662f6433c91d3d8cabfbdd0c7ec20cbcf6426290915654db",
+        "visual": "a361d07c98ca4b09335864984962e7be119385d9608431fa54eada8a553d7f64"
+      },
+      "interval": {
+        "start": 90720,
+        "end": 140640
+      }
+    },
+    "rehearsal/takes/s20-03-b/s20-03-b-fact-evidence": {
+      "binding": {
+        "audio": "4738ec92869e1e658f38b72989b44b6bfd54dcdf28e2288eb80ae8572a48294a",
+        "rate": 48000,
+        "samples": 281351,
+        "words": "9ecdc55dcb8bb01b1456c2149e0d7b635e0edb279f5fdc95f9136b8bc2ae8da9",
+        "definition": "58372a842f31f20fb821c892192e9a96e72e3942381e136b4cd149f7e70782e1",
+        "visual": "152b35a0db39875320c517c2ed8cabb8c082be9038ac9e8cdb708a2674619692"
+      },
+      "interval": {
+        "start": 114720,
+        "end": 176160
+      }
+    },
+    "rehearsal/takes/s20-03-b/s20-03-b-rule-evidence": {
+      "binding": {
+        "audio": "4738ec92869e1e658f38b72989b44b6bfd54dcdf28e2288eb80ae8572a48294a",
+        "rate": 48000,
+        "samples": 281351,
+        "words": "9ecdc55dcb8bb01b1456c2149e0d7b635e0edb279f5fdc95f9136b8bc2ae8da9",
+        "definition": "16ede3c4ffd79185ae36818a8a08a1f22950b04d7e2bdc0cc05c9dafbb7119ed",
+        "visual": "c49477891a304672925ef0ba3461b778a315e2ffeb2e48c7ce44f152571e0c7b"
+      },
+      "interval": {
+        "start": 180480,
+        "end": 246240
+      }
+    },
+    "rehearsal/takes/s20-03-c/s20-03-c-verdict-api": {
+      "binding": {
+        "audio": "36ab64afe65dff3c1629bd33081e17f0e03ec57a8d53d2049d0495e5b28cf2f7",
+        "rate": 48000,
+        "samples": 324964,
+        "words": "dec13f13581a156c9149a3e0b80d1fc97d664de2cf5f1856325ae9e50aa76e0c",
+        "definition": "4a7436750bb6c0e7344e9d5526317b1258320ad78721eac6ae11fa6b82f01881",
+        "visual": "3b1ae42ee9fdafcb99c99a4432b4f8c1153c592305c2d2660eccf958ae0f6e38"
+      },
+      "interval": {
+        "start": 96000,
+        "end": 144960
+      }
+    },
+    "rehearsal/takes/s20-03/s20-explain": {
+      "binding": {
+        "audio": "32f84f2ee3f358180a7172102859edb5d52dd2067b6943df81b15f33f3c6d05d",
+        "rate": 48000,
+        "samples": 203751,
+        "words": "5672ff1b137f7ecdd0b58b0b29b6923f9d25af01c3f1527078c458cefe99f273",
+        "definition": "07bda0337b6afdbd31110b204116de1a1e6c5c1178b1783b2f45f5da0fc10db3",
+        "visual": "ab375bd80c345d90efb4d36f9fd63b5f2b801cfa7652a2c3794b28018f73b0be"
+      },
+      "interval": {
+        "start": 97920,
+        "end": 141600
+      }
+    },
+    "rehearsal/takes/s21-01-b/s21-01-b-controller": {
+      "binding": {
+        "audio": "5d0a64e61b613682ff29e7c889521dbf834c9d0c8ff5e8bd2b434fbf5dd9e53e",
+        "rate": 48000,
+        "samples": 258084,
+        "words": "56c23e11bfdbd591909f9cf75610e670818cde26b14666daa89067e55e00e71a",
+        "definition": "26bf93a843510ef083c67aae5b60acea97f3c9d25d77c479fcb19ce436aca8e0",
+        "visual": "b829291a0a0d6e99d2a496781acfb19ec14cf6a0ae3e87fd56df47550561d319"
+      },
+      "interval": {
+        "start": 56160,
+        "end": 97440
+      }
+    },
+    "rehearsal/takes/s21-01-b/s21-01-b-purpose": {
+      "binding": {
+        "audio": "5d0a64e61b613682ff29e7c889521dbf834c9d0c8ff5e8bd2b434fbf5dd9e53e",
+        "rate": 48000,
+        "samples": 258084,
+        "words": "56c23e11bfdbd591909f9cf75610e670818cde26b14666daa89067e55e00e71a",
+        "definition": "4ed97f8fe5c62dca47f7255af89129ad0e18681bac718d330004cde950eddfd5",
+        "visual": "6bd0e8e1eba9663c15014db7fef6d939ef5c99989f201c832d3f39295dfcc74a"
+      },
+      "interval": {
+        "start": 151680,
+        "end": 195840
+      }
+    },
+    "rehearsal/takes/s21-01-c/s21-01-c-changed-case": {
+      "binding": {
+        "audio": "4c0e39e1e8b76ee25876d5d8c7101aea3c90e23316bf9f55e9721ac4df00bbc1",
+        "rate": 48000,
+        "samples": 206760,
+        "words": "2750658bf54ed6e753fdfba43d92057d6cadabf16111335825cd5883a4986199",
+        "definition": "dd409038cc78cb450cfdb8065625c4712765fcf23a994913eacf12e1bfb28e1f",
+        "visual": "cfa2e2af515a6dc2a2a07afd13d95ed4ba1151896dcbd0796b309dbbde94046c"
+      },
+      "interval": {
+        "start": 7200,
+        "end": 48960
+      }
+    },
+    "rehearsal/takes/s21-01/s21-consent": {
+      "binding": {
+        "audio": "1f0bcc42f28a876fa6dd88993fc11fd395699c146017e5836e9a42444fb4ee0c",
+        "rate": 48000,
+        "samples": 315550,
+        "words": "24a5e4b1cd28b546234f3837b3329131daf3ec5cbe4dba588d3df7c45bd310d7",
+        "definition": "588406bfc97078462517efad53111e636bab1edbd44e98a543fe924dfb5deb1f",
+        "visual": "9c52050c7d4e7b8d8d2b4d67f62eb21707fd806cb4db5591686add6de6036e4d"
+      },
+      "interval": {
+        "start": 202560,
+        "end": 313920
+      }
+    },
+    "rehearsal/takes/s21-02-b/s21-02-b-same-patient": {
+      "binding": {
+        "audio": "bd991dd125986148891db2300684277ff111717a0656a08467e05258dd97446f",
+        "rate": 48000,
+        "samples": 338529,
+        "words": "15b69ffdf82ee2b8563f44c3fd46085a83911581f656c389c71a9d3dacfd4039",
+        "definition": "b6fd8d701b3a8ce69376851995b07fde3a2dd2834f7bf7762062c88bb6c85406",
+        "visual": "840d43b13a4872e35990771be0a25035eb045bc83e83065383da75852eac1ca4"
+      },
+      "interval": {
+        "start": 261120,
+        "end": 330240
+      }
+    },
+    "rehearsal/takes/s21-02-b/s21-02-b-shared": {
+      "binding": {
+        "audio": "bd991dd125986148891db2300684277ff111717a0656a08467e05258dd97446f",
+        "rate": 48000,
+        "samples": 338529,
+        "words": "15b69ffdf82ee2b8563f44c3fd46085a83911581f656c389c71a9d3dacfd4039",
+        "definition": "3a2a7c0264f705a1998a99d7d82e159b43ccee93009037fab2b0a6c8525c8ffa",
+        "visual": "e7aae0c9fd2992d0dfe4021aba084189c9712fb0ebeb6db1fd98957b4fd832d2"
+      },
+      "interval": {
+        "start": 82560,
+        "end": 137280
+      }
+    },
+    "rehearsal/takes/s21-02-c/s21-02-c-duty": {
+      "binding": {
+        "audio": "ccc4fcf2d0949c0200f80f062b5def7df5cc7d8ef9e04a41d2cf796d24960b15",
+        "rate": 48000,
+        "samples": 411584,
+        "words": "79a0f750660bf309bcd93a2e1544cd3225d29e137df2c81c71d1b55987bbe3c4",
+        "definition": "bd8c1358aa604541991112fa0deb83ed7c6c613aa97a8522f48d08691091a8db",
+        "visual": "7c042348e5ff1571567033f90b2d7e790e0266596badb268feb8ad24023006f7"
+      },
+      "interval": {
+        "start": 331680,
+        "end": 373440
+      }
+    },
+    "rehearsal/takes/s21-02-d/s21-02-d-scope": {
+      "binding": {
+        "audio": "d6d99240036eb845321562a5a3f5cfc16e48447494709032225b8c16c1b63359",
+        "rate": 48000,
+        "samples": 269077,
+        "words": "eb836a6100a718e8b8a7844b894db7e7c933df0c816a9bee2f83ff9678ef303e",
+        "definition": "8ebadd9c1ec876fbb70f0f222b1f28b7bff011dea97dbc0b80a170b27260d854",
+        "visual": "58278115581cec0de8d21966268aadc58399b3f6ae065dbd262ff5aa5e440981"
+      },
+      "interval": {
+        "start": 94560,
+        "end": 165120
+      }
+    },
+    "rehearsal/takes/s21-02/s21-review": {
+      "binding": {
+        "audio": "8d33f1e9b0c3955460c1b086f93860a43911bfb74a6bd1bf7ae586f231eed001",
+        "rate": 48000,
+        "samples": 208966,
+        "words": "85c900082f3a69c6cd2227120d3dd84579f7a48df04e6ff05380e493d665c30d",
+        "definition": "01cb4b81e04ab6b5d197b341b92863f0489f4963fea20b0183e2623d18091bb6",
+        "visual": "55fa069ed3bd1947ad74556382eab0307d4f0041423d9a4a809c644c576a31be"
+      },
+      "interval": {
+        "start": 88800,
+        "end": 147360
+      }
+    },
+    "rehearsal/takes/s22-01-b/s22-01-b-publisher": {
+      "binding": {
+        "audio": "232e9e63a447f26f7248a1b0256cc621841f0deddae03a541a9f5cfb0b8d34ee",
+        "rate": 48000,
+        "samples": 341952,
+        "words": "d83fd4a90bf0cfbad73915a651fe959ee178073f5695fc0ee46b7d347bc0aa20",
+        "definition": "0abd17a73309ede687e777c9ff4093eb00de09bed69af68b7b50cb683e8f45a4",
+        "visual": "e987f02152d054e6ca239743f9dcd4925f8f7adebfbaee70e1547b8d3dff141b"
+      },
+      "interval": {
+        "start": 249600,
+        "end": 293280
+      }
+    },
+    "rehearsal/takes/s22-01-b/s22-01-b-subtitle-first": {
+      "binding": {
+        "audio": "232e9e63a447f26f7248a1b0256cc621841f0deddae03a541a9f5cfb0b8d34ee",
+        "rate": 48000,
+        "samples": 341952,
+        "words": "d83fd4a90bf0cfbad73915a651fe959ee178073f5695fc0ee46b7d347bc0aa20",
+        "definition": "d5be14b5540db61207e5e1a7bd96c6861344c511f6a2d932447215f5cd80fc61",
+        "visual": "8510c81fd35bed17443db91ede0059111073c3ad57e071b454dd0c51aed013dd"
+      },
+      "interval": {
+        "start": 1920,
+        "end": 106560
+      }
+    },
+    "rehearsal/takes/s22-01-b/s22-01-b-subtitle-second": {
+      "binding": {
+        "audio": "232e9e63a447f26f7248a1b0256cc621841f0deddae03a541a9f5cfb0b8d34ee",
+        "rate": 48000,
+        "samples": 341952,
+        "words": "d83fd4a90bf0cfbad73915a651fe959ee178073f5695fc0ee46b7d347bc0aa20",
+        "definition": "4d715b6857684228e2ea4ab369a9711056aea13a2a16db2ae16ef8f65edf0f5b",
+        "visual": "ca745421a68520910b74aa6412c424cdcf1909a3a50781c7e95d8be4486d92c4"
+      },
+      "interval": {
+        "start": 150240,
+        "end": 188160
+      }
+    },
+    "rehearsal/takes/s22-01/s22-book": {
+      "binding": {
+        "audio": "f9eeadb54f72c957ffdb4271465c2c0e75c75b44d85e7989836b5892603841b7",
+        "rate": 48000,
+        "samples": 279356,
+        "words": "3e798c6e22daf6daac5f0b0f3106342c26b2692c7c5366182df279585412ba06",
+        "definition": "4df0295cd81a45d2bb91fc17c042fd5be8b600d26adfea3dcaed11d87276cbba",
+        "visual": "a199969edc1b4accf5d89d747f11df1d05706fb6ec4899fc1362faf0e8c869a3"
+      },
+      "interval": {
+        "start": 23520,
+        "end": 171360
+      }
+    },
+    "rehearsal/takes/s22-02-b/s22-02-b-queries": {
+      "binding": {
+        "audio": "e34e094fdc4dc01a86a570ae2f79be637788174535b0b52e4fad45f1174af31c",
+        "rate": 48000,
+        "samples": 395193,
+        "words": "ba0f7b957841a984ebd31ae9e99724a07764268634cc8a1160c5de9adfddae47",
+        "definition": "e22834f9707754dbe6f2c32ffce68b65973f0a1ee2e97ff449ec4916e393f25a",
+        "visual": "ab5d85ea3af4a34a973720c06532a448556397d31e97ba05a3f07008f454aca9"
+      },
+      "interval": {
+        "start": 146880,
+        "end": 221760
+      }
+    },
+    "rehearsal/takes/s22-02/s22-example": {
+      "binding": {
+        "audio": "01e96f23134ecb72b0cc3f2f7b23b8bb87b6b91422b1393bd269a35d45191b68",
+        "rate": 48000,
+        "samples": 130041,
+        "words": "c2f849ac312faffd5ee5c7d08cd29acc9521859c7b11e3ad82b27e2a5743ed69",
+        "definition": "f4fb5702880e637865032be0ac07ec44a35339f5977ad1468ca866ed70161f0c",
+        "visual": "7d5516fd31cf616ad2a8c280bc3b93bce2c925d4e4cfbb93e4e99beac8f289f6"
+      },
+      "interval": {
+        "start": 24960,
+        "end": 84480
+      }
+    },
+    "rehearsal/takes/s23-01-b/s23-preset": {
+      "binding": {
+        "audio": "4425f70f2acd722da43662b34545cf37af4797c7661dea4acda732f4c66bd04b",
+        "rate": 48000,
+        "samples": 327616,
+        "words": "83ff07d836b4961b81afdacb8ec0b06081dfe234cf23689c5aa07ec6445db52f",
+        "definition": "2aed5b728d79453adb68706e2c56c11c1981602e8f2994e316dae189acd6b67c",
+        "visual": "9d9407bf7d68b196730e168a8d461b05db6fb9f44cd0f418a9b474aa89aef44c"
+      },
+      "interval": {
+        "start": 41760,
+        "end": 178560
+      }
+    },
+    "rehearsal/takes/s23-01/s23-01-thanks": {
+      "binding": {
+        "audio": "6743d5baac2ff9c78495e74a6fc58aae4078742a7a7589090e5f0a70b08b1246",
+        "rate": 48000,
+        "samples": 189356,
+        "words": "57538089aa920dc5532d18f550a5e0492699c15cc6c2dfa15716e2eb2787ea2b",
+        "definition": "da1569fb02d7d7f06918c16060b33d455c6e8958079df7b098ae9a64dc09d9bc",
+        "visual": "b77413820a3ec094f9dca78a5b6a9e27af9fd9d7083bcd6ddca429ad94f96318"
+      },
+      "interval": {
+        "start": 3360,
+        "end": 48000
+      }
+    },
+    "rehearsal/takes/s23-01/s23-link": {
+      "binding": {
+        "audio": "6743d5baac2ff9c78495e74a6fc58aae4078742a7a7589090e5f0a70b08b1246",
+        "rate": 48000,
+        "samples": 189356,
+        "words": "57538089aa920dc5532d18f550a5e0492699c15cc6c2dfa15716e2eb2787ea2b",
+        "definition": "a68e912e4a9be094868748099327413fbd3bbd6ef1b12f26790cb906444b7ead",
+        "visual": "007fad533c3bd87e4b4edd39dd74166b986ae29290a06ce66307aff1d87477d4"
+      },
+      "interval": {
+        "start": 48000,
+        "end": 101760
+      }
+    }
+  },
+  "confirmations": [
+    {
+      "cut": "rehearsal",
+      "voice": "takes",
+      "owner_statement": "I watched the review video and confirm the targets and timing are correct.\n",
+      "recorded_by": "owner",
+      "review_sha256": "eef13c2018ec058d1168a37349c3a8b14305deb83d909abffa8a40a2b331a996",
+      "receipt_sha256": "a2848133076187b08edc3206cc8c055193d1e919b281ec0f16434c0c720577ae",
+      "review_identity": "ab4841652d24734d347cc52c9fd53593ecc6c0af1faa02053096da8e6ecccdb0",
+      "cue_keys": [
+        "rehearsal/takes/s01-01-b/s01-fact",
+        "rehearsal/takes/s01-01-b/s01-rule",
+        "rehearsal/takes/s01-01-c/s01-01-c-adam-name",
+        "rehearsal/takes/s01-01-c/s01-01-c-general-dogs",
+        "rehearsal/takes/s01-01-d/s01-result",
+        "rehearsal/takes/s01-01-e/s01-01-e-rule",
+        "rehearsal/takes/s01-01/s01-01-two-premises",
+        "rehearsal/takes/s01-02-b/s01-02-b-dog-word",
+        "rehearsal/takes/s01-02-c/s01-02-c-follows",
+        "rehearsal/takes/s01-02-c/s01-02-c-rules-text",
+        "rehearsal/takes/s01-02-d/s01-02-d-reasoner",
+        "rehearsal/takes/s01-02/s01-02-adam-name",
+        "rehearsal/takes/s01-02/s01-02-symbols",
+        "rehearsal/takes/s02-01-b/s02-01-b-forall",
+        "rehearsal/takes/s02-01-b/s02-logic",
+        "rehearsal/takes/s02-01-c/s02-01-c-animal-term",
+        "rehearsal/takes/s02-01-c/s02-01-c-dog-test",
+        "rehearsal/takes/s02-01-d/s02-01-d-arrow",
+        "rehearsal/takes/s02-01/s02-01-english",
+        "rehearsal/takes/s02-02-c/s02-02-c-animal-term",
+        "rehearsal/takes/s02-02-c/s02-02-c-dog-test",
+        "rehearsal/takes/s02-02/s02-02-pred-name",
+        "rehearsal/takes/s02-02/s02-predicate",
+        "rehearsal/takes/s02-03-b/s02-03-b-kr-output",
+        "rehearsal/takes/s02-03-c/s02-03-c-execute",
+        "rehearsal/takes/s02-03-c/s02-03-c-valid",
+        "rehearsal/takes/s02-03/s02-03-kr-input",
+        "rehearsal/takes/s02-03/s02-kr",
+        "rehearsal/takes/s03-01-b/s03-source",
+        "rehearsal/takes/s03-01/s03-01-preset-name",
+        "rehearsal/takes/s03-01/s03-01-triad-name",
+        "rehearsal/takes/s03-02-b/s03-02-b-dogs-rule",
+        "rehearsal/takes/s03-02-b/s03-02-b-eating-rule",
+        "rehearsal/takes/s03-02-c/s03-02-c-adam-fact",
+        "rehearsal/takes/s03-02-c/s03-fact",
+        "rehearsal/takes/s03-02-d/s03-02-d-eating-rule",
+        "rehearsal/takes/s03-02-e/s03-02-e-dogs-rule",
+        "rehearsal/takes/s03-02-e/s03-02-e-eating-rule",
+        "rehearsal/takes/s03-02/s03-rules",
+        "rehearsal/takes/s04-01-b/s04-01-b-web-comment",
+        "rehearsal/takes/s04-01/s04-kr",
+        "rehearsal/takes/s04-02-b/s04-02-b-period",
+        "rehearsal/takes/s04-02-b/s04-02-b-web-dog-fact",
+        "rehearsal/takes/s04-02-c/s04-02-c-fact",
+        "rehearsal/takes/s04-02/s04-first",
+        "rehearsal/takes/s04-02/s04-second",
+        "rehearsal/takes/s04-03-b/s04-03-b-web-rule-one",
+        "rehearsal/takes/s04-03-b/s04-fact",
+        "rehearsal/takes/s04-03/s04-03-web-rule-zero",
+        "rehearsal/takes/s05-01-b/s05-01-b-web-if-dog",
+        "rehearsal/takes/s05-01-b/s05-01-b-web-then-animal",
+        "rehearsal/takes/s05-01-b/s05-01-b-web-universal",
+        "rehearsal/takes/s05-01/s05-back",
+        "rehearsal/takes/s05-02-b/s05-02-b-dog-first",
+        "rehearsal/takes/s05-02-b/s05-02-b-web-then-animal",
+        "rehearsal/takes/s05-02-c/s05-02-c-species-open",
+        "rehearsal/takes/s05-02-d/s05-02-d-web-adam-row",
+        "rehearsal/takes/s05-02/s05-direction",
+        "rehearsal/takes/s06-01-b/s06-01-b-web-eats-goal",
+        "rehearsal/takes/s06-01-c/s06-01-c-web-given",
+        "rehearsal/takes/s06-01-d/s06-01-d-web-dog-leaf",
+        "rehearsal/takes/s06-01/s06-01-yes",
+        "rehearsal/takes/s06-01/s06-query",
+        "rehearsal/takes/s06-02-b/s06-02-b-web-eats-goal",
+        "rehearsal/takes/s06-02-b/s06-yes",
+        "rehearsal/takes/s06-02-c/s06-02-c-web-given",
+        "rehearsal/takes/s06-02/s06-02-web-animal-goal",
+        "rehearsal/takes/s06-02/s06-02-web-animal-source",
+        "rehearsal/takes/s06-03-b/s06-03-b-web-explanation",
+        "rehearsal/takes/s06-03/s06-chain",
+        "rehearsal/takes/s07-01-b/s07-01-b-false-on-slide",
+        "rehearsal/takes/s07-01-b/s07-witness",
+        "rehearsal/takes/s07-01/s07-query",
+        "rehearsal/takes/s07-02-b/s07-02-b-no-bird-fact",
+        "rehearsal/takes/s07-02-b/s07-02-b-no-bird-rule",
+        "rehearsal/takes/s07-02-c/s07-02-c-web-why",
+        "rehearsal/takes/s07-02/s07-02-bird",
+        "rehearsal/takes/s07-03-b/s07-03-b-no-bird-fact",
+        "rehearsal/takes/s07-03-d/s07-03-d-web-failure",
+        "rehearsal/takes/s07-03/s07-03-closed-result",
+        "rehearsal/takes/s07-03/s07-closed",
+        "rehearsal/takes/s08-01-b/s08-01-b-entails-adam",
+        "rehearsal/takes/s08-01-b/s08-01-b-rules-word",
+        "rehearsal/takes/s08-01/s08-01-name",
+        "rehearsal/takes/s08-01/s08-entail",
+        "rehearsal/takes/s08-02-b/s08-02-b-grammar",
+        "rehearsal/takes/s08-02-b/s08-02-b-logic-roots",
+        "rehearsal/takes/s08-02/s08-history",
+        "rehearsal/takes/s09-01-b/s09-01-b-meaning",
+        "rehearsal/takes/s09-01-c/s09-01-c-name-intro",
+        "rehearsal/takes/s09-01-c/s09-01-c-pred-boundary",
+        "rehearsal/takes/s09-01-d/s09-01-d-lojban-pred",
+        "rehearsal/takes/s09-01/s09-original",
+        "rehearsal/takes/s09-02-b/s09-02-b-name-adam",
+        "rehearsal/takes/s09-02-b/s09-dog",
+        "rehearsal/takes/s09-02-c/s09-breed",
+        "rehearsal/takes/s09-02-d/s09-02-d-open-slot",
+        "rehearsal/takes/s09-02/s09-02-ordered",
+        "rehearsal/takes/s09-03-b/s09-modern",
+        "rehearsal/takes/s09-03-c/s09-03-c-ordered",
+        "rehearsal/takes/s09-03/s09-03-role-dictionary",
+        "rehearsal/takes/s10-01-b/s10-event",
+        "rehearsal/takes/s10-01-c/s10-01-c-event-id",
+        "rehearsal/takes/s10-01-d/s10-01-d-adam-slot",
+        "rehearsal/takes/s10-01/s10-01-assertion-two",
+        "rehearsal/takes/s10-02-b/s10-02-b-blank-slot",
+        "rehearsal/takes/s10-02-b/s10-breed",
+        "rehearsal/takes/s10-02/s10-02-adam-slot",
+        "rehearsal/takes/s10-02/s10-person",
+        "rehearsal/takes/s10-03-b/s10-03-b-assertion-two",
+        "rehearsal/takes/s10-03/s10-03-joined-id",
+        "rehearsal/takes/s11-01-b/s11-01-b-universal",
+        "rehearsal/takes/s11-01-c/s11-conclusions",
+        "rehearsal/takes/s11-01-c/s11-conditions",
+        "rehearsal/takes/s11-01-d/s11-01-d-concl-places",
+        "rehearsal/takes/s11-01-d/s11-01-d-cond-places",
+        "rehearsal/takes/s11-01/s11-01-rule-kr",
+        "rehearsal/takes/s11-02-b/s11-02-b-bucket-name",
+        "rehearsal/takes/s11-02-c/s11-02-c-ordinal",
+        "rehearsal/takes/s11-02-c/s11-02-c-source-number",
+        "rehearsal/takes/s11-02-d/s11-02-d-registry",
+        "rehearsal/takes/s11-02/s11-index",
+        "rehearsal/takes/s12-01-b/s12-admit",
+        "rehearsal/takes/s12-01-b/s12-assertion",
+        "rehearsal/takes/s12-01-c/s12-01-c-core",
+        "rehearsal/takes/s12-01-d/s12-01-d-all-admitted",
+        "rehearsal/takes/s12-01/s12-01-kb-argument",
+        "rehearsal/takes/s12-01/s12-01-query-argument",
+        "rehearsal/takes/s12-02-b/s12-02-b-query-argument",
+        "rehearsal/takes/s12-02-c/s12-02-c-ids",
+        "rehearsal/takes/s12-02/s12-ask",
+        "rehearsal/takes/s13-01-b/s13-01-b-node-vec",
+        "rehearsal/takes/s13-01-b/s13-01-b-root-vec",
+        "rehearsal/takes/s13-01-c/s13-01-c-exists",
+        "rehearsal/takes/s13-01-c/s13-root",
+        "rehearsal/takes/s13-01/s13-01-buffer",
+        "rehearsal/takes/s13-02-b/s13-02-b-event",
+        "rehearsal/takes/s13-02-b/s13-adam",
+        "rehearsal/takes/s13-02-c/s13-open",
+        "rehearsal/takes/s13-02-d/s13-02-d-same-event",
+        "rehearsal/takes/s13-02/s13-02-inner-and",
+        "rehearsal/takes/s13-02/s13-02-outer-and",
+        "rehearsal/takes/s13-03-b/s13-03-b-indices",
+        "rehearsal/takes/s13-03/s13-03-exists",
+        "rehearsal/takes/s14-01-b/s14-01-b-animal-goal",
+        "rehearsal/takes/s14-01-b/s14-01-b-dog-goal",
+        "rehearsal/takes/s14-01-c/s14-01-c-bucket-index",
+        "rehearsal/takes/s14-01-c/s14-lookup",
+        "rehearsal/takes/s14-01/s14-01-eats-goal",
+        "rehearsal/takes/s14-02-b/s14-02-b-agree",
+        "rehearsal/takes/s14-02/s14-bind",
+        "rehearsal/takes/s14-03-b/s14-03-b-animal-goal",
+        "rehearsal/takes/s14-03-b/s14-03-b-dog-goal",
+        "rehearsal/takes/s14-03-c/s14-03-c-recurse",
+        "rehearsal/takes/s14-03-c/s14-03-c-visited",
+        "rehearsal/takes/s14-03/s14-03-depth",
+        "rehearsal/takes/s14-03/s14-sub",
+        "rehearsal/takes/s15-01-b/s15-01-b-given",
+        "rehearsal/takes/s15-01-c/s15-01-c-given-steps",
+        "rehearsal/takes/s15-01-c/s15-dog",
+        "rehearsal/takes/s15-01/s15-stored",
+        "rehearsal/takes/s15-02-b/s15-02-b-eat-steps",
+        "rehearsal/takes/s15-02-c/s15-02-c-rule-eats",
+        "rehearsal/takes/s15-02/s15-02-animal-steps",
+        "rehearsal/takes/s15-02/s15-animal",
+        "rehearsal/takes/s15-03-b/s15-03-b-assertion-id",
+        "rehearsal/takes/s15-03-b/s15-03-b-children",
+        "rehearsal/takes/s15-03/s15-03-witness-id",
+        "rehearsal/takes/s15-03/s15-root",
+        "rehearsal/takes/s16-01-b/s16-01-b-bird-query",
+        "rehearsal/takes/s16-01-c/s16-01-c-end",
+        "rehearsal/takes/s16-01/s16-01-dog-store",
+        "rehearsal/takes/s16-01/s16-bucket",
+        "rehearsal/takes/s16-02-b/s16-02-b-holds-field",
+        "rehearsal/takes/s16-02-c/s16-cwa",
+        "rehearsal/takes/s16-02/s16-failed",
+        "rehearsal/takes/s16-03-b/s16-03-b-limit",
+        "rehearsal/takes/s16-03-b/s16-03-b-unknown",
+        "rehearsal/takes/s16-03/s16-03-default-false",
+        "rehearsal/takes/s17-01-b/s17-01-b-writes",
+        "rehearsal/takes/s17-01-b/s17-slice",
+        "rehearsal/takes/s17-01-c/s17-01-c-borrow",
+        "rehearsal/takes/s17-02-b/s17-02-b-no-record",
+        "rehearsal/takes/s17-02-c/s17-02-c-depths",
+        "rehearsal/takes/s17-02/s17-02-trace-type",
+        "rehearsal/takes/s17-02/s17-noop",
+        "rehearsal/takes/s17-03/s17-03-one-depth",
+        "rehearsal/takes/s17-03/s17-record",
+        "rehearsal/takes/s18-01-b/s18-01-b-native-ui",
+        "rehearsal/takes/s18-01-b/s18-build",
+        "rehearsal/takes/s18-01-c/s18-01-c-loader",
+        "rehearsal/takes/s18-01-c/s18-wasm",
+        "rehearsal/takes/s18-01-d/s18-01-d-browser",
+        "rehearsal/takes/s18-01/s18-01-dioxus",
+        "rehearsal/takes/s18-02-b/s18-02-b-session",
+        "rehearsal/takes/s18-02-c/s18-query",
+        "rehearsal/takes/s18-02-d/s18-02-d-renderer",
+        "rehearsal/takes/s18-03-b/s18-offline",
+        "rehearsal/takes/s18-03-c/s18-03-c-compiled",
+        "rehearsal/takes/s18-03-d/s18-03-d-query",
+        "rehearsal/takes/s18-03/s18-03-render-thread",
+        "rehearsal/takes/s19-01-b/s19-owns",
+        "rehearsal/takes/s19-01-c/s19-allowrule",
+        "rehearsal/takes/s19-01-d/s19-01-d-agent-resource",
+        "rehearsal/takes/s19-01-d/s19-01-d-update-verb",
+        "rehearsal/takes/s19-02-b/s19-02-b-allow-word",
+        "rehearsal/takes/s19-02-c/s19-bob",
+        "rehearsal/takes/s19-02/s19-alice",
+        "rehearsal/takes/s19-03-b/s19-03-b-alice",
+        "rehearsal/takes/s19-03/s19-03-allow-word",
+        "rehearsal/takes/s19-03/s19-03-deny-word",
+        "rehearsal/takes/s19-03/s19-03-true-verdict",
+        "rehearsal/takes/s20-01-b/s20-01-b-agent",
+        "rehearsal/takes/s20-01-b/s20-01-b-context",
+        "rehearsal/takes/s20-01-c/s20-01-c-object",
+        "rehearsal/takes/s20-01-c/s20-require",
+        "rehearsal/takes/s20-01/s20-01-request",
+        "rehearsal/takes/s20-02-b/s20-02-b-early-return",
+        "rehearsal/takes/s20-02-b/s20-forbidden",
+        "rehearsal/takes/s20-02/s20-02-pass",
+        "rehearsal/takes/s20-02/s20-02-verdict-api",
+        "rehearsal/takes/s20-03-b/s20-03-b-fact-evidence",
+        "rehearsal/takes/s20-03-b/s20-03-b-rule-evidence",
+        "rehearsal/takes/s20-03-c/s20-03-c-verdict-api",
+        "rehearsal/takes/s20-03/s20-explain",
+        "rehearsal/takes/s21-01-b/s21-01-b-controller",
+        "rehearsal/takes/s21-01-b/s21-01-b-purpose",
+        "rehearsal/takes/s21-01-c/s21-01-c-changed-case",
+        "rehearsal/takes/s21-01/s21-consent",
+        "rehearsal/takes/s21-02-b/s21-02-b-same-patient",
+        "rehearsal/takes/s21-02-b/s21-02-b-shared",
+        "rehearsal/takes/s21-02-c/s21-02-c-duty",
+        "rehearsal/takes/s21-02-d/s21-02-d-scope",
+        "rehearsal/takes/s21-02/s21-review",
+        "rehearsal/takes/s22-01-b/s22-01-b-publisher",
+        "rehearsal/takes/s22-01-b/s22-01-b-subtitle-first",
+        "rehearsal/takes/s22-01-b/s22-01-b-subtitle-second",
+        "rehearsal/takes/s22-01/s22-book",
+        "rehearsal/takes/s22-02-b/s22-02-b-queries",
+        "rehearsal/takes/s22-02/s22-example",
+        "rehearsal/takes/s23-01-b/s23-preset",
+        "rehearsal/takes/s23-01/s23-01-thanks",
+        "rehearsal/takes/s23-01/s23-link"
+      ]
+    }
+  ]
+}

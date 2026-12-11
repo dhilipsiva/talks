@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "image": "screens/playground-4.png",
+  "sha256": "4c64699a944a86781bbeb57d6c0e66af26350bcfa52df20851ab1edee5ab4a8f",
+  "width": 890,
+  "height": 454,
+  "browser": "Chromium 143.0.7499.169 · local deployed Nibli playground · device scale 2",
+  "targets": {
+    "comment": [
+      [
+        66,
+        142,
+        358.8125,
+        34
+      ]
+    ],
+    "rule-zero": [
+      [
+        66,
+        184.875,
+        280.96875,
+        34
+      ]
+    ],
+    "rule-one": [
+      [
+        66,
+        270.625,
+        296.5625,
+        34
+      ]
+    ],
+    "dog-fact": [
+      [
+        66,
+        356.375,
+        156.09375,
+        34
+      ]
+    ]
+  }
+}

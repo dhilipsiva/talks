@@ -1,0 +1,239 @@
+# Written by `vidni speak` and `vidni draft`: the seed each line's draft take was kept at.
+# Commit it, so that a redraft gives the same audio. To hear another take of
+# a line, give it another seed (docs/spec.md, The draft voice).
+
+[lines.s01-01]
+key = "47aa1430500020ca"
+seed = 2138976669
+
+[lines.s01-02]
+key = "3ba087d136bc1938"
+seed = 656430507
+
+[lines.s02-01]
+key = "98ab37b1d205e092"
+seed = 85481124
+
+[lines.s02-02]
+key = "4ce3f6c676288ac5"
+seed = 1881743436
+
+[lines.s02-03]
+key = "0a8a7a07c67f2e47"
+seed = 1666553742
+
+[lines.s03-01]
+key = "ae2f80fc082b024c"
+seed = 1045345950
+
+[lines.s03-02]
+key = "b223a59f40e2f685"
+seed = 1763994110
+
+[lines.s04-01]
+key = "d2aa63f361565f05"
+seed = 649896818
+
+[lines.s04-02]
+key = "90d44dede02544b8"
+seed = 1153413556
+
+[lines.s04-03]
+key = "5b22030fe34804a6"
+seed = 901150561
+
+[lines.s05-01]
+key = "f36a6af27b935561"
+seed = 1800068342
+
+[lines.s05-02]
+key = "d179994d43ad1cec"
+seed = 589928653
+
+[lines.s06-01]
+key = "0943ef75fa9c872a"
+seed = 2025169215
+
+[lines.s06-02]
+key = "3ea943d9da68c889"
+seed = 580667735
+
+[lines.s06-03]
+key = "207a213f710389be"
+seed = 480638832
+
+[lines.s07-01]
+key = "8aaa09790a503729"
+seed = 171214180
+
+[lines.s07-02]
+key = "343162945858465a"
+seed = 1891521083
+
+[lines.s07-03]
+key = "04f2b381861fcb33"
+seed = 116455705
+
+[lines.s08-01]
+key = "32c3b7cac0f80fe6"
+seed = 1538130118
+
+[lines.s08-02]
+key = "70d00a56bdad8946"
+seed = 1357907701
+
+[lines.s09-01]
+key = "449034ac85e32a71"
+seed = 355265934
+
+[lines.s09-02]
+key = "1b970e6b1028486e"
+seed = 1760100203
+
+[lines.s09-03]
+key = "86cd1f0ab8c3316d"
+seed = 1514629962
+
+[lines.s10-01]
+key = "e410a93bcee19295"
+seed = 1377458044
+
+[lines.s10-02]
+key = "dd03baffd3408771"
+seed = 602916226
+
+[lines.s10-03]
+key = "7ea9bcf87b7bc926"
+seed = 547875522
+
+[lines.s11-01]
+key = "533b7b6a27be6d55"
+seed = 1149782826
+
+[lines.s11-02]
+key = "caae2410deb07433"
+seed = 1707196716
+
+[lines.s12-01]
+key = "605809d9910a6f72"
+seed = 308594605
+
+[lines.s12-02]
+key = "cf90967c6e821743"
+seed = 1036926295
+
+[lines.s13-01]
+key = "9bb8dbef2b36cc4b"
+seed = 1879363722
+
+[lines.s13-02]
+key = "064ffdc2136fee31"
+seed = 630514061
+
+[lines.s13-03]
+key = "50fd9a9905ce1ac3"
+seed = 122221901
+
+[lines.s14-01]
+key = "33b7e6eb1d645c45"
+seed = 347485296
+
+[lines.s14-02]
+key = "f3ab3b9d1504b433"
+seed = 1662696515
+
+[lines.s14-03]
+key = "e1d48e1fa3ad1f6f"
+seed = 2128946172
+
+[lines.s15-01]
+key = "83d478d419f0fcb6"
+seed = 38489224
+
+[lines.s15-02]
+key = "97475d0f23229b78"
+seed = 1166008580
+
+[lines.s15-03]
+key = "b113cbdeb5d17b90"
+seed = 690143987
+
+[lines.s16-01]
+key = "2d04938f76731584"
+seed = 1190428221
+
+[lines.s16-02]
+key = "3c8acc194af6fab9"
+seed = 826533622
+
+[lines.s16-03]
+key = "f7183a4f467d2fdc"
+seed = 659893791
+
+[lines.s17-01]
+key = "f396ab48bbaef62a"
+seed = 1812714203
+
+[lines.s17-02]
+key = "747b61e84f9eb82a"
+seed = 340847685
+
+[lines.s17-03]
+key = "6c0218ce660bcd21"
+seed = 517007948
+
+[lines.s18-01]
+key = "a01a093ce492c8ff"
+seed = 1140601947
+
+[lines.s18-02]
+key = "3e9cd0d16d0ee606"
+seed = 830571495
+
+[lines.s18-03]
+key = "4db775b0ca1c3a56"
+seed = 1879068242
+
+[lines.s19-01]
+key = "d92c9271e329c617"
+seed = 609979963
+
+[lines.s19-02]
+key = "f0622c4f1d7bddb6"
+seed = 710940481
+
+[lines.s19-03]
+key = "794d34b3252a0517"
+seed = 316464992
+
+[lines.s20-01]
+key = "50137b71ee36dcc0"
+seed = 815527289
+
+[lines.s20-02]
+key = "f6527b62e3325f23"
+seed = 1872818580
+
+[lines.s20-03]
+key = "feb249d39c9e4a33"
+seed = 1353427349
+
+[lines.s21-01]
+key = "6c674d540375811b"
+seed = 372683052
+
+[lines.s21-02]
+key = "b2301ca08080f0e8"
+seed = 411012962
+
+[lines.s22-01]
+key = "a3bea6c3c3325d2c"
+seed = 2041637615
+
+[lines.s22-02]
+key = "bfb5c6b4a839bc3e"
+seed = 493374887
+
+[lines.s23-01]
+key = "96558d7d85879d87"
+seed = 132718817

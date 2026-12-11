@@ -1,0 +1,23 @@
+0:00 Symbolic reasoning
+0:45 Formal logic and logic programming
+1:50 The English premises
+2:31 The executable knowledge base
+3:18 Back-translation
+3:58 A proof that Adam eats
+4:52 A query with no witness
+5:38 The Lojban name
+6:20 Why Lojban was used
+7:13 How Rust stores a fact
+8:08 How Rust stores a rule
+8:57 From the UI to a session
+9:44 The query in memory
+10:48 How Rust finds a proof
+11:58 Closing the proof
+12:59 When no proof is found
+13:51 Where Rust saves work
+14:50 Inside the WebAssembly playground
+16:01 The owner-update rule
+16:55 Authorization in Axum
+17:58 Consent and medication review
+18:42 The book
+19:07 Thank you and the playground

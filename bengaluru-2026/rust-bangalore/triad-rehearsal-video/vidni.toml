@@ -1,0 +1,967 @@
+schema = 1
+
+[meta]
+title = "Nibli at Rust Bangalore"
+subtitle = "Symbolic reasoning in Rust, from a syllogism to authorization"
+language = "en"
+strict = true
+default_scene = "slide-01"
+
+[voice]
+draft = "piper:en_US-joe-medium"
+length_scale = 1.42
+respell = [
+  { text = "La .adam. cu gerku", say = "Lah AH dahm shoo GEHR koo" },
+  { text = "Dhilip", say = "Dileep" },
+  { text = "Nibli", say = "Neeb lee" },
+  { text = "Lojban", say = "LOZH bahn" },
+  { text = "Loglan", say = "Log lan" },
+  { text = "Gerku", say = "GEHR koo" },
+  { text = "Dioxus", say = "Dye ox us" },
+  { text = "Axum", say = "Ack sum" },
+  { text = "WebAssembly", say = "Web Assembly" },
+  { text = "Polypharmacy", say = "poly pharmacy" },
+  { text = "Orange AVA", say = "Orange A V A" },
+]
+
+[timing]
+lead_in = 0.55
+line_gap = 0.24
+section_gap = 0.65
+tail = 1.1
+
+[emphasis]
+min_duration = 3.0
+
+[style]
+theme = "theme"
+
+[[cuts]]
+id = "rehearsal"
+aspect = "16:9"
+captions = "file"
+
+[music]
+track = "none"
+
+[sections.slide-01]
+label = ""
+chapter = "Symbolic reasoning"
+
+[[lines]]
+id = "s01-01"
+section = "slide-01"
+scene = "slide-01"
+show = "I’m Dhilip. Suppose everything we know about Adam fits in two sentences. Adam is a dog. All dogs are animals. The second sentence applies to any dog, so it applies to this particular dog, Adam. Put the two sentences together and the conclusion follows. Adam is an animal. We can point to exactly what licenses that last step."
+source = "../nibli-rust-bangalore-triad.pptx, slide 1 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s01-fact", target = "fact", phrase = "Adam is a dog" },
+  { id = "s01-rule", target = "rule", phrase = "All dogs are animals" },
+  { id = "s01-result", target = "result", phrase = "Adam is an animal" },
+]
+
+[[lines]]
+id = "s01-02"
+section = "slide-01"
+scene = "slide-01"
+show = "That is symbolic reasoning. A name can stand for an individual. Other symbols can stand for properties, like being a dog, or for relationships between things. A program can store those symbols together with rules, and apply the rules to work out what follows. Nibli is the reasoner I built in Rust. We’ll follow this little inference all the way from ordinary English to a proof that the browser can display."
+source = "../nibli-rust-bangalore-triad.pptx, slide 1 and speaker notes. The corresponding PDF page supplies the picture."
+
+[scenes.slide-01]
+kind = "image"
+url = "slides/slide-01.svg"
+scale = 1
+
+[scenes.slide-01.targets]
+fact = { element = "fact" }
+rule = { element = "rule" }
+result = { element = "result" }
+
+[sections.slide-02]
+label = ""
+chapter = "Formal logic and logic programming"
+
+[[lines]]
+id = "s02-01"
+section = "slide-02"
+scene = "slide-02"
+show = "The same rule can be written three ways. In ordinary English it says all dogs are animals. Formal logic gives that sentence a precise meaning. The upside-down A means “for every.” Pick any individual x. If dog holds for x, animal follows for that very same x. The arrow points in one direction. Knowing only that something is an animal leaves its species open."
+source = "../nibli-rust-bangalore-triad.pptx, slide 2 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s02-logic", target = "logic", phrase = "Formal logic gives that sentence a precise meaning" },
+]
+
+[[lines]]
+id = "s02-02"
+section = "slide-02"
+scene = "slide-02"
+show = "Dog is a predicate name. A predicate expresses a property or a relationship. Adam is an individual that can fill an argument place. The same name appearing on both sides of the rule tells us that we are still talking about the same individual."
+source = "../nibli-rust-bangalore-triad.pptx, slide 2 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s02-predicate", target = "predicate", phrase = "A predicate expresses a property or a relationship" },
+]
+
+[[lines]]
+id = "s02-03"
+section = "slide-02"
+scene = "slide-02"
+show = "Logic programming makes the rule executable. Nibli’s spelling reads “animal, every dog.” If a program is asked to establish that Adam is an animal, it can look for a dog fact that makes the rule apply. Symbolic reasoning is the activity, formal logic tells us which inference is valid, and logic programming puts that inference to work."
+source = "../nibli-rust-bangalore-triad.pptx, slide 2 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s02-kr", target = "kr", phrase = "Logic programming makes the rule executable" },
+]
+
+[scenes.slide-02]
+kind = "image"
+url = "slides/slide-02.svg"
+scale = 1
+
+[scenes.slide-02.targets]
+logic = { element = "logic" }
+predicate = { element = "predicate" }
+kr = { element = "kr" }
+
+[sections.slide-03]
+label = ""
+chapter = "The English premises"
+
+[[lines]]
+id = "s03-01"
+section = "slide-03"
+scene = "slide-03"
+show = "The full Nibli playground has a preset called Syllogism, from chapter 18. The Transparency Triad shows its knowledge base in three views. The first view contains the English premises. This is the starting point for understanding what the example claims."
+say = "The full Nibli playground has a preset called Syllogism, from chapter eighteen. The Transparency Triad shows its knowledge base in three views. The first view contains the English premises. This is the starting point for understanding what the example claims."
+source = "../nibli-rust-bangalore-triad.pptx, slide 3 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s03-source", target = "source", phrase = "first view contains the English premises" },
+]
+
+[[lines]]
+id = "s03-02"
+section = "slide-03"
+scene = "slide-03"
+show = "There are two general rules. All dogs are animals. All animals eat. Then there is one fact about an individual. Adam is a dog. The second rule extends our original inference by one more step. We can go from dog to animal, and from animal to something that eats. The source never says what Adam eats. That detail remains open right down to the compiled question."
+source = "../nibli-rust-bangalore-triad.pptx, slide 3 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s03-rules", target = "rules", phrase = "two general rules" },
+  { id = "s03-fact", target = "fact", phrase = "one fact about an individual" },
+]
+
+[scenes.slide-03]
+kind = "image"
+url = "slides/slide-03.svg"
+scale = 1
+
+[scenes.slide-03.targets]
+source = { element = "source" }
+rules = { element = "rules" }
+fact = { element = "fact" }
+
+[sections.slide-04]
+label = ""
+chapter = "The executable knowledge base"
+
+[[lines]]
+id = "s04-01"
+section = "slide-04"
+scene = "slide-04"
+show = "The next tab contains Nibli KR. The letters stand for knowledge representation. The hash-prefixed English lines in the screenshot are comments. The three other lines are the statements the engine actually accepts."
+source = "../nibli-rust-bangalore-triad.pptx, slide 4 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s04-kr", target = "kr", phrase = "knowledge representation" },
+]
+
+[[lines]]
+id = "s04-02"
+section = "slide-04"
+scene = "slide-04"
+show = "The first rule makes every dog an animal. The second rule says that every animal eats. The last line supplies Adam as a particular dog. Each statement ends with a period. Although they are written in the same notation, two are general rules and one is a fact about a named individual."
+source = "../nibli-rust-bangalore-triad.pptx, slide 4 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s04-first", target = "first", phrase = "first rule makes every dog an animal" },
+  { id = "s04-second", target = "second", phrase = "second rule says that every animal eats" },
+]
+
+[[lines]]
+id = "s04-03"
+section = "slide-04"
+scene = "slide-04"
+show = "Their order matters when we read the proof. Counting from zero, the animal rule has source number zero. The eating rule has number one. The dog fact comes last, so its source number is two."
+source = "../nibli-rust-bangalore-triad.pptx, slide 4 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s04-fact", target = "fact", phrase = "The dog fact comes last" },
+]
+
+[scenes.slide-04]
+kind = "image"
+url = "slides/slide-04.svg"
+scale = 1
+
+[scenes.slide-04.targets]
+kr = { element = "kr" }
+first = { element = "first" }
+second = { element = "second" }
+fact = { element = "fact" }
+
+[sections.slide-05]
+label = ""
+chapter = "Back-translation"
+
+[[lines]]
+id = "s05-01"
+section = "slide-05"
+scene = "slide-05"
+show = "The third tab is the back translation. It turns the formal encoding back into English. The first row says that for every individual, if that individual is a dog, then that individual is an animal. It is another rendering of the rule that the engine parsed."
+source = "../nibli-rust-bangalore-triad.pptx, slide 5 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s05-back", target = "back", phrase = "back translation" },
+]
+
+[[lines]]
+id = "s05-02"
+section = "slide-05"
+scene = "slide-05"
+show = "This is where we can check the direction of the implication. The first test is being a dog. The consequence is being an animal. If we had accidentally written the rule backwards, both familiar words would still be on screen and this sentence would read differently. The last row is another check. Adam still appears as the named individual in the fact."
+source = "../nibli-rust-bangalore-triad.pptx, slide 5 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s05-direction", target = "direction", phrase = "check the direction of the implication" },
+]
+
+[scenes.slide-05]
+kind = "image"
+url = "slides/slide-05.svg"
+scale = 1
+
+[scenes.slide-05.targets]
+back = { element = "back" }
+direction = { element = "direction" }
+
+[sections.slide-06]
+label = ""
+chapter = "A proof that Adam eats"
+
+[[lines]]
+id = "s06-01"
+section = "slide-06"
+scene = "slide-06"
+show = "The first preset query asks whether Adam eats. The playground returns true. At the top of the proof tree is the claim we asked about. At the bottom of the expanded chain is the statement marked “given.” Adam is a dog is the only fact the person supplied about Adam."
+source = "../nibli-rust-bangalore-triad.pptx, slide 6 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s06-query", target = "query", phrase = "Adam eats" },
+]
+
+[[lines]]
+id = "s06-02"
+section = "slide-06"
+scene = "slide-06"
+show = "Working upward from that leaf, source zero applies to this dog and establishes that Adam is an animal. Source one applies to this animal, which establishes that Adam eats. Both rules have their conditions satisfied. The tree contains a reason for each step, including the place where those reasons stop and a given premise begins."
+source = "../nibli-rust-bangalore-triad.pptx, slide 6 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s06-yes", target = "yes", phrase = "Both rules have their conditions satisfied" },
+]
+
+[[lines]]
+id = "s06-03"
+section = "slide-06"
+scene = "slide-06"
+show = "That is what the word proof means in this talk. It is a chain from the claim back to its premises. Reading it downward shows which pieces of evidence were needed. Reading it upward shows what those pieces justify together."
+source = "../nibli-rust-bangalore-triad.pptx, slide 6 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s06-chain", target = "chain", phrase = "chain from the claim back to its premises" },
+]
+
+[scenes.slide-06]
+kind = "image"
+url = "slides/slide-06.svg"
+scale = 1
+
+[scenes.slide-06.targets]
+query = { element = "query" }
+yes = { element = "yes" }
+chain = { element = "chain" }
+
+[sections.slide-07]
+label = ""
+chapter = "A query with no witness"
+
+[[lines]]
+id = "s07-01"
+section = "slide-07"
+scene = "slide-07"
+show = "The same playground also asks whether Adam is a bird. The three premises are identical. This time the result is false, and the detailed explanation says no witness found."
+source = "../nibli-rust-bangalore-triad.pptx, slide 7 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s07-query", target = "query", phrase = "Adam is a bird" },
+  { id = "s07-witness", target = "witness", phrase = "no witness found" },
+]
+
+[[lines]]
+id = "s07-02"
+section = "slide-07"
+scene = "slide-07"
+show = "To satisfy that query the reasoner would have to find or derive a bird event for Adam. The only given event describes a dog. Neither of the two rules produces a bird. The search can finish without finding an example that satisfies the question."
+source = "../nibli-rust-bangalore-triad.pptx, slide 7 and speaker notes. The corresponding PDF page supplies the picture."
+
+[[lines]]
+id = "s07-03"
+section = "slide-07"
+scene = "slide-07"
+show = "That result belongs to this knowledge base. It is a closed-world answer. Nobody asserted an explicit negative fact about Adam. Adding a bird premise would give the program a different knowledge base and a different question to evaluate. Later we’ll see the exact failure record Rust creates for this run."
+source = "../nibli-rust-bangalore-triad.pptx, slide 7 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s07-closed", target = "closed", phrase = "result belongs to this knowledge base" },
+]
+
+[scenes.slide-07]
+kind = "image"
+url = "slides/slide-07.svg"
+scale = 1
+
+[scenes.slide-07.targets]
+query = { element = "query" }
+witness = { element = "witness" }
+closed = { element = "closed" }
+
+[sections.slide-08]
+label = ""
+chapter = "The Lojban name"
+
+[[lines]]
+id = "s08-01"
+section = "slide-08"
+scene = "slide-08"
+show = "The name Nibli comes from Lojban. The dictionary entry describes one claim following logically from another under a set of rules. The three English premises we just saw entail the conclusion that Adam eats. The rules appear in the meaning of the word itself."
+source = "../nibli-rust-bangalore-triad.pptx, slide 8 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s08-entail", target = "entail", phrase = "one claim following logically from another" },
+]
+
+[[lines]]
+id = "s08-02"
+section = "slide-08"
+scene = "slide-08"
+show = "Lojban grew out of an earlier language project, James Cooke Brown’s Loglan. Its designers were interested in a human language with an explicit grammar and roots in predicate logic. Those properties made it an interesting first input language for a reasoner. A short example from Nibli’s original playground shows what the compiler could do with it."
+source = "../nibli-rust-bangalore-triad.pptx, slide 8 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s08-history", target = "history", phrase = "grew out of an earlier language project" },
+]
+
+[scenes.slide-08]
+kind = "image"
+url = "slides/slide-08.svg"
+scale = 1
+
+[scenes.slide-08.targets]
+entail = { element = "entail" }
+history = { element = "history" }
+
+[sections.slide-09]
+label = ""
+chapter = "Why Lojban was used"
+
+[[lines]]
+id = "s09-01"
+section = "slide-09"
+scene = "slide-09"
+show = "The sentence on screen is an example from the original playground. La .adam. cu gerku. It means “Adam is a dog.” La introduces a name. Cu marks the boundary before the predicate expression. Gerku is the predicate name."
+source = "../nibli-rust-bangalore-triad.pptx, slide 9 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s09-original", target = "original", phrase = "an example from the original playground" },
+]
+
+[[lines]]
+id = "s09-02"
+section = "slide-09"
+scene = "slide-09"
+show = "The Lojban dictionary assigns its arguments an order. Its first place identifies the dog. Adam fills that position. Its second place describes the breed. This sentence leaves that position open. There is no need to guess which breed Adam belongs to in order to understand the claim."
+source = "../nibli-rust-bangalore-triad.pptx, slide 9 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s09-dog", target = "dog", phrase = "first place identifies the dog" },
+  { id = "s09-breed", target = "breed", phrase = "second place describes the breed" },
+]
+
+[[lines]]
+id = "s09-03"
+section = "slide-09"
+scene = "slide-09"
+show = "The grammar let the early frontend locate the predicate, and the dictionary supplied the role of each argument. Today the same claim has a shorter spelling in Nibli KR, dog(Adam). Those ordered roles survive the change in syntax, as the stored facts show."
+say = "The grammar let the early frontend locate the predicate, and the dictionary supplied the role of each argument. Today the same claim has a shorter spelling in Nibli KR, dog of Adam. Those ordered roles survive the change in syntax, as the stored facts show."
+source = "../nibli-rust-bangalore-triad.pptx, slide 9 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s09-modern", target = "modern", phrase = "the same claim has a shorter spelling" },
+]
+
+[scenes.slide-09]
+kind = "image"
+url = "slides/slide-09.svg"
+scale = 1
+
+[scenes.slide-09.targets]
+original = { element = "original" }
+dog = { element = "dog" }
+breed = { element = "breed" }
+modern = { element = "modern" }
+
+[sections.slide-10]
+label = ""
+chapter = "How Rust stores a fact"
+
+[[lines]]
+id = "s10-01"
+section = "slide-10"
+scene = "slide-10"
+show = "After the three statements enter the session, source number two is the assertion that Adam is a dog. One line of KR produces three stored facts. The first identifies an event of being a dog. Its generated identifier is sk_4 in this run. That identifier belongs to the event. Adam is the individual in it."
+say = "After the three statements enter the session, source number two is the assertion that Adam is a dog. One line of KR produces three stored facts. The first identifies an event of being a dog. Its generated identifier is S K four in this run. That identifier belongs to the event. Adam is the individual in it."
+source = "../nibli-rust-bangalore-triad.pptx, slide 10 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s10-event", target = "event", phrase = "The first identifies an event" },
+]
+
+[[lines]]
+id = "s10-02"
+section = "slide-10"
+scene = "slide-10"
+show = "The second fact links that event to Adam through the dog predicate’s first argument place. The normalized name appears in lowercase. The third fact records the second place. The breed is unspecified, just as it was in the original sentence."
+source = "../nibli-rust-bangalore-triad.pptx, slide 10 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s10-person", target = "person", phrase = "second fact links that event to Adam" },
+  { id = "s10-breed", target = "breed", phrase = "The breed is unspecified" },
+]
+
+[[lines]]
+id = "s10-03"
+section = "slide-10"
+scene = "slide-10"
+show = "All three entries share the same event identifier. That is how the engine keeps these roles together. Each entry can also cite source two, so later the reader can trace all three stored facts back to a single sentence."
+source = "../nibli-rust-bangalore-triad.pptx, slide 10 and speaker notes. The corresponding PDF page supplies the picture."
+
+[scenes.slide-10]
+kind = "image"
+url = "slides/slide-10.svg"
+scale = 1
+
+[scenes.slide-10.targets]
+event = { element = "event" }
+person = { element = "person" }
+breed = { element = "breed" }
+
+[sections.slide-11]
+label = ""
+chapter = "How Rust stores a rule"
+
+[[lines]]
+id = "s11-01"
+section = "slide-11"
+scene = "slide-11"
+show = "A rule has a different representation. Consider the rule that every animal eats, source number one. Rust keeps a record called UniversalRuleRecord. Its conditions are templates for an animal event and its argument places. Its conclusions are templates for an eating event and its places. Variables link the individual in the conditions to the individual in the conclusions."
+say = "A rule has a different representation. Consider the rule that every animal eats, source number one. Rust keeps a record called Universal Rule Record. Its conditions are templates for an animal event and its argument places. Its conclusions are templates for an eating event and its places. Variables link the individual in the conditions to the individual in the conclusions."
+source = "../nibli-rust-bangalore-triad.pptx, slide 11 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s11-conditions", target = "conditions", phrase = "conditions are templates" },
+  { id = "s11-conclusions", target = "conclusions", phrase = "conclusions are templates" },
+]
+
+[[lines]]
+id = "s11-02"
+section = "slide-11"
+scene = "slide-11"
+show = "At registration time Rust indexes the rule by the predicates it can produce. When the goal is an eating event, the lookup can start with exactly that bucket. The engine also keeps source information for the rule. In the playground’s citation, one slash zero means assertion one, rule zero within that assertion. The printed citation leads back to the KR that supplied the rule."
+source = "../nibli-rust-bangalore-triad.pptx, slide 11 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s11-index", target = "index", phrase = "the predicates it can produce" },
+]
+
+[scenes.slide-11]
+kind = "image"
+url = "slides/slide-11.svg"
+scale = 1
+
+[scenes.slide-11.targets]
+conditions = { element = "conditions" }
+conclusions = { element = "conclusions" }
+index = { element = "index" }
+
+[sections.slide-12]
+label = ""
+chapter = "From the UI to a session"
+
+[[lines]]
+id = "s12-01"
+section = "slide-12"
+scene = "slide-12"
+show = "When a preset query runs, the Dioxus interface gives the function two strings. One holds the entire knowledge base and one holds the question. The first call creates a fresh session. It skips blank lines and comments, then asserts each statement. Only a successful admission gives the query a session to use. A bad line therefore cannot leave the example running against a partly loaded knowledge base."
+source = "../nibli-rust-bangalore-triad.pptx, slide 12 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s12-admit", target = "admit", phrase = "creates a fresh session" },
+  { id = "s12-assertion", target = "assertion", phrase = "asserts each statement" },
+]
+
+[[lines]]
+id = "s12-02"
+section = "slide-12"
+scene = "slide-12"
+show = "Now the interface asks the session for a verdict and a proof for the question “does Adam eat.” In the Rust call, the query text is a separate argument. It goes through the query compiler. The three existing assertions remain the same. Counting them before and after the call gives the same three source IDs. The question gets a data structure of its own."
+source = "../nibli-rust-bangalore-triad.pptx, slide 12 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s12-ask", target = "ask", phrase = "asks the session for a verdict" },
+]
+
+[scenes.slide-12]
+kind = "image"
+url = "slides/slide-12.svg"
+scale = 1
+
+[scenes.slide-12.targets]
+admit = { element = "admit" }
+assertion = { element = "assertion" }
+ask = { element = "ask" }
+
+[sections.slide-13]
+label = ""
+chapter = "The query in memory"
+
+[[lines]]
+id = "s13-01"
+section = "slide-13"
+scene = "slide-13"
+show = "This is the actual in-memory graph for the eating question. Rust represents it as a LogicBuffer. One vector holds six logic nodes. A second vector holds the roots by index. The root points to node five. That node asks for an event that satisfies the body at node four."
+say = "This is the actual in-memory graph for the eating question. Rust represents it as a Logic Buffer. One vector holds six logic nodes. A second vector holds the roots by index. The root points to node five. That node asks for an event that satisfies the body at node four."
+source = "../nibli-rust-bangalore-triad.pptx, slide 13 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s13-root", target = "root", phrase = "The root points to node five" },
+]
+
+[[lines]]
+id = "s13-02"
+section = "slide-13"
+scene = "slide-13"
+show = "Node four joins two and three with “and.” Node two joins zero and one. At node zero we see the eating event. Node one records the name of the eater, Adam, for that same event. Node three leaves the food unspecified. Every occurrence of the event variable refers to one event, so the evaluator cannot take an eater from one event and a food from some unrelated event."
+source = "../nibli-rust-bangalore-triad.pptx, slide 13 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s13-adam", target = "adam", phrase = "the name of the eater" },
+  { id = "s13-open", target = "open", phrase = "leaves the food unspecified" },
+]
+
+[[lines]]
+id = "s13-03"
+section = "slide-13"
+scene = "slide-13"
+show = "Together those tests ask whether an eating event exists with Adam as the eater. The boxes and pointers we might draw on a whiteboard are represented here by a flat vector and small integer offsets. The original knowledge base stays available while the evaluator walks this separate graph."
+source = "../nibli-rust-bangalore-triad.pptx, slide 13 and speaker notes. The corresponding PDF page supplies the picture."
+
+[scenes.slide-13]
+kind = "image"
+url = "slides/slide-13.svg"
+scale = 1
+
+[scenes.slide-13.targets]
+root = { element = "root" }
+adam = { element = "adam" }
+open = { element = "open" }
+
+[sections.slide-14]
+label = ""
+chapter = "How Rust finds a proof"
+
+[[lines]]
+id = "s14-01"
+section = "slide-14"
+scene = "slide-14"
+show = "To prove the goal, Rust searches backward from what it needs. On the screen the direction is eats, then animal, then dog, always for Adam. The first Rust call looks up candidate rules under the goal’s conclusion predicate. The rule about every animal eating belongs in that bucket."
+source = "../nibli-rust-bangalore-triad.pptx, slide 14 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s14-lookup", target = "lookup", phrase = "looks up candidate rules" },
+]
+
+[[lines]]
+id = "s14-02"
+section = "slide-14"
+scene = "slide-14"
+show = "Next the engine matches the rule conclusion against the goal. This operation is unification. It produces bindings that make the corresponding arguments agree. In the readable version, the individual standing for any animal must now agree with Adam."
+source = "../nibli-rust-bangalore-triad.pptx, slide 14 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s14-bind", target = "bind", phrase = "conclusion against the goal" },
+]
+
+[[lines]]
+id = "s14-03"
+section = "slide-14"
+scene = "slide-14"
+show = "Rust substitutes those bindings into the conditions. For each resulting condition it calls the predicate checker again at the next depth. Proving eats for Adam has become proving animal for Adam. The animal rule repeats the operation and asks whether Adam is a dog. The visited set goes along with the recursive call so the evaluator can detect a return to an active goal. Internally the same process also checks the event’s argument-place facts."
+source = "../nibli-rust-bangalore-triad.pptx, slide 14 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s14-sub", target = "sub", phrase = "bindings into the conditions" },
+]
+
+[scenes.slide-14]
+kind = "image"
+url = "slides/slide-14.svg"
+scale = 1
+
+[scenes.slide-14.targets]
+lookup = { element = "lookup" }
+bind = { element = "bind" }
+sub = { element = "sub" }
+
+[sections.slide-15]
+label = ""
+chapter = "Closing the proof"
+
+[[lines]]
+id = "s15-01"
+section = "slide-15"
+scene = "slide-15"
+show = "At the dog goal, the fact store contains the matching fact. The direct membership check succeeds. Now the proof can be read forward from the given premise. Source two supplies the dog event and its role links. In this proof those three facts occupy steps zero, one, and two."
+source = "../nibli-rust-bangalore-triad.pptx, slide 15 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s15-stored", target = "stored", phrase = "the fact store contains the matching fact" },
+  { id = "s15-dog", target = "dog", phrase = "supplies the dog event" },
+]
+
+[[lines]]
+id = "s15-02"
+section = "slide-15"
+scene = "slide-15"
+show = "Step three derives the animal event by applying rule zero. Its children are those three earlier steps. For the next application, step twelve takes the animal event and its two role links at steps three, seven, and eleven. It applies source one and produces the eating event."
+source = "../nibli-rust-bangalore-triad.pptx, slide 15 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s15-animal", target = "animal", phrase = "derives the animal event" },
+]
+
+[[lines]]
+id = "s15-03"
+section = "slide-15"
+scene = "slide-15"
+show = "The last step records a witness for the entire existential question. In this run the generated eating event is sk_3(adam). The large labels on the slide are submitted assertion IDs. The child indices refer to steps inside this particular proof. Taken together they tell us both where a rule came from and what satisfied it."
+say = "The last step records a witness for the entire existential question. In this run the generated eating event is S K three of Adam. The large labels on the slide are submitted assertion IDs. The child indices refer to steps inside this particular proof. Taken together they tell us both where a rule came from and what satisfied it."
+source = "../nibli-rust-bangalore-triad.pptx, slide 15 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s15-root", target = "root", phrase = "The last step records a witness" },
+]
+
+[scenes.slide-15]
+kind = "image"
+url = "slides/slide-15.svg"
+scale = 1
+
+[scenes.slide-15.targets]
+stored = { element = "stored" }
+dog = { element = "dog" }
+animal = { element = "animal" }
+root = { element = "root" }
+
+[sections.slide-16]
+label = ""
+chapter = "When no proof is found"
+
+[[lines]]
+id = "s16-01"
+section = "slide-16"
+scene = "slide-16"
+show = "For the bird question, the rule bucket is empty and the fact store contains only the dog event and its argument places. An existential search still has to find an event that fits all the requirements. This search ends without a candidate that can supply a bird for Adam."
+source = "../nibli-rust-bangalore-triad.pptx, slide 16 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s16-bucket", target = "bucket", phrase = "the rule bucket is empty" },
+]
+
+[[lines]]
+id = "s16-02"
+section = "slide-16"
+scene = "slide-16"
+show = "The trace records a failed existential in a single step. The holds field is false. The list of children is empty. The closed-world flag is set because absence of evidence in this knowledge base was enough to decide the result."
+source = "../nibli-rust-bangalore-triad.pptx, slide 16 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s16-failed", target = "failed", phrase = "The trace records" },
+  { id = "s16-cwa", target = "cwa", phrase = "flag is set" },
+]
+
+[[lines]]
+id = "s16-03"
+section = "slide-16"
+scene = "slide-16"
+show = "The Rust line near the bottom shows how the final verdict is selected. With no non-definitive candidate, it falls back to false. An unresolved dependency can instead leave the answer unknown. A search that runs out of depth can report resource exceeded. The caller can tell those outcomes apart from this completed search."
+source = "../nibli-rust-bangalore-triad.pptx, slide 16 and speaker notes. The corresponding PDF page supplies the picture."
+
+[scenes.slide-16]
+kind = "image"
+url = "slides/slide-16.svg"
+scale = 1
+
+[scenes.slide-16.targets]
+bucket = { element = "bucket" }
+failed = { element = "failed" }
+cwa = { element = "cwa" }
+
+[sections.slide-17]
+label = ""
+chapter = "Where Rust saves work"
+
+[[lines]]
+id = "s17-01"
+section = "slide-17"
+scene = "slide-17"
+show = "Two choices in the Rust implementation save work on this example. First, the rule index keeps each bucket sorted when the rules are written. The lookup borrows the already sorted slice. The reasoner can visit each candidate without cloning the vector or sorting it again for every condition of every rule."
+source = "../nibli-rust-bangalore-triad.pptx, slide 17 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s17-slice", target = "slice", phrase = "borrows the already sorted slice" },
+]
+
+[[lines]]
+id = "s17-02"
+section = "slide-17"
+scene = "slide-17"
+show = "Second, proof collection is a type parameter of the backward-chaining function. The first pass probes the verdict with a sink that records nothing. Rust knows its recording flag is false at compile time, so the recording branch can be eliminated for that version. The program tries successive depth limits until it resolves the goal."
+source = "../nibli-rust-bangalore-triad.pptx, slide 17 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s17-noop", target = "noop", phrase = "first pass probes the verdict" },
+]
+
+[[lines]]
+id = "s17-03"
+section = "slide-17"
+scene = "slide-17"
+show = "Then the recording pass builds the proof once at that depth. It keeps the same rule semantics and collects the child references and source information we just examined. Those are concrete savings in allocations and repeated work. Their effect on elapsed time depends on the knowledge base and the query."
+source = "../nibli-rust-bangalore-triad.pptx, slide 17 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s17-record", target = "record", phrase = "recording pass builds the proof once" },
+]
+
+[scenes.slide-17]
+kind = "image"
+url = "slides/slide-17.svg"
+scale = 1
+
+[scenes.slide-17.targets]
+slice = { element = "slice" }
+noop = { element = "noop" }
+record = { element = "record" }
+
+[sections.slide-18]
+label = ""
+chapter = "Inside the WebAssembly playground"
+
+[[lines]]
+id = "s18-01"
+section = "slide-18"
+scene = "slide-18"
+show = "The browser playground is a Dioxus application. The release command on the slide runs from the Nibli UI crate. It builds the static files the site will serve. Those include a JavaScript loader and a WebAssembly module containing the Rust application. When the browser starts the module, Dioxus draws the playground panels in the tab."
+source = "../nibli-rust-bangalore-triad.pptx, slide 18 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s18-build", target = "build", phrase = "builds the static files" },
+  { id = "s18-wasm", target = "wasm", phrase = "WebAssembly module" },
+]
+
+[[lines]]
+id = "s18-02"
+section = "slide-18"
+scene = "slide-18"
+show = "Follow the selected query across that boundary. The Dioxus handler receives the preset text and the question. The Rust code in the browser admits the premises into a core session. It calls the same method for a proof that a native Rust caller can use. The renderer consumes the returned trace, turns it into the explanation and the tree, and displays the result."
+source = "../nibli-rust-bangalore-triad.pptx, slide 18 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s18-query", target = "query", phrase = "calls the same method" },
+]
+
+[[lines]]
+id = "s18-03"
+section = "slide-18"
+scene = "slide-18"
+show = "In this preset the parser, semantic compiler, reasoner and proof renderer run on the browser UI thread. Once the static assets have loaded, another query can run without a network round trip. That is the portability benefit. The web-specific code starts the application and displays the answer. The native application and the browser can share the implementation that actually decides whether the claim follows."
+source = "../nibli-rust-bangalore-triad.pptx, slide 18 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s18-offline", target = "offline", phrase = "can run without a network round trip" },
+]
+
+[scenes.slide-18]
+kind = "image"
+url = "slides/slide-18.svg"
+scale = 1
+
+[scenes.slide-18.targets]
+build = { element = "build" }
+wasm = { element = "wasm" }
+query = { element = "query" }
+offline = { element = "offline" }
+
+[sections.slide-19]
+label = ""
+chapter = "The owner-update rule"
+
+[[lines]]
+id = "s19-01"
+section = "slide-19"
+scene = "slide-19"
+show = "Authorization gives this pattern a practical job. The owner rule in nibli-auth means that, for any agent and any resource, ownership is a condition for this rule. If the condition holds, the owner may update that resource. The same variables appear on both sides, and the action is the literal word update."
+say = "Authorization gives this pattern a practical job. The owner rule in Nibli Auth means that, for any agent and any resource, ownership is a condition for this rule. If the condition holds, the owner may update that resource. The same variables appear on both sides, and the action is the literal word update."
+source = "../nibli-rust-bangalore-triad.pptx, slide 19 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s19-owns", target = "owns", phrase = "ownership is a condition" },
+  { id = "s19-allowrule", target = "allowrule", phrase = "may update that resource" },
+]
+
+[[lines]]
+id = "s19-02"
+section = "slide-19"
+scene = "slide-19"
+show = "For Alice the application supplies a fact. Alice owns document one. Her update request matches the rule and the condition is satisfied. There is a proof of the authorization goal. Bob makes the same request for the same document. His request context is empty, and the example policy has no other grant for him."
+source = "../nibli-rust-bangalore-triad.pptx, slide 19 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s19-alice", target = "alice", phrase = "Alice owns" },
+  { id = "s19-bob", target = "bob", phrase = "His request context is empty" },
+]
+
+[[lines]]
+id = "s19-03"
+section = "slide-19"
+scene = "slide-19"
+show = "The adapter sets allowed only for a true authorization verdict. Alice gets an allow decision and Bob gets a denial. An application can enforce that decision immediately, and the supplied rule and ownership fact explain why the outcomes differ."
+source = "../nibli-rust-bangalore-triad.pptx, slide 19 and speaker notes. The corresponding PDF page supplies the picture."
+
+[scenes.slide-19]
+kind = "image"
+url = "slides/slide-19.svg"
+scale = 1
+
+[scenes.slide-19.targets]
+owns = { element = "owns" }
+allowrule = { element = "allowrule" }
+alice = { element = "alice" }
+bob = { element = "bob" }
+
+[sections.slide-20]
+label = ""
+chapter = "Authorization in Axum"
+
+[[lines]]
+id = "s20-01"
+section = "slide-20"
+scene = "slide-20"
+show = "In the Axum example, the request is an HTTP PUT for document one. The demo reads the agent name from the request header and uses that name to look up its context in the application data. The path supplies the object. The handler passes the agent, the action and the object to the authorization helper together with those context facts."
+source = "../nibli-rust-bangalore-triad.pptx, slide 20 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s20-require", target = "require", phrase = "handler passes the agent, the action and the object" },
+]
+
+[[lines]]
+id = "s20-02"
+section = "slide-20"
+scene = "slide-20"
+show = "Inside the adapter, the helper calls the verdict API. When Alice passes, the handler continues to select fields for its response. Bob receives a forbidden response, HTTP 403. The question mark in the Rust statement propagates that rejection out of the handler."
+say = "Inside the adapter, the helper calls the verdict API. When Alice passes, the handler continues to select fields for its response. Bob receives a forbidden response, HTTP four oh three. The question mark in the Rust statement propagates that rejection out of the handler."
+source = "../nibli-rust-bangalore-triad.pptx, slide 20 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s20-forbidden", target = "forbidden", phrase = "receives a forbidden response" },
+]
+
+[[lines]]
+id = "s20-03"
+section = "slide-20"
+scene = "slide-20"
+show = "When someone needs supporting evidence, the explanation API can return the proof. For Alice’s update, it can show the ownership fact and the rule that authorizes the update. The sample PUT handler uses the verdict path. The sample GET handler shows a separate option for an explanation. That distinction keeps ordinary requests simple and leaves the evidence available on demand."
+source = "../nibli-rust-bangalore-triad.pptx, slide 20 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s20-explain", target = "explain", phrase = "the explanation API can return the proof" },
+]
+
+[scenes.slide-20]
+kind = "image"
+url = "slides/slide-20.svg"
+scale = 1
+
+[scenes.slide-20.targets]
+require = { element = "require" }
+forbidden = { element = "forbidden" }
+explain = { element = "explain" }
+
+[sections.slide-21]
+label = ""
+chapter = "Consent and medication review"
+
+[[lines]]
+id = "s21-01"
+section = "slide-21"
+scene = "slide-21"
+show = "Two other teaching presets use the same machinery. Chapter 19 models consent for a particular processing case. The permission applies to the controller, person, records and purpose bound to that reviewed case. Changing the case or purpose changes the facts needed to establish permission."
+say = "Two other teaching presets use the same machinery. Chapter nineteen models consent for a particular processing case. The permission applies to the controller, person, records and purpose bound to that reviewed case. Changing the case or purpose changes the facts needed to establish permission."
+source = "../nibli-rust-bangalore-triad.pptx, slide 21 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s21-consent", target = "consent", phrase = "consent for a particular processing case" },
+]
+
+[[lines]]
+id = "s21-02"
+section = "slide-21"
+scene = "slide-21"
+show = "Chapter 20 applies a simple review rule to a pair of medicines. A candidate pair must have a shared pathway, and exposure to both drugs must belong to the same patient and episode. An exposure from somebody else’s record cannot complete the pair. When the matching conditions hold, the conclusion is a duty to review that pair. Each example lets the reader trace a narrowly worded result back to the inputs that support it."
+say = "Chapter twenty applies a simple review rule to a pair of medicines. A candidate pair must have a shared pathway, and exposure to both drugs must belong to the same patient and episode. An exposure from somebody else’s record cannot complete the pair. When the matching conditions hold, the conclusion is a duty to review that pair. Each example lets the reader trace a narrowly worded result back to the inputs that support it."
+source = "../nibli-rust-bangalore-triad.pptx, slide 21 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s21-review", target = "review", phrase = "a simple review rule" },
+]
+
+[scenes.slide-21]
+kind = "image"
+url = "slides/slide-21.svg"
+scale = 1
+
+[scenes.slide-21.targets]
+consent = { element = "consent" }
+review = { element = "review" }
+
+[sections.slide-22]
+label = ""
+chapter = "The book"
+
+[[lines]]
+id = "s22-01"
+section = "slide-22"
+scene = "slide-22"
+show = "I wrote Ultimate Neuro-Symbolic Reasoning for AI Engineers with Nibli as the running case study. The subtitle is Auditable Reasoning Engines with Logic, Proof Traces, and WebAssembly. The publisher is Orange AVA."
+source = "../nibli-rust-bangalore-triad.pptx, slide 22 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s22-book", target = "book", phrase = "Ultimate Neuro-Symbolic Reasoning for AI Engineers" },
+]
+
+[[lines]]
+id = "s22-02"
+section = "slide-22"
+scene = "slide-22"
+show = "Chapter 18 follows the same syllogism we’ve just seen. It walks through the successful eating query and the missing bird witness. The following chapters take that way of reading a proof into the consent and medication review examples."
+say = "Chapter eighteen follows the same syllogism we’ve just seen. It walks through the successful eating query and the missing bird witness. The following chapters take that way of reading a proof into the consent and medication review examples."
+source = "../nibli-rust-bangalore-triad.pptx, slide 22 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s22-chapter", target = "chapter", phrase = "follows the same syllogism" },
+]
+
+[scenes.slide-22]
+kind = "image"
+url = "slides/slide-22.svg"
+scale = 1
+
+[scenes.slide-22.targets]
+book = { elements = ["book-1", "book-2"] }
+chapter = { element = "chapter" }
+
+[sections.slide-23]
+label = ""
+chapter = "Thank you and the playground"
+
+[[lines]]
+id = "s23-01"
+section = "slide-23"
+scene = "slide-23"
+show = "Thank you. The QR code and address open the full Nibli playground. The chapter 18 preset starts with the same three premises. The eating query traces them back to the given dog fact. The bird query shows what the engine returns when the knowledge base supplies no witness."
+say = "Thank you. The QR code and address open the full Nibli playground. The chapter eighteen preset starts with the same three premises. The eating query traces them back to the given dog fact. The bird query shows what the engine returns when the knowledge base supplies no witness."
+source = "../nibli-rust-bangalore-triad.pptx, slide 23 and speaker notes. The corresponding PDF page supplies the picture."
+emphasis = [
+  { id = "s23-link", target = "link", phrase = "The QR code and address" },
+  { id = "s23-preset", target = "preset", phrase = "preset starts with the same three premises" },
+]
+
+[scenes.slide-23]
+kind = "image"
+url = "slides/slide-23.svg"
+scale = 1
+
+[scenes.slide-23.targets]
+link = { element = "link" }
+preset = { element = "preset" }

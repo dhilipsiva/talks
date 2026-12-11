@@ -1,0 +1,18 @@
+0:00 Does Adam eat?
+0:45 Where Nibli got its name
+2:03 Why start with Lojban?
+3:23 One fact and two rules
+4:57 What Rust stores for dog(Adam)
+6:20 Looking up a candidate rule
+8:17 Binding Adam to the rule
+10:44 The stored fact closes the proof
+12:59 Finding the depth that resolves the query
+14:35 One evaluator, two recording modes
+16:31 Reading the recorded animal step
+17:40 Reusing evidence by index
+19:02 False, unknown and exhausted depth
+20:58 The same queries on three runtimes
+22:16 Native, browser and WASI
+23:31 Questions and close
+24:02 Q&A backup · Search controls
+26:04 Q&A backup · A conjunction that stays unknown

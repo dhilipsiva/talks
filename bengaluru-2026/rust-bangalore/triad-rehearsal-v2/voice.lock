@@ -1,0 +1,767 @@
+# Written by `vidni speak` and `vidni draft`: the seed each line's draft take was kept at.
+# Commit it, so that a redraft gives the same audio. To hear another take of
+# a line, give it another seed (docs/spec.md, The draft voice).
+
+[lines.s01-01]
+key = "fcd50a5b59d2568a"
+seed = 1390894112
+
+[lines.s01-01-b]
+key = "b7b27739f85f2686"
+seed = 949775445
+
+[lines.s01-01-c]
+key = "9dc33d37eb478326"
+seed = 645937550
+
+[lines.s01-01-d]
+key = "342d21ffafb265ce"
+seed = 1270469571
+
+[lines.s01-01-e]
+key = "efc6d74cfe1cabdb"
+seed = 278058873
+
+[lines.s01-02]
+key = "016f60c0dae9a2e8"
+seed = 1289020140
+
+[lines.s01-02-b]
+key = "b1b50e41be6cbf6a"
+seed = 1867376
+
+[lines.s01-02-c]
+key = "ff857ad0607eccac"
+seed = 286773171
+
+[lines.s01-02-d]
+key = "59804a135aff5129"
+seed = 951349594
+
+[lines.s01-02-e]
+key = "6ce41812d527fd05"
+seed = 1699751799
+
+[lines.s02-01]
+key = "8b62ce6a3b84f764"
+seed = 597423628
+
+[lines.s02-01-b]
+key = "ad6765390443d023"
+seed = 1611825201
+
+[lines.s02-01-c]
+key = "6de9a7420b88f61b"
+seed = 513544105
+
+[lines.s02-01-d]
+key = "c19a4a86fb302034"
+seed = 1597721111
+
+[lines.s02-02]
+key = "051541f8c75140b5"
+seed = 1549678017
+
+[lines.s02-02-b]
+key = "630679eb6094e351"
+seed = 81393889
+
+[lines.s02-02-c]
+key = "4de4018ffe738448"
+seed = 1821763152
+
+[lines.s02-03]
+key = "b154ac2076475be2"
+seed = 1923572351
+
+[lines.s02-03-b]
+key = "73145e8eb0a13c24"
+seed = 633439795
+
+[lines.s02-03-c]
+key = "707d16662c9bdae4"
+seed = 106765541
+
+[lines.s03-01]
+key = "d807c2d9cf69f6a9"
+seed = 1610333828
+
+[lines.s03-01-b]
+key = "6c468a873f24ebbb"
+seed = 397922334
+
+[lines.s03-02]
+key = "7a3762c1fe0bcacb"
+seed = 297375551
+
+[lines.s03-02-b]
+key = "eac6517bf4466232"
+seed = 1334025919
+
+[lines.s03-02-c]
+key = "27bef6d416bb9ed1"
+seed = 1406388570
+
+[lines.s03-02-d]
+key = "095a1bf009afaa56"
+seed = 1683385096
+
+[lines.s03-02-e]
+key = "76326e85e9d7ad35"
+seed = 1845344325
+
+[lines.s03-02-f]
+key = "b1b20088ffa6cfd0"
+seed = 910235033
+
+[lines.s04-01]
+key = "986d9648aa2eba6b"
+seed = 408988813
+
+[lines.s04-01-b]
+key = "046499e097ca547a"
+seed = 230636850
+
+[lines.s04-02]
+key = "e03e2a24df4e82bc"
+seed = 1344414132
+
+[lines.s04-02-b]
+key = "2e7f8585c3f895ac"
+seed = 1696287864
+
+[lines.s04-02-c]
+key = "56a3a31074e47cb0"
+seed = 143928247
+
+[lines.s04-03]
+key = "7730d8f427e6140a"
+seed = 166029568
+
+[lines.s04-03-b]
+key = "3b509d934da04cd4"
+seed = 293478678
+
+[lines.s05-01]
+key = "32376d08ff036f83"
+seed = 1030586385
+
+[lines.s05-01-b]
+key = "4fdcf2ec810b59a1"
+seed = 45828407
+
+[lines.s05-01-c]
+key = "fb343db3c3a6e2ff"
+seed = 1529390872
+
+[lines.s05-02]
+key = "a163f05186d91a41"
+seed = 1302156976
+
+[lines.s05-02-b]
+key = "e652d2b26eaf6d94"
+seed = 130520627
+
+[lines.s05-02-c]
+key = "ad35890d005fd886"
+seed = 1173279543
+
+[lines.s05-02-d]
+key = "b4cc08d0baa96703"
+seed = 1101377683
+
+[lines.s06-01]
+key = "bc517da081fd2935"
+seed = 895294302
+
+[lines.s06-01-b]
+key = "f372d6c677f038b1"
+seed = 33173416
+
+[lines.s06-01-c]
+key = "b0ebb0fa488e0965"
+seed = 897746611
+
+[lines.s06-01-d]
+key = "5b7b937df5453184"
+seed = 1264991489
+
+[lines.s06-02]
+key = "b67fdddd361cc101"
+seed = 985854991
+
+[lines.s06-02-b]
+key = "35ca78b20d27e494"
+seed = 1237134531
+
+[lines.s06-02-c]
+key = "0ff0d8ef6a64907d"
+seed = 1325692309
+
+[lines.s06-03]
+key = "a692021350895a39"
+seed = 1779210478
+
+[lines.s06-03-b]
+key = "d1e296e50154296e"
+seed = 347889015
+
+[lines.s07-01]
+key = "b1db38e343ebff1f"
+seed = 927900994
+
+[lines.s07-01-b]
+key = "642776aed4f0790d"
+seed = 323552868
+
+[lines.s07-02]
+key = "4733e1c937c0ef2c"
+seed = 1581869650
+
+[lines.s07-02-b]
+key = "158de85921121e22"
+seed = 57732624
+
+[lines.s07-02-c]
+key = "e182a2091aba96ae"
+seed = 1409900611
+
+[lines.s07-03]
+key = "1ecab2d190a1ab01"
+seed = 1515761715
+
+[lines.s07-03-b]
+key = "4b83ec831182df24"
+seed = 1220481639
+
+[lines.s07-03-c]
+key = "4abdc0966675b68c"
+seed = 646096167
+
+[lines.s07-03-d]
+key = "76648e6a7173f80a"
+seed = 331050039
+
+[lines.s08-01]
+key = "20c0f164ee9a70d3"
+seed = 1436912174
+
+[lines.s08-01-b]
+key = "f319042234318552"
+seed = 91460346
+
+[lines.s08-02]
+key = "2db065318edadedd"
+seed = 53868428
+
+[lines.s08-02-b]
+key = "158e99d1672fd938"
+seed = 301896134
+
+[lines.s08-02-c]
+key = "dc719d85789ff46e"
+seed = 1568152677
+
+[lines.s08-02-d]
+key = "926c4e6a36b9ac1f"
+seed = 349027075
+
+[lines.s09-01]
+key = "b7241039223b6955"
+seed = 338767599
+
+[lines.s09-01-b]
+key = "0901e73d64d69b10"
+seed = 967275586
+
+[lines.s09-01-c]
+key = "0e64a7451c742851"
+seed = 2071332969
+
+[lines.s09-01-d]
+key = "5e47550c69e2b673"
+seed = 1696766829
+
+[lines.s09-02]
+key = "a16c01938a0fb0b0"
+seed = 2039119651
+
+[lines.s09-02-b]
+key = "785523e2fdfceada"
+seed = 517940674
+
+[lines.s09-02-c]
+key = "700c9ff04f920bfc"
+seed = 387330012
+
+[lines.s09-02-d]
+key = "20da7869159f866f"
+seed = 1955715597
+
+[lines.s09-03]
+key = "fdb7b1ac6b22e1bf"
+seed = 2075315543
+
+[lines.s09-03-b]
+key = "7dc1ca2dac64f769"
+seed = 1842839266
+
+[lines.s09-03-c]
+key = "156cfc075dc74ed8"
+seed = 2125461646
+
+[lines.s10-01]
+key = "03450885ab65f4d9"
+seed = 1662728197
+
+[lines.s10-01-b]
+key = "0ac5b295f8c9ca4a"
+seed = 1255853442
+
+[lines.s10-01-c]
+key = "371c9d773c52c30d"
+seed = 439155971
+
+[lines.s10-01-d]
+key = "df0276ddb90f5373"
+seed = 56350879
+
+[lines.s10-02]
+key = "5022317337b3e323"
+seed = 1521561584
+
+[lines.s10-02-b]
+key = "d621deef7d92462e"
+seed = 1660389322
+
+[lines.s10-03]
+key = "58227820201e4c67"
+seed = 195203792
+
+[lines.s10-03-b]
+key = "b91750188b1a9aa7"
+seed = 1893495066
+
+[lines.s11-01]
+key = "a562e9f168416ef6"
+seed = 697740273
+
+[lines.s11-01-b]
+key = "9c53436d7aa2cdff"
+seed = 958948036
+
+[lines.s11-01-c]
+key = "c6af2030411ad619"
+seed = 1246786740
+
+[lines.s11-01-d]
+key = "bcdc87c84a9974c3"
+seed = 1374100073
+
+[lines.s11-02]
+key = "556b47e4ad146c81"
+seed = 2065414368
+
+[lines.s11-02-b]
+key = "5942af935ec9304b"
+seed = 2028197806
+
+[lines.s11-02-c]
+key = "e6e87bc9c7895fc6"
+seed = 385571793
+
+[lines.s11-02-d]
+key = "411ee012289a03cc"
+seed = 2143543251
+
+[lines.s12-01]
+key = "a5e8d9a6ef57bb19"
+seed = 1090953778
+
+[lines.s12-01-b]
+key = "357bbedb381d2059"
+seed = 663016192
+
+[lines.s12-01-c]
+key = "6f38063de1d58b33"
+seed = 1428213033
+
+[lines.s12-01-d]
+key = "5551d74c15863d17"
+seed = 1911114941
+
+[lines.s12-02]
+key = "ac59297b5a828a47"
+seed = 1796655952
+
+[lines.s12-02-b]
+key = "c28349512afea2ee"
+seed = 544706998
+
+[lines.s12-02-c]
+key = "767c1ab86ae8e7e5"
+seed = 893035883
+
+[lines.s12-02-d]
+key = "edf3fc3486208f59"
+seed = 1773428509
+
+[lines.s13-01]
+key = "3b9385befa353ed5"
+seed = 461831171
+
+[lines.s13-01-b]
+key = "43b6bcc4b510b219"
+seed = 860967387
+
+[lines.s13-01-c]
+key = "835f9449df81eaf0"
+seed = 615606271
+
+[lines.s13-02]
+key = "09e287682f63738c"
+seed = 447863771
+
+[lines.s13-02-b]
+key = "749366c1e3463a3c"
+seed = 2017571295
+
+[lines.s13-02-c]
+key = "5f8697c873e50506"
+seed = 1400252735
+
+[lines.s13-02-d]
+key = "80c785474496bb1f"
+seed = 1819315595
+
+[lines.s13-03]
+key = "bbb6ef7037e4b907"
+seed = 1944091780
+
+[lines.s13-03-b]
+key = "5fccc68ee898a682"
+seed = 828834335
+
+[lines.s13-03-c]
+key = "6b236fcb65e295d8"
+seed = 685604627
+
+[lines.s14-01]
+key = "f571f50401bc2b6d"
+seed = 45661796
+
+[lines.s14-01-b]
+key = "1446855c59279ddf"
+seed = 1022036640
+
+[lines.s14-01-c]
+key = "42e84d3518343fc2"
+seed = 32250716
+
+[lines.s14-02]
+key = "35ea02837a34f5d4"
+seed = 1786173288
+
+[lines.s14-02-b]
+key = "52ef8f24a094cd8e"
+seed = 5616592
+
+[lines.s14-03]
+key = "713773b830c5c54a"
+seed = 1253716532
+
+[lines.s14-03-b]
+key = "5f113bf174a4c4e4"
+seed = 800899616
+
+[lines.s14-03-c]
+key = "930d69a4555fbd76"
+seed = 1236422425
+
+[lines.s14-03-d]
+key = "e1eff350d38e9d49"
+seed = 973270832
+
+[lines.s15-01]
+key = "0d1521ec43fcce54"
+seed = 1493563473
+
+[lines.s15-01-b]
+key = "b51062a21def510f"
+seed = 439825619
+
+[lines.s15-01-c]
+key = "6bbc5a5dac896491"
+seed = 222075420
+
+[lines.s15-02]
+key = "fb1fe3c9e18d0e53"
+seed = 264046250
+
+[lines.s15-02-b]
+key = "9655f9433104e8fe"
+seed = 1702155959
+
+[lines.s15-02-c]
+key = "0152df9b0c134f3b"
+seed = 813317381
+
+[lines.s15-03]
+key = "5e5afaefe9428bd6"
+seed = 2056280886
+
+[lines.s15-03-b]
+key = "f72e46431a288ba3"
+seed = 728676666
+
+[lines.s15-03-c]
+key = "db4ecb0260c30d27"
+seed = 355903382
+
+[lines.s16-01]
+key = "e652399b4b7e40dc"
+seed = 1501700309
+
+[lines.s16-01-b]
+key = "4bfffb0ac4feb772"
+seed = 1869694467
+
+[lines.s16-01-c]
+key = "cb12b29a289a3955"
+seed = 1437147194
+
+[lines.s16-02]
+key = "f3edef7605781693"
+seed = 1757265627
+
+[lines.s16-02-b]
+key = "4d16f1bd59f9e977"
+seed = 1017263674
+
+[lines.s16-02-c]
+key = "b10f9644079b64f3"
+seed = 983610813
+
+[lines.s16-03]
+key = "96956dc5222e5647"
+seed = 732651723
+
+[lines.s16-03-b]
+key = "a3712d69ef8e29ea"
+seed = 1865874530
+
+[lines.s16-03-c]
+key = "ea6775b90cf497c7"
+seed = 1344593473
+
+[lines.s17-01]
+key = "cc7122a6d6fd4d10"
+seed = 2096615830
+
+[lines.s17-01-b]
+key = "e05b7e002c0d5afa"
+seed = 1895068711
+
+[lines.s17-01-c]
+key = "190c3f9a04414481"
+seed = 442314522
+
+[lines.s17-02]
+key = "4214cb7473508a54"
+seed = 280113532
+
+[lines.s17-02-b]
+key = "6d498e349bce3da5"
+seed = 171682504
+
+[lines.s17-02-c]
+key = "44df7e59219233df"
+seed = 2042613633
+
+[lines.s17-03]
+key = "60e0a80c42782f92"
+seed = 325017357
+
+[lines.s17-03-b]
+key = "38283eb68841006f"
+seed = 600799580
+
+[lines.s17-03-c]
+key = "5c28ce0af767ead4"
+seed = 1457783231
+
+[lines.s18-01]
+key = "c276b7022df41130"
+seed = 316780935
+
+[lines.s18-01-b]
+key = "d0e1fb444070f767"
+seed = 1430014854
+
+[lines.s18-01-c]
+key = "23e18d49d9717c16"
+seed = 14782241
+
+[lines.s18-01-d]
+key = "f48e0a9729c2e82b"
+seed = 1477660283
+
+[lines.s18-02]
+key = "b1e1186425a09ce7"
+seed = 62329749
+
+[lines.s18-02-b]
+key = "3bf9eea1f7bc1850"
+seed = 2066786650
+
+[lines.s18-02-c]
+key = "dd178d6db6082733"
+seed = 1377351069
+
+[lines.s18-02-d]
+key = "cd8c390a8414cb77"
+seed = 1950524001
+
+[lines.s18-03]
+key = "7d0c7cfbda43dad0"
+seed = 2020493578
+
+[lines.s18-03-b]
+key = "6e810fc065dc1cbc"
+seed = 602293933
+
+[lines.s18-03-c]
+key = "61bf1d2e061de5d1"
+seed = 353741383
+
+[lines.s18-03-d]
+key = "122bb75e534ecd95"
+seed = 1602497637
+
+[lines.s19-01]
+key = "8dc3be46ae43171b"
+seed = 660517991
+
+[lines.s19-01-b]
+key = "cb28f85d99340afd"
+seed = 1364125215
+
+[lines.s19-01-c]
+key = "e5d77423f3a9528e"
+seed = 297149392
+
+[lines.s19-01-d]
+key = "392878168d6261f8"
+seed = 1549786490
+
+[lines.s19-02]
+key = "d857463a1947d68c"
+seed = 2039510319
+
+[lines.s19-02-b]
+key = "7ac2b8d67611840f"
+seed = 1356906126
+
+[lines.s19-02-c]
+key = "566f91ab51582771"
+seed = 990609600
+
+[lines.s19-03]
+key = "a435a0efba43d214"
+seed = 1538340647
+
+[lines.s19-03-b]
+key = "922ab6cbca24e31a"
+seed = 580840999
+
+[lines.s20-01]
+key = "355ae07f159c8b40"
+seed = 1857728678
+
+[lines.s20-01-b]
+key = "3aa7c4ac476f0722"
+seed = 1414403778
+
+[lines.s20-01-c]
+key = "f5447ec809165d2f"
+seed = 722455024
+
+[lines.s20-02]
+key = "ac4f862049c79b8e"
+seed = 1948338574
+
+[lines.s20-02-b]
+key = "40bbfbdbdff0b7e0"
+seed = 1191066219
+
+[lines.s20-03]
+key = "95e81ee5f8405917"
+seed = 1164656541
+
+[lines.s20-03-b]
+key = "1d4cad5b4e866c83"
+seed = 1820710643
+
+[lines.s20-03-c]
+key = "9b60bf3455788853"
+seed = 1938305070
+
+[lines.s20-03-d]
+key = "06d284c4abfe88f9"
+seed = 480267978
+
+[lines.s21-01]
+key = "4dae06e4262a3140"
+seed = 1443990741
+
+[lines.s21-01-b]
+key = "e4e536540b9ef965"
+seed = 807495958
+
+[lines.s21-01-c]
+key = "321c00dff5d07d59"
+seed = 1224954718
+
+[lines.s21-02]
+key = "aeab6719f7d7322d"
+seed = 1294142523
+
+[lines.s21-02-b]
+key = "fc45854e80645e14"
+seed = 824022089
+
+[lines.s21-02-c]
+key = "1ef1f63adb75627b"
+seed = 1186376136
+
+[lines.s21-02-d]
+key = "368b84413aa6fc1e"
+seed = 1634117698
+
+[lines.s22-01]
+key = "4174c845a99bdb95"
+seed = 200060558
+
+[lines.s22-01-b]
+key = "dd3d8bfe044a2adb"
+seed = 1962339522
+
+[lines.s22-02]
+key = "a4088ebab70aff24"
+seed = 1155300136
+
+[lines.s22-02-b]
+key = "efd7c4524a75af97"
+seed = 1688781425
+
+[lines.s23-01]
+key = "28e7ee32c9752f2a"
+seed = 143997416
+
+[lines.s23-01-b]
+key = "915ab993a422f876"
+seed = 191670033
+
+[lines.s23-01-c]
+key = "794ccc01eaaa4be3"
+seed = 1151148271
